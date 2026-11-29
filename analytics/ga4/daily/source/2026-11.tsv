@@ -602,21 +602,21 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-11-26	yahoo	organic	1	1	53
 2026-11-26	yandex.kz	referral	1	1	43
 2026-11-26	yandex.tm	referral	1	1	1
-2026-11-27	(direct)	(none)	20815	20812	40440
-2026-11-27	(not set)	(not set)	2032	9	5296
+2026-11-27	(direct)	(none)	25215	25215	49147
+2026-11-27	(not set)	(not set)	1885	0	4938
 2026-11-27	127.0.0.1:52888	referral	1	1	1
-2026-11-27	bing	organic	24	22	1839
+2026-11-27	bing	organic	27	25	1974
 2026-11-27	buttermilk.inf.ed.ac.uk	referral	1	1	69
 2026-11-27	chatgpt.com	ai-assistant	6	5	100
-2026-11-27	cn.bing.com	referral	2	2	67
+2026-11-27	cn.bing.com	referral	2	2	94
 2026-11-27	codex.flywire.ai	referral	3	3	0
 2026-11-27	doubao.com	referral	1	1	21
-2026-11-27	duckduckgo	organic	7	7	201
-2026-11-27	ecosia.org	organic	1	1	1
+2026-11-27	duckduckgo	organic	8	7	234
+2026-11-27	ecosia.org	organic	2	2	2
 2026-11-27	en.wikipedia.org	referral	2	2	29
 2026-11-27	flylight-raw.janelia.org	referral	1	1	0
-2026-11-27	github.com	referral	5	5	0
-2026-11-27	google	organic	278	268	14045
+2026-11-27	github.com	referral	6	6	72
+2026-11-27	google	organic	323	312	16023
 2026-11-27	perplexity.ai	ai-assistant	3	2	7
 2026-11-27	qwant.com	organic	1	0	0
 2026-11-27	reddit.com	referral	1	1	58
@@ -624,5 +624,19 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-11-27	teams.public.onecdn.static.microsoft	referral	4	4	104
 2026-11-27	uk.search.yahoo.com	referral	1	1	15
 2026-11-27	ukc-word-edit.officeapps.live.com	referral	1	1	135
-2026-11-27	yahoo	organic	1	1	0
+2026-11-27	yahoo	organic	2	2	19
 2026-11-27	youtube.com	referral	1	0	0
+2026-11-28	(direct)	(none)	26261	26256	52172
+2026-11-28	(not set)	(not set)	2355	33	5673
+2026-11-28	bing	organic	15	15	479
+2026-11-28	brainglobe.info	referral	1	1	79
+2026-11-28	chatgpt.com	(none)	1	1	61
+2026-11-28	chatgpt.com	ai-assistant	5	5	59
+2026-11-28	codex.flywire.ai	referral	3	3	159
+2026-11-28	duckduckgo	organic	5	5	63
+2026-11-28	ecosia.org	organic	2	2	23
+2026-11-28	en.wikipedia.org	referral	1	1	40
+2026-11-28	github.com	referral	2	2	97
+2026-11-28	google	organic	288	278	7345
+2026-11-28	search.brave.com	referral	1	1	0
+2026-11-28	yahoo	organic	4	3	92

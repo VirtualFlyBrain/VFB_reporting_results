@@ -1,19 +1,19 @@
 
-VFB Content Report 2026-11-28
+VFB Content Report 2026-11-29
 =============================
 
 
-Report of content found at ``http://pdb.virtualflybrain.org`` on ``Sat, 28 Nov 2026 00:17:48``
+Report of content found at ``http://pdb.virtualflybrain.org`` on ``Sun, 29 Nov 2026 00:19:59``
 
 ***``Ontology Content``***
 
 |Anatomy|Classes|Publications|
 | :--- | :--- | :--- |
-|All Terms|28849|2235|
-|All Nervous System Parts|21890|1686|
-|All Neurons|18349|1303|
-|Characterised Neurons|6941|1296|
-|Provisional Neurons|11408|39|
+|All Terms|28932|2236|
+|All Nervous System Parts|21726|1687|
+|All Neurons|18185|1304|
+|Characterised Neurons|6946|1298|
+|Provisional Neurons|11239|40|
 |All Nervous System Regions|1435|272|
 |Synaptic Neuropils|625|153|
 |Neuron Projection Bundles|600|142|
@@ -21,22 +21,22 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Sat, 28 Nov 2
 |Sense Organs|854|182|
 
 
-**155342** formal assertions, of which **69658** are SubClassOf assertions and **85684** are other relationship types
+**154989** formal assertions, of which **69432** are SubClassOf assertions and **85557** are other relationship types
 
-**141136** formal assertions on nervous system components, of which **61494** are SubClassOf assertions and **79642** are other relationship types
+**140781** formal assertions on nervous system components, of which **61267** are SubClassOf assertions and **79514** are other relationship types
 
 ***``Image Content``***
 *``(excludes hemibrain v1.0.1)``*
 
-**803991** total images from **189** datasets
-**616687** single neuron images of **14410** cell types
-**87012** images of expression patterns of **20739** drivers
-**46063** images of expression patterns of **4442** split combinations
-**98237** images of expression pattern fragments of **8205** drivers
+**1051916** total images from **191** datasets
+**616687** single neuron images of **14166** cell types
+**200159** images of expression patterns of **55218** drivers
+**159210** images of expression patterns of **38921** split combinations
+**233015** images of expression pattern fragments of **14134** drivers
 
 ***``Expression Annotations``***
 
-**120312** annotations recording **4197** types of anatomical structure that **18092** specific driver lines are expressed in.
+**120296** annotations recording **4197** types of anatomical structure that **18089** specific driver lines are expressed in.
 **103280** annotations recording **3074** parts of the nervous system that **15357** specific driver lines are expressed in.
 **19446** annotations recording **2114** types of neuron that **5559** specific driver lines are expressed in.
 **6745** annotations recording **788** types of neuron that **1921** specific split combinations are expressed in.
@@ -48,7 +48,7 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Sat, 28 Nov 2
 |Any neuron (individuals)|556616|Any neuron (individuals)|556616|37257058|
 |Any neuron (individuals)|550136|Region (individuals)|938|6048046|
 |Any neuron (classes)|325|Muscle (classes)|228|249|
-|Any neuron (classes)|823|Sense organ (classes)|434|535|
+|Any neuron (classes)|824|Sense organ (classes)|434|535|
 
 
 
@@ -58,7 +58,7 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Sat, 28 Nov 2
 |BANC888|145943|31825064.0|5478961|
 |flywire783|139255|46996906.0|7595967|
 |neuprint_JRC_OpticLobe_v1_0_1|53402|24033343.0|3957844|
-|neuprint_JRC_Manc_1_2_1|23665|28734247.0|3105275|
+|neuprint_JRC_Manc_1_2_3|23665|28734247.0|3105275|
 |neuprint_JRC_Hemibrain_1point2point1|22705|12318207.0|1728309|
 |catmaid_fafb|5626|286949.0|35542|
 |catmaid_l1em|5045|363927.0|72199|
@@ -70,8 +70,8 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Sat, 28 Nov 2
 
 |Template Name|Datasets|Images|Single Neurons|EM Neurons|Full Expression Patterns|Split Expression Patterns|Partial Expression Patterns|Painted domains|
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-|JRC2018Unisex|143|647571|532947|359277|56021|25998|57629|780|
-|JRC2018UnisexVNC|102|142130|77922|53782|26894|19205|37063|249|
+|JRC2018Unisex|144|819897|532947|359277|117608|87585|168368|780|
+|JRC2018UnisexVNC|103|217729|77922|53782|78454|70765|61102|249|
 |L1 larval CNS ssTEM - Cardona/Janelia|28|5458|5430|5019|0|0|0|27|
 |adult brain template JFRC2|21|41939|16419|0|25271|600|0|58|
 |adult VNS template - Court2018|9|3194|1|0|3171|480|0|21|
