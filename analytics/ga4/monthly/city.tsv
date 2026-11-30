@@ -13722,23 +13722,25 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-10	Vietnam	Thanh Hoa	(not set)	17	16	17	17	19	55	63
 2026-10	Vietnam	Tuyen Quang	(not set)	6	5	6	6	8	97	37
 2026-10	Vietnam	Vinh Long	(not set)	23	18	23	21	71	190	163
-2026-11				6	4	4	4	4	0	45
-2026-11	(not set)	(not set)	(not set)	56	55	55	55	76	166	17037
-2026-11	Albania	(not set)	Tirana	35	34	35	35	56	310	181
+2026-11	(not set)	(not set)	(not set)	61	59	59	59	80	166	17084
+2026-11	Albania	(not set)	Tirana	37	36	37	37	58	410	189
 2026-11	Albania	Durres County	Durres	15	15	15	15	15	0	45
 2026-11	Albania	Elbasan County	Elbasan	5	5	5	5	5	24	18
 2026-11	Albania	Fier County	(not set)	5	4	5	5	4	0	13
 2026-11	Albania	Korce County	Korce	5	5	7	7	10	32	31
 2026-11	Albania	Shkoder County	Shkoder	6	5	6	6	5	27	19
-2026-11	Albania	Tirana County	(not set)	11	10	11	11	19	33	63
+2026-11	Albania	Tirana County	(not set)	12	11	12	12	20	55	68
 2026-11	Albania	Vlore County	Vlore	10	10	10	10	10	21	33
 2026-11	Algeria	Algiers Province	Algiers	19	19	19	19	53	76	130
+2026-11	Algeria	Algiers Province	Cheraga	5	3	5	5	3	0	11
+2026-11	Algeria	Bordj Bou Arreridj Province	Bordj Bou Arreridj	5	4	5	5	9	8	26
 2026-11	Algeria	Oran Province	Oran	9	8	9	9	14	11	38
 2026-11	Algeria	Tizi Ouzou Province	Tizi Ouzou	5	3	5	5	3	0	11
+2026-11	Algeria	Tlemcen Province	Tlemcen	5	5	6	5	16	163	47
 2026-11	Angola	Luanda Province	Luanda	12	11	12	12	21	94	65
-2026-11	Argentina	Buenos Aires	Buenos Aires	126	117	129	126	294	865	735
-2026-11	Argentina	Buenos Aires Province	(not set)	8	8	8	8	8	0	24
-2026-11	Argentina	Buenos Aires Province	Bahia Blanca	7	6	7	7	11	19	33
+2026-11	Argentina	Buenos Aires	Buenos Aires	127	118	130	127	300	872	751
+2026-11	Argentina	Buenos Aires Province	(not set)	9	8	9	9	8	2	25
+2026-11	Argentina	Buenos Aires Province	Bahia Blanca	8	7	8	8	12	45	38
 2026-11	Argentina	Buenos Aires Province	Bella Vista	6	5	6	5	13	130	40
 2026-11	Argentina	Buenos Aires Province	Benavidez	5	4	5	5	4	3	16
 2026-11	Argentina	Buenos Aires Province	Berazategui	8	8	8	8	11	17	39
@@ -13755,16 +13757,16 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Argentina	Buenos Aires Province	Glew	5	5	5	5	7	70	52
 2026-11	Argentina	Buenos Aires Province	Gonzalez Catan	15	13	15	15	27	40	80
 2026-11	Argentina	Buenos Aires Province	Grand Bourg	6	6	6	6	6	11	25
-2026-11	Argentina	Buenos Aires Province	Gregorio de Laferrere	9	9	9	9	9	0	27
+2026-11	Argentina	Buenos Aires Province	Gregorio de Laferrere	10	10	10	10	15	5	43
 2026-11	Argentina	Buenos Aires Province	Hurlingham	5	4	5	5	4	0	13
 2026-11	Argentina	Buenos Aires Province	Ingeniero Budge	11	11	11	11	11	0	33
 2026-11	Argentina	Buenos Aires Province	Isidro Casanova	8	6	8	7	6	0	20
 2026-11	Argentina	Buenos Aires Province	Ituzaingo	5	5	5	5	10	14	28
 2026-11	Argentina	Buenos Aires Province	Jose C. Paz	7	7	7	7	7	0	21
 2026-11	Argentina	Buenos Aires Province	Jose Leon Suarez	6	5	6	6	5	0	16
-2026-11	Argentina	Buenos Aires Province	La Plata	20	17	20	19	27	81	77
+2026-11	Argentina	Buenos Aires Province	La Plata	21	18	21	20	35	180	99
 2026-11	Argentina	Buenos Aires Province	La Tablada	5	4	5	5	4	0	13
-2026-11	Argentina	Buenos Aires Province	Lanus	17	16	17	17	21	7	62
+2026-11	Argentina	Buenos Aires Province	Lanus	18	17	18	18	27	12	78
 2026-11	Argentina	Buenos Aires Province	Libertad	5	5	5	5	10	14	28
 2026-11	Argentina	Buenos Aires Province	Longchamps	5	3	5	5	9	44	25
 2026-11	Argentina	Buenos Aires Province	Manuel Alberti	8	8	8	8	8	0	25
@@ -13790,7 +13792,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Argentina	Chubut Province	Comodoro Rivadavia	15	15	15	15	15	50	52
 2026-11	Argentina	Chubut Province	Puerto Madryn	6	6	6	6	6	7	22
 2026-11	Argentina	Cordoba Province	(not set)	19	17	19	19	17	14	62
-2026-11	Argentina	Cordoba Province	Cordoba	34	32	35	34	74	502	211
+2026-11	Argentina	Cordoba Province	Cordoba	37	35	38	37	77	502	220
 2026-11	Argentina	Cordoba Province	Rio Tercero	5	4	5	5	4	0	13
 2026-11	Argentina	Cordoba Province	Villa Maria	5	5	5	5	5	0	18
 2026-11	Argentina	Corrientes Province	Corrientes	10	7	10	9	8	4	25
@@ -13799,7 +13801,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Argentina	Formosa Province	(not set)	5	4	5	5	4	2	14
 2026-11	Argentina	Formosa Province	Formosa	11	10	11	11	15	8	44
 2026-11	Argentina	Jujuy Province	San Salvador de Jujuy	8	8	8	8	13	7	37
-2026-11	Argentina	La Rioja Province	(not set)	5	5	5	5	10	20	28
+2026-11	Argentina	La Rioja Province	(not set)	6	6	6	6	11	20	31
 2026-11	Argentina	La Rioja Province	La Rioja	7	7	7	7	7	0	21
 2026-11	Argentina	Mendoza Province	(not set)	9	8	9	9	8	1	25
 2026-11	Argentina	Mendoza Province	Belgrano	7	5	7	7	5	0	17
@@ -13822,20 +13824,20 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Argentina	Santa Fe Province	Santa Fe	12	11	23	23	51	53	114
 2026-11	Argentina	Santa Fe Province	Villa Gobernador Galvez	7	6	7	7	11	5	32
 2026-11	Argentina	Santiago del Estero Province	Santiago del Estero	6	6	6	6	11	14	34
-2026-11	Argentina	Tucuman Province	San Miguel de Tucuman	18	17	18	18	32	32	99
+2026-11	Argentina	Tucuman Province	San Miguel de Tucuman	19	18	19	19	33	32	102
 2026-11	Armenia	(not set)	Yerevan	52	45	54	53	179	1311	436
 2026-11	Armenia	Aragatsotn Province	(not set)	5	5	5	5	5	0	15
 2026-11	Australia	Australian Capital Territory	Canberra	11	10	12	12	640	2116	1130
-2026-11	Australia	New South Wales	Sydney	119	120	153	143	1160	5816	2738
+2026-11	Australia	New South Wales	Sydney	122	122	156	146	1174	5875	2835
 2026-11	Australia	New South Wales	Wollongong	5	3	8	8	228	589	395
-2026-11	Australia	Queensland	Brisbane	75	72	172	163	1029	3739	2620
+2026-11	Australia	Queensland	Brisbane	75	72	176	167	1048	3739	2661
 2026-11	Australia	South Australia	Adelaide	28	27	35	32	409	1814	855
-2026-11	Australia	Victoria	Melbourne	106	105	142	135	927	4664	2254
+2026-11	Australia	Victoria	Melbourne	107	106	143	136	930	4714	2263
 2026-11	Australia	Western Australia	Perth	35	33	41	41	340	1255	729
 2026-11	Austria	Lower Austria	Klosterneuburg	5	4	14	14	331	1017	656
-2026-11	Austria	Vienna	Vienna	43	42	70	66	1417	9372	3077
+2026-11	Austria	Vienna	Vienna	43	42	71	67	1418	9372	3079
 2026-11	Azerbaijan	(not set)	(not set)	19	16	19	19	118	406	253
-2026-11	Azerbaijan	Baku	Baku	47	39	49	48	114	223	362
+2026-11	Azerbaijan	Baku	Baku	48	39	50	49	114	223	363
 2026-11	Azerbaijan	Sumqayit	Sumqayit	9	7	9	9	26	69	78
 2026-11	Bahamas	(not set)	Nassau	8	6	8	8	6	9	21
 2026-11	Bahrain	Capital Governorate	Manama	33	28	33	33	33	3	105
@@ -13844,15 +13846,15 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Bangladesh	(not set)	Rajshahi	18	17	19	19	29	27	87
 2026-11	Bangladesh	Barisal Division	(not set)	9	9	9	9	19	13	59
 2026-11	Bangladesh	Barisal Division	Barishal	6	4	6	6	9	8	27
-2026-11	Bangladesh	Chittagong Division	(not set)	79	77	79	78	82	74	265
+2026-11	Bangladesh	Chittagong Division	(not set)	80	78	80	79	83	74	268
 2026-11	Bangladesh	Chittagong Division	Brahmanbaria	7	7	7	7	17	13	46
 2026-11	Bangladesh	Chittagong Division	Chattogram	56	50	56	56	72	169	236
 2026-11	Bangladesh	Chittagong Division	Cox's Bazar	7	6	7	7	11	8	32
 2026-11	Bangladesh	Chittagong Division	Cumilla	16	13	16	16	24	13	67
 2026-11	Bangladesh	Chittagong Division	Feni	9	8	9	9	18	12	51
-2026-11	Bangladesh	Chittagong Division	Khagrachari	5	5	5	5	10	25	34
+2026-11	Bangladesh	Chittagong Division	Khagrachari	6	6	6	6	11	25	37
 2026-11	Bangladesh	Dhaka Division	(not set)	76	67	76	74	84	59	268
-2026-11	Bangladesh	Dhaka Division	Dhaka	194	184	198	192	344	1072	1024
+2026-11	Bangladesh	Dhaka Division	Dhaka	200	190	204	198	365	1108	1086
 2026-11	Bangladesh	Dhaka Division	Dhamsana	5	5	5	5	5	11	16
 2026-11	Bangladesh	Dhaka Division	Gazipur	20	20	20	20	25	6	73
 2026-11	Bangladesh	Dhaka Division	Kabirpur	7	7	7	7	17	11	47
@@ -13868,9 +13870,9 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Bangladesh	Khulna Division	Khulna	28	26	29	28	78	609	197
 2026-11	Bangladesh	Khulna Division	Kushtia	9	8	9	9	8	7	32
 2026-11	Bangladesh	Khulna Division	Mongla	5	4	5	5	5	3	14
-2026-11	Bangladesh	Mymensingh Division	(not set)	39	38	39	39	43	8	128
+2026-11	Bangladesh	Mymensingh Division	(not set)	40	39	40	40	44	8	131
 2026-11	Bangladesh	Mymensingh Division	Mymensingh	19	18	19	19	18	0	55
-2026-11	Bangladesh	Rajshahi Division	(not set)	54	49	54	54	65	49	237
+2026-11	Bangladesh	Rajshahi Division	(not set)	55	50	55	55	71	55	253
 2026-11	Bangladesh	Rajshahi Division	Bogura	9	8	9	9	9	5	28
 2026-11	Bangladesh	Rangpur Division	(not set)	55	55	55	55	75	52	237
 2026-11	Bangladesh	Rangpur Division	Dinajpur	7	7	7	7	12	5	34
@@ -13883,24 +13885,24 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Belarus	Gomel Region	Homiel	18	16	18	18	33	83	93
 2026-11	Belarus	Hrodna Region	Hrodna	6	6	6	6	16	48	42
 2026-11	Belarus	Minsk Region	Barysaw	7	6	7	7	6	0	20
-2026-11	Belarus	Minsk Region	Minsk	30	26	30	29	43	59	138
+2026-11	Belarus	Minsk Region	Minsk	31	27	31	30	49	66	154
 2026-11	Belarus	Mogilev Region	Mogilev	5	4	5	4	14	15	38
 2026-11	Belarus	Vitebsk Region	Vitebsk	12	11	12	12	21	21	64
-2026-11	Belgium	Brussels	Brussels	12	10	13	13	21	256	58
+2026-11	Belgium	Brussels	Brussels	13	11	14	14	22	269	62
 2026-11	Belgium	Flanders	Antwerp	17	17	18	18	95	428	210
 2026-11	Belgium	Wallonia	Charleroi	6	6	6	6	74	90	145
 2026-11	Bolivia	Chuquisaca Department	Sucre	12	12	12	12	12	0	36
 2026-11	Bolivia	Cochabamba Department	Cochabamba	21	18	21	21	31	71	108
-2026-11	Bolivia	La Paz Department	El Alto	26	26	26	26	41	45	125
+2026-11	Bolivia	La Paz Department	El Alto	27	27	27	27	42	45	128
 2026-11	Bolivia	La Paz Department	La Paz	44	42	44	44	62	86	193
-2026-11	Bolivia	Santa Cruz Department	Santa Cruz De La Sierra	37	34	37	36	106	527	278
+2026-11	Bolivia	Santa Cruz Department	Santa Cruz De La Sierra	38	35	38	37	107	531	282
 2026-11	Bolivia	Tarija Department	Tarija	5	4	5	5	5	0	13
 2026-11	Bosnia & Herzegovina	(not set)	Sarajevo	7	7	8	8	8	9	27
 2026-11	Brazil	Ceara	(not set)	25	23	25	25	55	86	161
-2026-11	Brazil	Ceara	Fortaleza	49	43	50	50	106	643	355
+2026-11	Brazil	Ceara	Fortaleza	50	44	51	51	112	649	371
 2026-11	Brazil	Ceara	Horizonte	7	3	7	7	8	16	31
 2026-11	Brazil	Ceara	Juazeiro do Norte	12	10	12	12	10	0	32
-2026-11	Brazil	Ceara	Maracanau	5	5	5	5	5	0	15
+2026-11	Brazil	Ceara	Maracanau	6	5	6	6	5	0	16
 2026-11	Brazil	Federal District	(not set)	5	5	5	5	5	0	15
 2026-11	Brazil	Federal District	Brasilia	83	79	84	83	248	897	668
 2026-11	Brazil	State of Alagoas	(not set)	5	5	5	5	5	7	21
@@ -13910,7 +13912,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Amapa	Macapa	21	20	21	21	22	63	74
 2026-11	Brazil	State of Amazonas	(not set)	6	6	6	6	6	0	18
 2026-11	Brazil	State of Amazonas	Manaus	39	36	39	38	125	327	312
-2026-11	Brazil	State of Bahia	(not set)	44	40	44	44	56	85	185
+2026-11	Brazil	State of Bahia	(not set)	45	41	45	45	62	90	201
 2026-11	Brazil	State of Bahia	Camacari	7	5	7	7	20	19	54
 2026-11	Brazil	State of Bahia	Feira de Santana	11	11	11	11	16	6	45
 2026-11	Brazil	State of Bahia	Ilheus	10	10	10	10	15	31	53
@@ -13921,20 +13923,21 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Bahia	Paulo Afonso	9	9	9	9	19	19	52
 2026-11	Brazil	State of Bahia	Pocoes	5	3	5	5	3	0	11
 2026-11	Brazil	State of Bahia	Porto Seguro	7	7	7	7	12	5	35
-2026-11	Brazil	State of Bahia	Salvador	53	49	53	53	86	138	242
+2026-11	Brazil	State of Bahia	Salvador	54	50	54	54	87	141	248
 2026-11	Brazil	State of Bahia	Vitoria da Conquista	16	16	16	16	16	20	54
 2026-11	Brazil	State of Espirito Santo	Cachoeiro de Itapemirim	7	7	7	7	12	6	34
-2026-11	Brazil	State of Espirito Santo	Sao Mateus	10	10	10	10	17	50	49
+2026-11	Brazil	State of Espirito Santo	Sao Mateus	11	11	11	11	18	50	52
 2026-11	Brazil	State of Espirito Santo	Serra	18	18	18	18	34	182	90
 2026-11	Brazil	State of Espirito Santo	Vila Velha	16	14	16	16	19	23	68
 2026-11	Brazil	State of Espirito Santo	Vitoria	8	7	8	8	49	377	99
 2026-11	Brazil	State of Goias	(not set)	20	17	20	20	17	7	57
 2026-11	Brazil	State of Goias	Aguas Lindas de Goias	13	12	13	13	17	14	50
 2026-11	Brazil	State of Goias	Anapolis	5	5	5	5	6	0	16
+2026-11	Brazil	State of Goias	Cidade Ocidental	5	5	5	5	10	6	27
 2026-11	Brazil	State of Goias	Goiania	42	38	43	42	55	77	189
 2026-11	Brazil	State of Goias	Novo Gama	9	7	9	9	14	41	56
 2026-11	Brazil	State of Goias	Rio Verde	5	5	5	5	10	9	27
-2026-11	Brazil	State of Goias	Valparaiso de Goias	14	14	14	14	19	16	57
+2026-11	Brazil	State of Goias	Valparaiso de Goias	15	15	15	15	20	16	60
 2026-11	Brazil	State of Maranhao	(not set)	24	22	24	23	65	167	155
 2026-11	Brazil	State of Maranhao	Imperatriz	13	13	13	13	13	0	39
 2026-11	Brazil	State of Maranhao	Sao Luis	6	6	6	6	11	23	42
@@ -13944,10 +13947,10 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Mato Grosso	Varzea Grande	6	6	7	6	22	41	61
 2026-11	Brazil	State of Mato Grosso do Sul	(not set)	13	12	13	13	12	0	37
 2026-11	Brazil	State of Mato Grosso do Sul	Campo Grande	26	24	27	27	56	119	147
-2026-11	Brazil	State of Minas Gerais	(not set)	52	45	54	52	120	395	315
+2026-11	Brazil	State of Minas Gerais	(not set)	54	46	56	54	127	404	332
 2026-11	Brazil	State of Minas Gerais	Araguari	5	5	5	5	5	0	15
 2026-11	Brazil	State of Minas Gerais	Araxa	6	4	6	6	5	9	15
-2026-11	Brazil	State of Minas Gerais	Belo Horizonte	57	52	57	56	87	146	259
+2026-11	Brazil	State of Minas Gerais	Belo Horizonte	58	53	58	57	88	146	262
 2026-11	Brazil	State of Minas Gerais	Betim	15	11	15	15	11	5	44
 2026-11	Brazil	State of Minas Gerais	Caratinga	6	6	6	6	6	0	19
 2026-11	Brazil	State of Minas Gerais	Contagem	21	17	21	21	27	8	80
@@ -13959,7 +13962,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Minas Gerais	Ipatinga	16	15	16	16	15	4	49
 2026-11	Brazil	State of Minas Gerais	Itabira	5	5	5	5	5	0	15
 2026-11	Brazil	State of Minas Gerais	Itajuba	7	6	7	7	6	5	20
-2026-11	Brazil	State of Minas Gerais	Juiz de Fora	19	16	19	19	71	118	157
+2026-11	Brazil	State of Minas Gerais	Juiz de Fora	20	17	20	20	72	123	165
 2026-11	Brazil	State of Minas Gerais	Lagoa da Prata	7	6	7	7	6	16	26
 2026-11	Brazil	State of Minas Gerais	Lavras	8	7	8	8	12	4	34
 2026-11	Brazil	State of Minas Gerais	Montes Claros	18	14	18	17	19	20	65
@@ -13972,7 +13975,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Minas Gerais	Sao Benedito	9	8	9	9	12	4	37
 2026-11	Brazil	State of Minas Gerais	Sao Lourenco	5	5	5	5	5	0	15
 2026-11	Brazil	State of Minas Gerais	Sete Lagoas	10	10	10	10	14	15	48
-2026-11	Brazil	State of Minas Gerais	Uberaba	13	12	13	13	17	9	52
+2026-11	Brazil	State of Minas Gerais	Uberaba	14	13	14	14	18	9	55
 2026-11	Brazil	State of Minas Gerais	Uberlandia	25	20	26	25	37	55	115
 2026-11	Brazil	State of Minas Gerais	Varginha	7	6	7	7	6	1	21
 2026-11	Brazil	State of Para	(not set)	53	52	53	53	57	12	173
@@ -13995,12 +13998,12 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Parana	Campo Largo	8	6	8	7	6	7	27
 2026-11	Brazil	State of Parana	Cascavel	5	5	5	5	10	6	28
 2026-11	Brazil	State of Parana	Colombo	11	7	11	11	7	77	25
-2026-11	Brazil	State of Parana	Curitiba	90	85	91	90	227	423	571
+2026-11	Brazil	State of Parana	Curitiba	93	88	94	93	240	433	605
 2026-11	Brazil	State of Parana	Fazenda Rio Grande	14	14	14	14	20	106	69
 2026-11	Brazil	State of Parana	Londrina	22	19	22	22	27	62	87
 2026-11	Brazil	State of Parana	Maringa	13	12	13	13	18	5	50
 2026-11	Brazil	State of Parana	Paranagua	6	6	6	6	6	17	21
-2026-11	Brazil	State of Parana	Pinhais	11	9	11	11	9	0	29
+2026-11	Brazil	State of Parana	Pinhais	12	10	12	12	11	25	35
 2026-11	Brazil	State of Parana	Piraquara	8	8	8	8	8	7	31
 2026-11	Brazil	State of Parana	Ponta Grossa	11	9	11	11	18	86	53
 2026-11	Brazil	State of Parana	Sao Jose dos Pinhais	22	19	22	22	25	11	74
@@ -14015,7 +14018,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Pernambuco	Jaboatao dos Guararapes	14	14	15	15	27	40	79
 2026-11	Brazil	State of Pernambuco	Olinda	6	6	6	6	14	12	42
 2026-11	Brazil	State of Pernambuco	Paulista	5	5	5	5	5	0	15
-2026-11	Brazil	State of Pernambuco	Petrolina	5	5	5	5	5	0	15
+2026-11	Brazil	State of Pernambuco	Petrolina	6	6	6	6	11	6	30
 2026-11	Brazil	State of Pernambuco	Recife	25	26	28	28	50	709	153
 2026-11	Brazil	State of Pernambuco	Serra Talhada	11	9	11	11	9	20	32
 2026-11	Brazil	State of Pernambuco	Vitoria de Santo Antao	7	6	7	7	6	0	19
@@ -14024,9 +14027,9 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Piaui	Teresina	12	12	12	12	16	55	57
 2026-11	Brazil	State of Rio Grande do Norte	(not set)	14	13	14	14	13	71	50
 2026-11	Brazil	State of Rio Grande do Norte	Mossoro	5	5	5	5	5	0	15
-2026-11	Brazil	State of Rio Grande do Norte	Natal	27	24	27	27	34	64	110
+2026-11	Brazil	State of Rio Grande do Norte	Natal	28	25	28	28	35	64	113
 2026-11	Brazil	State of Rio Grande do Norte	Parnamirim	6	6	6	6	18	39	54
-2026-11	Brazil	State of Rio Grande do Sul	(not set)	15	13	15	14	23	22	67
+2026-11	Brazil	State of Rio Grande do Sul	(not set)	16	14	16	15	24	22	70
 2026-11	Brazil	State of Rio Grande do Sul	Alvorada	9	8	9	9	8	3	28
 2026-11	Brazil	State of Rio Grande do Sul	Canoas	22	20	22	22	20	17	75
 2026-11	Brazil	State of Rio Grande do Sul	Caxias do Sul	26	22	26	24	27	19	87
@@ -14035,11 +14038,11 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Rio Grande do Sul	Gravatai	9	8	9	9	13	8	38
 2026-11	Brazil	State of Rio Grande do Sul	Ijui	7	6	7	7	6	4	22
 2026-11	Brazil	State of Rio Grande do Sul	Jaguarao	8	7	8	8	8	1	25
-2026-11	Brazil	State of Rio Grande do Sul	Novo Hamburgo	8	8	8	8	8	0	24
+2026-11	Brazil	State of Rio Grande do Sul	Novo Hamburgo	9	9	9	9	9	0	27
 2026-11	Brazil	State of Rio Grande do Sul	Passo Fundo	10	8	10	10	11	51	44
 2026-11	Brazil	State of Rio Grande do Sul	Pelotas	15	10	18	17	386	1488	632
 2026-11	Brazil	State of Rio Grande do Sul	Portao	7	7	7	7	7	2	24
-2026-11	Brazil	State of Rio Grande do Sul	Porto Alegre	72	63	72	71	76	212	265
+2026-11	Brazil	State of Rio Grande do Sul	Porto Alegre	73	64	73	72	77	212	268
 2026-11	Brazil	State of Rio Grande do Sul	Rio Grande	14	11	14	12	12	29	45
 2026-11	Brazil	State of Rio Grande do Sul	Santa Cruz do Sul	6	6	6	6	6	0	18
 2026-11	Brazil	State of Rio Grande do Sul	Santa Maria	11	11	11	11	16	6	46
@@ -14059,24 +14062,24 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Rio de Janeiro	Itaperuna	5	4	5	5	13	9	37
 2026-11	Brazil	State of Rio de Janeiro	Macae	8	6	8	7	6	1	20
 2026-11	Brazil	State of Rio de Janeiro	Mage	8	8	8	8	8	0	24
-2026-11	Brazil	State of Rio de Janeiro	Marica	10	8	10	10	8	7	30
+2026-11	Brazil	State of Rio de Janeiro	Marica	11	9	11	11	20	148	59
 2026-11	Brazil	State of Rio de Janeiro	Niteroi	10	9	10	10	29	62	88
 2026-11	Brazil	State of Rio de Janeiro	Nova Friburgo	14	11	14	13	12	0	36
 2026-11	Brazil	State of Rio de Janeiro	Nova Iguacu	47	46	47	47	52	33	168
-2026-11	Brazil	State of Rio de Janeiro	Petropolis	13	13	13	13	18	8	54
+2026-11	Brazil	State of Rio de Janeiro	Petropolis	14	13	14	14	18	8	55
 2026-11	Brazil	State of Rio de Janeiro	Resende	7	7	7	7	17	30	45
 2026-11	Brazil	State of Rio de Janeiro	Rio Bonito	7	7	7	7	12	18	37
 2026-11	Brazil	State of Rio de Janeiro	Rio das Ostras	6	5	6	6	5	1	17
-2026-11	Brazil	State of Rio de Janeiro	Rio de Janeiro	188	178	188	187	306	1131	1023
+2026-11	Brazil	State of Rio de Janeiro	Rio de Janeiro	190	180	191	189	311	1189	1042
 2026-11	Brazil	State of Rio de Janeiro	Sao Goncalo	25	23	25	24	39	63	110
-2026-11	Brazil	State of Rio de Janeiro	Sao Joao de Meriti	11	11	11	11	14	44	42
+2026-11	Brazil	State of Rio de Janeiro	Sao Joao de Meriti	12	12	12	12	20	49	57
 2026-11	Brazil	State of Rio de Janeiro	Sao Pedro da Aldeia	7	5	7	7	5	0	17
 2026-11	Brazil	State of Rio de Janeiro	Teresopolis	5	5	5	5	5	0	15
 2026-11	Brazil	State of Rio de Janeiro	Volta Redonda	5	3	5	5	4	0	11
 2026-11	Brazil	State of Rondonia	Porto Velho	11	10	11	11	12	262	40
 2026-11	Brazil	State of Roraima	Boa Vista	8	8	8	8	9	33	32
 2026-11	Brazil	State of Santa Catarina	(not set)	8	7	8	8	7	0	22
-2026-11	Brazil	State of Santa Catarina	Ararangua	8	7	8	8	7	12	28
+2026-11	Brazil	State of Santa Catarina	Ararangua	9	8	9	9	12	17	42
 2026-11	Brazil	State of Santa Catarina	Balneario Camboriu	9	7	9	8	11	5	34
 2026-11	Brazil	State of Santa Catarina	Biguacu	5	5	17	17	17	18	46
 2026-11	Brazil	State of Santa Catarina	Blumenau	7	6	7	7	20	42	49
@@ -14091,7 +14094,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Santa Catarina	Sao Jose	14	11	14	14	15	25	47
 2026-11	Brazil	State of Santa Catarina	Tubarao	9	7	9	8	21	66	61
 2026-11	Brazil	State of Sao Paulo	(not set)	41	40	41	41	60	42	178
-2026-11	Brazil	State of Sao Paulo	Americana	5	5	5	5	13	38	40
+2026-11	Brazil	State of Sao Paulo	Americana	6	6	6	6	14	44	48
 2026-11	Brazil	State of Sao Paulo	Amparo	6	6	6	6	6	0	18
 2026-11	Brazil	State of Sao Paulo	Aracatuba	14	14	14	14	19	22	61
 2026-11	Brazil	State of Sao Paulo	Araraquara	9	8	9	9	16	52	46
@@ -14106,7 +14109,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Sao Paulo	Botucatu	15	13	16	15	99	403	219
 2026-11	Brazil	State of Sao Paulo	Braganca Paulista	5	5	5	5	10	8	28
 2026-11	Brazil	State of Sao Paulo	Cajamar	5	4	5	5	4	0	13
-2026-11	Brazil	State of Sao Paulo	Campinas	51	45	51	51	109	221	269
+2026-11	Brazil	State of Sao Paulo	Campinas	52	46	52	52	115	227	284
 2026-11	Brazil	State of Sao Paulo	Carapicuiba	25	24	25	25	32	28	108
 2026-11	Brazil	State of Sao Paulo	Catanduva	9	9	9	9	14	22	39
 2026-11	Brazil	State of Sao Paulo	Cotia	17	17	17	17	34	69	95
@@ -14147,7 +14150,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Sao Paulo	Santa Barbara d'Oeste	6	6	6	6	6	11	21
 2026-11	Brazil	State of Sao Paulo	Santa Isabel	5	5	5	5	5	17	19
 2026-11	Brazil	State of Sao Paulo	Santana de Parnaiba	8	8	8	8	8	0	24
-2026-11	Brazil	State of Sao Paulo	Santo Andre	41	34	45	42	62	203	200
+2026-11	Brazil	State of Sao Paulo	Santo Andre	43	34	47	44	63	209	204
 2026-11	Brazil	State of Sao Paulo	Santos	10	10	10	10	15	147	50
 2026-11	Brazil	State of Sao Paulo	Sao Bernardo do Campo	50	47	50	50	57	37	181
 2026-11	Brazil	State of Sao Paulo	Sao Carlos	9	9	9	9	13	261	41
@@ -14155,11 +14158,11 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Sao Paulo	Sao Jose do Rio Pardo	6	4	6	5	4	0	14
 2026-11	Brazil	State of Sao Paulo	Sao Jose do Rio Preto	13	13	13	13	18	24	60
 2026-11	Brazil	State of Sao Paulo	Sao Jose dos Campos	17	14	17	17	46	105	99
-2026-11	Brazil	State of Sao Paulo	Sao Paulo	453	423	459	454	714	1192	2143
+2026-11	Brazil	State of Sao Paulo	Sao Paulo	458	428	464	459	722	1267	2169
 2026-11	Brazil	State of Sao Paulo	Sao Sebastiao	6	6	6	6	6	0	18
 2026-11	Brazil	State of Sao Paulo	Sao Vicente	17	16	17	17	16	8	54
 2026-11	Brazil	State of Sao Paulo	Sorocaba	42	39	42	42	44	49	147
-2026-11	Brazil	State of Sao Paulo	Sumare	32	31	32	31	46	22	133
+2026-11	Brazil	State of Sao Paulo	Sumare	34	33	34	33	60	188	163
 2026-11	Brazil	State of Sao Paulo	Suzano	12	11	12	11	16	8	52
 2026-11	Brazil	State of Sao Paulo	Taboao da Serra	14	13	14	14	27	23	80
 2026-11	Brazil	State of Sao Paulo	Tatui	5	5	5	5	45	85	79
@@ -14169,17 +14172,17 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Brazil	State of Sergipe	(not set)	5	5	5	5	5	0	15
 2026-11	Brazil	State of Sergipe	Aracaju	22	19	22	22	32	112	113
 2026-11	Brazil	State of Tocantins	Palmas	5	5	5	5	5	10	16
-2026-11	Brunei	Brunei-Muara District	Bandar Seri Begawan	9	9	9	9	14	10	41
+2026-11	Brunei	Brunei-Muara District	Bandar Seri Begawan	10	10	10	10	20	15	57
 2026-11	Bulgaria	Burgas	Burgas	18	18	18	18	23	29	88
 2026-11	Bulgaria	Plovdiv Province	Plovdiv	5	4	6	5	104	373	178
-2026-11	Bulgaria	Sofia	Sofia	15	14	16	16	79	216	174
+2026-11	Bulgaria	Sofia	Sofia	16	15	17	17	80	224	181
 2026-11	Bulgaria	Varna	Varna	5	5	6	5	34	320	91
 2026-11	Burkina Faso	Centre Region	Ouagadougou	12	9	12	12	24	76	68
 2026-11	Cambodia	Phnom Penh	Phnom Penh	115	114	115	115	164	327	470
 2026-11	Cambodia	Siem Reap Province	(not set)	14	14	14	14	14	11	45
 2026-11	Canada	(not set)	(not set)	11	10	11	11	11	38	49
-2026-11	Canada	Alberta	Calgary	50	47	65	62	591	2426	1346
-2026-11	Canada	Alberta	Edmonton	39	35	45	41	416	1642	910
+2026-11	Canada	Alberta	Calgary	53	50	68	65	600	2515	1380
+2026-11	Canada	Alberta	Edmonton	40	35	45	41	416	1642	910
 2026-11	Canada	Alberta	Fort McMurray	5	5	5	5	14	44	61
 2026-11	Canada	Alberta	Red Deer	7	5	7	7	24	510	76
 2026-11	Canada	British Columbia	(not set)	5	2	9	8	90	663	163
@@ -14191,8 +14194,9 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Canada	British Columbia	Vancouver	35	34	40	40	268	1359	540
 2026-11	Canada	Manitoba	Winnipeg	18	17	20	19	102	365	243
 2026-11	Canada	New Brunswick	Fredericton	7	6	7	7	95	490	217
-2026-11	Canada	Newfoundland and Labrador	St. John's	6	6	6	6	40	166	85
+2026-11	Canada	Newfoundland and Labrador	St. John's	7	7	7	7	41	166	92
 2026-11	Canada	Nova Scotia	Halifax	6	5	6	6	16	910	56
+2026-11	Canada	Ontario	Ajax	5	4	5	5	52	183	138
 2026-11	Canada	Ontario	Barrie	6	6	7	6	103	413	189
 2026-11	Canada	Ontario	Brampton	11	10	11	11	14	208	50
 2026-11	Canada	Ontario	Burlington	6	6	6	6	28	274	87
@@ -14201,7 +14205,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Canada	Ontario	Hamilton	16	17	17	17	134	474	267
 2026-11	Canada	Ontario	Kingston	5	5	5	5	9	208	33
 2026-11	Canada	Ontario	Kitchener	6	5	6	6	40	94	76
-2026-11	Canada	Ontario	London	9	8	9	9	14	54	48
+2026-11	Canada	Ontario	London	11	10	11	11	16	59	59
 2026-11	Canada	Ontario	Markham	18	18	23	23	148	508	320
 2026-11	Canada	Ontario	Mississauga	20	19	20	20	85	315	200
 2026-11	Canada	Ontario	Newmarket	5	4	5	5	19	59	46
@@ -14209,13 +14213,13 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Canada	Ontario	Oakville	9	8	11	10	64	204	157
 2026-11	Canada	Ontario	Ottawa	24	24	27	26	184	748	375
 2026-11	Canada	Ontario	St. Catharines	8	7	8	7	18	74	62
-2026-11	Canada	Ontario	Toronto	119	107	148	144	642	2879	1527
+2026-11	Canada	Ontario	Toronto	120	108	149	145	643	2903	1531
 2026-11	Canada	Ontario	Vaughan	10	8	21	20	609	1361	1274
 2026-11	Canada	Ontario	Windsor	10	9	11	10	11	57	33
 2026-11	Canada	Quebec	Gatineau	7	7	7	7	8	103	40
 2026-11	Canada	Quebec	Laval	8	8	8	8	11	55	37
 2026-11	Canada	Quebec	Longueuil	8	8	8	8	11	63	40
-2026-11	Canada	Quebec	Montreal	65	57	69	68	490	2765	1117
+2026-11	Canada	Quebec	Montreal	66	58	70	69	504	2813	1148
 2026-11	Canada	Quebec	Quebec City	13	13	15	15	41	104	101
 2026-11	Canada	Quebec	Trois-Rivieres	5	3	7	4	6	38	28
 2026-11	Canada	Saskatchewan	Regina	5	5	5	5	31	155	69
@@ -14232,59 +14236,59 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Chile	Nuble	Chillan	5	4	5	5	10	7	26
 2026-11	Chile	O'Higgins	Rancagua	9	6	9	7	11	10	34
 2026-11	Chile	Santiago Metropolitan Region	Buin	5	5	5	5	5	6	16
-2026-11	Chile	Santiago Metropolitan Region	Santiago	185	166	201	191	737	8621	1927
+2026-11	Chile	Santiago Metropolitan Region	Santiago	188	168	204	194	746	8621	1950
 2026-11	Chile	Tarapaca	Iquique	8	7	8	7	17	18	54
 2026-11	Chile	Valparaiso	Los Andes	5	4	5	5	4	1	14
 2026-11	Chile	Valparaiso	Quillota	6	6	6	6	11	6	31
-2026-11	Chile	Valparaiso	Valparaiso	14	13	14	14	31	192	99
-2026-11	Chile	Valparaiso	Vina del Mar	14	13	14	14	38	82	96
-2026-11	China			79	11	79	75	31	430	175
-2026-11	China	(not set)	(not set)	52369	20014	52659	41920	62341	61135	222793
+2026-11	Chile	Valparaiso	Valparaiso	15	14	16	16	35	197	117
+2026-11	Chile	Valparaiso	Vina del Mar	15	14	15	15	42	105	111
+2026-11	China			54	2	55	52	23	544	109
+2026-11	China	(not set)	(not set)	52403	20025	52745	42011	62373	61592	222977
 2026-11	China	Anhui	Hefei	7	6	7	6	6	0	20
-2026-11	China	Beijing	Beijing	21772	1981	21525	19299	10148	110190	59171
+2026-11	China	Beijing	Beijing	22565	1991	22654	20189	10418	113923	61075
 2026-11	China	Fujian	Fuzhou	5	5	5	5	5	7	17
 2026-11	China	Fujian	Xiamen	12	12	12	12	13	39	43
 2026-11	China	Gansu	Lanzhou	7	6	7	7	6	0	20
-2026-11	China	Guangdong Province	Dongguan	1865	12	1866	1622	688	10636	4878
+2026-11	China	Guangdong Province	Dongguan	1957	12	1959	1702	716	11039	5098
 2026-11	China	Guangdong Province	Foshan	5	3	6	6	51	189	109
-2026-11	China	Guangdong Province	Guangzhou	40	39	41	40	90	444	240
-2026-11	China	Guangdong Province	Shenzhen	73	67	79	75	245	1340	638
+2026-11	China	Guangdong Province	Guangzhou	41	40	42	41	91	448	246
+2026-11	China	Guangdong Province	Shenzhen	74	67	81	77	264	1444	694
 2026-11	China	Guangdong Province	Zhongshan	18	18	18	18	18	0	55
 2026-11	China	Guangdong Province	Zhuhai	9	9	9	9	9	4	32
 2026-11	China	Guangxi	Guilin	7	7	7	7	8	12	29
 2026-11	China	Guangxi	Nanning	5	5	6	6	28	49	56
 2026-11	China	Guizhou	Guiyang	6	5	6	5	10	0	32
-2026-11	China	Hainan	Haikou	2976	14	2902	2581	1162	16731	7618
-2026-11	China	Hainan	Sanya	217	2	217	188	91	1126	590
-2026-11	China	Heilongjiang	Harbin	12623	71	12407	10737	4772	72907	32691
-2026-11	China	Henan	Luoyang	55	54	55	54	54	9	168
+2026-11	China	Hainan	Haikou	3002	14	2944	2605	1171	16858	7693
+2026-11	China	Hainan	Sanya	225	2	225	194	96	1186	608
+2026-11	China	Heilongjiang	Harbin	13168	74	12935	11244	4942	75690	34076
+2026-11	China	Henan	Luoyang	60	59	60	59	59	9	184
 2026-11	China	Henan	Xinxiang	41	41	44	44	43	1	148
 2026-11	China	Henan	Zhengzhou	7	5	7	6	11	41	36
 2026-11	China	Hubei	Wuhan	21	19	21	21	98	499	233
-2026-11	China	Hunan	Changsha	12	11	13	12	17	49	81
+2026-11	China	Hunan	Changsha	13	12	14	13	18	49	84
 2026-11	China	Hunan	Xiangxi Tujia and Miao Autonomous Prefecture	10	10	11	11	12	21	41
-2026-11	China	Hunan	Zhangjiajie	11	9	11	11	15	42	45
+2026-11	China	Hunan	Zhangjiajie	12	9	12	11	15	53	46
 2026-11	China	Inner Mongolia	Hohhot	430	4	431	348	303	2475	1608
-2026-11	China	Jiangsu	Nanjing	530	15	531	466	317	3345	1671
+2026-11	China	Jiangsu	Nanjing	557	15	557	491	335	3470	1737
 2026-11	China	Jiangsu	Nantong	5	5	5	5	5	0	18
 2026-11	China	Jiangsu	Suzhou	59	12	63	51	224	942	527
 2026-11	China	Jilin	Yanbian Korean Autonomous Prefecture	63	3	63	58	17	381	138
 2026-11	China	Liaoning	Dalian	10	10	11	10	11	17	37
 2026-11	China	Shaanxi	Xi'An	5	5	5	5	19	60	46
-2026-11	China	Shandong	Qingdao	15	13	15	13	13	42	48
-2026-11	China	Shandong	Yantai	7	7	7	7	7	2	22
-2026-11	China	Shanghai	Shanghai	180	172	185	178	283	2333	900
+2026-11	China	Shandong	Qingdao	19	17	19	17	17	42	60
+2026-11	China	Shandong	Yantai	9	8	9	8	19	33	46
+2026-11	China	Shanghai	Shanghai	186	178	191	184	289	2333	919
 2026-11	China	Sichuan	Chengdu	178	52	179	158	156	5227	621
 2026-11	China	Tianjin	Tianjin	8	7	8	8	12	45	40
-2026-11	China	Xinjiang		12746	12013	12517	12479	15313	13642	55083
-2026-11	China	Xinjiang	(not set)	115507	102236	119309	115239	133697	134560	506809
-2026-11	China	Xinjiang	Kashgar Prefecture	191150	166569	191952	188898	250528	316947	955120
+2026-11	China	Xinjiang		8074	7551	7930	7873	9021	6045	30715
+2026-11	China	Xinjiang	(not set)	128926	114747	132655	128736	149675	148634	564184
+2026-11	China	Xinjiang	Kashgar Prefecture	194617	168937	192832	189908	253348	318644	964709
 2026-11	China	Xinjiang	Urumqi	13247	12464	12963	12566	20105	23013	71832
 2026-11	China	Yunnan	Dehong Dai and Jingpo Autonomous Prefecture	5	2	6	5	64	139	113
 2026-11	China	Yunnan	Kunming	10	10	11	10	10	96	38
 2026-11	China	Yunnan	Lijiang	8	8	8	8	8	50	38
-2026-11	China	Zhejiang	Hangzhou	2555	47	2567	2204	1335	16582	7796
-2026-11	China	Zhejiang	Ningbo	319	6	320	255	210	1922	1117
+2026-11	China	Zhejiang	Hangzhou	2745	48	2762	2385	1400	17480	8226
+2026-11	China	Zhejiang	Ningbo	320	6	321	256	210	1923	1118
 2026-11	Colombia	Antioquia	(not set)	18	16	18	18	17	3	53
 2026-11	Colombia	Antioquia	Amaga	7	7	7	7	7	0	21
 2026-11	Colombia	Antioquia	Bello	36	35	36	35	35	13	112
@@ -14293,14 +14297,14 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Colombia	Antioquia	Itagui	15	14	15	15	19	15	58
 2026-11	Colombia	Antioquia	La Ceja	5	4	5	5	4	143	14
 2026-11	Colombia	Antioquia	Marinilla	18	17	18	18	22	22	70
-2026-11	Colombia	Antioquia	Medellin	224	223	224	224	238	216	794
+2026-11	Colombia	Antioquia	Medellin	226	225	226	226	240	216	800
 2026-11	Colombia	Antioquia	Puerto Berrio	7	7	7	7	7	0	21
 2026-11	Colombia	Antioquia	Rionegro	11	10	11	11	14	16	45
 2026-11	Colombia	Antioquia	Turbo	6	6	6	6	6	0	19
 2026-11	Colombia	Antioquia	Yarumal	5	5	5	5	5	0	15
 2026-11	Colombia	Arauca	Arauca	7	7	7	7	7	7	28
 2026-11	Colombia	Atlantico	Barranquilla	43	39	43	43	55	75	171
-2026-11	Colombia	Bogota	Bogota	581	556	586	582	845	2029	2591
+2026-11	Colombia	Bogota	Bogota	586	561	594	589	852	2032	2613
 2026-11	Colombia	Bolivar	(not set)	6	6	6	6	11	17	31
 2026-11	Colombia	Bolivar	Cartagena	18	15	18	18	20	21	66
 2026-11	Colombia	Boyaca	(not set)	9	8	9	9	8	4	28
@@ -14314,12 +14318,14 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Colombia	Casanare	Villanueva	7	7	7	7	27	80	72
 2026-11	Colombia	Cauca	(not set)	11	11	11	11	11	5	36
 2026-11	Colombia	Cauca	Popayan	15	14	15	15	19	8	53
+2026-11	Colombia	Cauca	Santander de Quilichao	5	5	5	5	10	25	31
 2026-11	Colombia	Cesar	Valledupar	17	16	17	17	22	10	71
 2026-11	Colombia	Cordoba	Monteria	12	11	12	11	15	414	46
 2026-11	Colombia	Cundinamarca	(not set)	23	22	23	23	22	16	74
-2026-11	Colombia	Cundinamarca	Chia	16	16	16	16	21	16	64
+2026-11	Colombia	Cundinamarca	Chia	17	17	17	17	27	22	80
 2026-11	Colombia	Cundinamarca	Facatativa	11	10	11	10	22	29	53
 2026-11	Colombia	Cundinamarca	Fusagasuga	13	12	13	13	12	7	43
+2026-11	Colombia	Cundinamarca	Guaduas	5	5	5	5	5	0	15
 2026-11	Colombia	Cundinamarca	Soacha	62	62	62	62	67	75	229
 2026-11	Colombia	Cundinamarca	Zipaquira	8	8	8	8	13	26	43
 2026-11	Colombia	Huila	(not set)	6	6	6	6	11	14	34
@@ -14327,16 +14333,16 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Colombia	Huila	Pitalito	12	12	12	12	16	52	69
 2026-11	Colombia	Magdalena	(not set)	27	24	27	26	24	22	82
 2026-11	Colombia	Meta	San Martin	5	5	5	5	5	0	15
-2026-11	Colombia	Meta	Villavicencio	23	20	23	22	24	55	86
+2026-11	Colombia	Meta	Villavicencio	24	21	24	23	30	60	102
 2026-11	Colombia	Narino	(not set)	9	9	9	9	9	16	33
 2026-11	Colombia	Narino	Ipiales	5	5	5	5	5	5	18
 2026-11	Colombia	Narino	Pasto	29	28	29	29	33	44	115
 2026-11	Colombia	North Santander	(not set)	7	6	7	7	6	0	19
-2026-11	Colombia	North Santander	Cucuta	37	37	37	37	91	447	249
+2026-11	Colombia	North Santander	Cucuta	38	38	38	38	95	475	261
 2026-11	Colombia	Quindio	Armenia	17	16	17	17	16	8	53
 2026-11	Colombia	Risaralda	(not set)	7	7	7	7	7	14	27
 2026-11	Colombia	Risaralda	Dosquebradas	13	13	13	13	13	4	42
-2026-11	Colombia	Risaralda	Pereira	20	19	21	20	42	53	113
+2026-11	Colombia	Risaralda	Pereira	21	20	22	21	43	53	116
 2026-11	Colombia	Risaralda	Santa Rosa de Cabal	5	5	5	5	26	196	55
 2026-11	Colombia	Santander	Barrancabermeja	7	7	8	8	14	34	49
 2026-11	Colombia	Santander	Bucaramanga	26	25	26	26	41	31	124
@@ -14345,12 +14351,12 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Colombia	Sucre	Sincelejo	7	6	7	7	6	12	26
 2026-11	Colombia	Tolima	(not set)	6	6	6	6	6	0	18
 2026-11	Colombia	Tolima	Ibague	25	24	25	25	29	34	102
-2026-11	Colombia	Valle del Cauca	(not set)	13	13	13	13	13	11	45
+2026-11	Colombia	Valle del Cauca	(not set)	14	14	14	14	19	25	61
 2026-11	Colombia	Valle del Cauca	Buenaventura	6	5	6	5	5	0	16
-2026-11	Colombia	Valle del Cauca	Cali	177	167	177	177	445	900	1103
+2026-11	Colombia	Valle del Cauca	Cali	179	169	179	179	452	903	1121
 2026-11	Colombia	Valle del Cauca	Candelaria	5	5	5	5	10	5	27
 2026-11	Colombia	Valle del Cauca	Jamundi	24	22	24	24	25	45	85
-2026-11	Colombia	Valle del Cauca	Palmira	40	37	40	40	37	29	124
+2026-11	Colombia	Valle del Cauca	Palmira	41	38	41	41	38	29	127
 2026-11	Colombia	Valle del Cauca	Tulua	16	16	16	16	21	16	67
 2026-11	Colombia	Valle del Cauca	Yumbo	7	7	7	7	7	8	27
 2026-11	Costa Rica	Alajuela Province	(not set)	7	7	7	7	7	11	27
@@ -14361,12 +14367,12 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Czechia	Moravian-Silesian Region	Ostrava	5	4	8	6	20	74	67
 2026-11	Czechia	Prague	Prague	43	42	48	47	189	1759	478
 2026-11	Czechia	South Moravian Region	Brno	7	7	8	8	56	191	129
-2026-11	Côte d’Ivoire	Abidjan Autonomous District	Abidjan	18	16	18	18	21	29	71
+2026-11	Côte d’Ivoire	Abidjan Autonomous District	Abidjan	19	17	19	19	27	35	87
 2026-11	Denmark	Capital Region of Denmark	Copenhagen	16	16	18	17	45	129	128
-2026-11	Denmark	Central Denmark Region	Aarhus	9	9	9	9	22	323	73
+2026-11	Denmark	Central Denmark Region	Aarhus	10	10	10	10	54	365	123
 2026-11	Denmark	North Denmark Region	Aalborg	7	7	11	9	175	894	334
 2026-11	Dominican Republic	(not set)	Santiago De Los Caballeros	28	27	28	28	118	179	244
-2026-11	Dominican Republic	(not set)	Santo Domingo	53	51	55	55	77	326	342
+2026-11	Dominican Republic	(not set)	Santo Domingo	54	52	56	56	78	332	351
 2026-11	Dominican Republic	La Altagracia Province	Punta Cana	7	7	7	7	7	0	24
 2026-11	Dominican Republic	San Cristobal Province	San Cristobal	5	5	5	5	10	19	27
 2026-11	Dominican Republic	Santo Domingo Province	Santo Domingo Este	33	32	33	33	37	31	116
@@ -14381,12 +14387,12 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Ecuador	Cotopaxi	(not set)	12	11	12	11	11	0	34
 2026-11	Ecuador	El Oro	(not set)	13	12	13	13	17	12	52
 2026-11	Ecuador	El Oro	Machala	29	28	29	29	33	38	104
-2026-11	Ecuador	Esmeraldas	(not set)	26	26	26	26	36	34	112
+2026-11	Ecuador	Esmeraldas	(not set)	27	27	27	27	37	34	115
 2026-11	Ecuador	Esmeraldas	Esmeraldas	8	8	8	8	8	12	32
 2026-11	Ecuador	Esmeraldas	La Concordia	7	7	7	7	7	11	29
 2026-11	Ecuador	Guayas	(not set)	38	37	38	38	42	39	154
 2026-11	Ecuador	Guayas	Duran	40	40	40	40	40	21	137
-2026-11	Ecuador	Guayas	Guayaquil	255	251	255	254	311	227	954
+2026-11	Ecuador	Guayas	Guayaquil	259	255	259	258	325	240	991
 2026-11	Ecuador	Guayas	Milagro	22	22	22	22	27	1	78
 2026-11	Ecuador	Guayas	Naranjito	5	5	5	5	5	0	15
 2026-11	Ecuador	Imbabura	(not set)	7	7	7	7	8	12	27
@@ -14399,12 +14405,12 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Ecuador	Manabi	Flavio Alfaro	5	5	5	5	5	0	15
 2026-11	Ecuador	Manabi	Manta	18	19	19	19	25	11	70
 2026-11	Ecuador	Manabi	Portoviejo	40	40	41	41	46	43	152
-2026-11	Ecuador	Pichincha	Quito	332	327	332	332	768	643	1893
+2026-11	Ecuador	Pichincha	Quito	338	333	338	338	779	662	1931
 2026-11	Ecuador	Santa Elena	(not set)	13	13	13	13	13	9	50
 2026-11	Ecuador	Santo Domingo de los Tsachilas	(not set)	24	24	24	24	24	8	78
 2026-11	Ecuador	Tungurahua	Ambato	36	35	36	36	48	78	147
 2026-11	Egypt	Alexandria Governorate	Alexandria	8	8	11	10	18	76	57
-2026-11	Egypt	Cairo Governorate	Cairo	7	7	11	11	20	58	50
+2026-11	Egypt	Cairo Governorate	Cairo	8	8	12	12	21	70	57
 2026-11	Egypt	Cairo Governorate	New Cairo City	10	9	18	18	54	109	141
 2026-11	Egypt	Giza Governorate	Giza	5	4	5	5	9	7	26
 2026-11	El Salvador	La Libertad Department	Santa Tecla	12	12	12	12	27	16	73
@@ -14413,15 +14419,15 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	El Salvador	San Salvador Department	Ilopango	5	5	5	5	5	4	19
 2026-11	El Salvador	San Salvador Department	Mejicanos	8	8	8	8	8	3	27
 2026-11	El Salvador	San Salvador Department	San Salvador	33	33	33	33	62	70	180
-2026-11	Estonia	Harju County	Tallinn	10	10	12	12	70	191	160
-2026-11	Ethiopia	Addis Ababa	Addis Ababa	24	20	26	26	57	85	200
-2026-11	Finland			8	8	8	8	10	0	61
-2026-11	Finland	(not set)	(not set)	81	81	84	84	86	0	587
-2026-11	Finland	Uusimaa	Helsinki	11	10	11	11	108	380	228
+2026-11	Estonia	Harju County	Tallinn	11	11	13	13	93	225	203
+2026-11	Ethiopia	Addis Ababa	Addis Ababa	27	23	29	29	65	119	232
+2026-11	Finland			7	7	7	7	7	0	49
+2026-11	Finland	(not set)	(not set)	90	90	93	93	97	0	655
+2026-11	Finland	Uusimaa	Helsinki	12	11	12	12	110	401	234
 2026-11	France	(not set)	(not set)	31	30	32	32	41	32	122
 2026-11	France	Auvergne-Rhone-Alpes	(not set)	6	5	25	25	29	24	61
 2026-11	France	Auvergne-Rhone-Alpes	Clermont-Ferrand	6	5	10	9	23	53	80
-2026-11	France	Auvergne-Rhone-Alpes	Grenoble	8	6	11	11	166	617	307
+2026-11	France	Auvergne-Rhone-Alpes	Grenoble	7	6	11	11	166	617	307
 2026-11	France	Auvergne-Rhone-Alpes	Lyon	16	14	18	16	135	1158	252
 2026-11	France	Auvergne-Rhone-Alpes	Saint-Etienne	7	7	7	7	7	15	26
 2026-11	France	Bourgogne-Franche-Comte	(not set)	5	5	5	5	12	51	73
@@ -14433,10 +14439,10 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	France	Ile-de-France	(not set)	14	11	14	14	16	41	54
 2026-11	France	Ile-de-France	Argenteuil	11	11	13	13	314	1907	500
 2026-11	France	Ile-de-France	Asnieres-sur-Seine	6	5	7	6	33	118	70
-2026-11	France	Ile-de-France	Gif-sur-Yvette	5	4	11	7	145	670	304
+2026-11	France	Ile-de-France	Gif-sur-Yvette	6	5	12	8	146	670	307
 2026-11	France	Ile-de-France	Nanterre	5	5	5	5	5	0	15
-2026-11	France	Ile-de-France	Paris	71	65	87	83	182	1083	554
-2026-11	France	Ile-de-France	Saint-Denis	8	7	8	8	7	0	22
+2026-11	France	Ile-de-France	Paris	72	66	88	84	183	1087	558
+2026-11	France	Ile-de-France	Saint-Denis	9	8	9	9	9	16	28
 2026-11	France	Normandy	(not set)	13	13	13	13	18	3	51
 2026-11	France	Nouvelle-Aquitaine	(not set)	7	6	7	7	14	22	44
 2026-11	France	Nouvelle-Aquitaine	Bordeaux	5	5	5	5	5	82	18
@@ -14447,24 +14453,24 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	France	Pays de la Loire	Nantes	6	6	6	6	6	0	18
 2026-11	France	Provence-Alpes-Cote d'Azur	Aix-en-Provence	6	5	6	6	24	129	58
 2026-11	France	Provence-Alpes-Cote d'Azur	Avignon	5	4	5	5	4	0	14
-2026-11	France	Provence-Alpes-Cote d'Azur	Marseille	26	23	26	26	38	62	157
+2026-11	France	Provence-Alpes-Cote d'Azur	Marseille	27	24	28	27	42	446	176
 2026-11	France	Provence-Alpes-Cote d'Azur	Nice	15	15	19	16	150	489	277
-2026-11	Gabon	Estuaire	Libreville	16	12	16	15	21	11	65
+2026-11	Gabon	Estuaire	Libreville	17	13	17	16	27	15	80
 2026-11	Georgia	Adjara	Batumi	5	6	6	6	16	80	48
 2026-11	Georgia	Tbilisi	Tbilisi	23	23	26	25	1106	2077	1776
 2026-11	Germany	(not set)	(not set)	57	54	74	72	314	1429	833
 2026-11	Germany	Baden-Wurttemberg	74869	5	5	5	5	5	0	15
-2026-11	Germany	Baden-Wurttemberg	Heidelberg	12	11	17	15	52	125	140
+2026-11	Germany	Baden-Wurttemberg	Heidelberg	13	12	18	16	53	125	143
 2026-11	Germany	Baden-Wurttemberg	Mannheim	7	4	7	7	10	2	35
 2026-11	Germany	Baden-Wurttemberg	Stuttgart	5	5	5	5	20	22	46
 2026-11	Germany	Bavaria	Augsburg	6	5	6	6	5	0	16
 2026-11	Germany	Bavaria	Munich	40	38	48	44	222	1166	549
 2026-11	Germany	Bavaria	Nuremberg	9	6	10	10	33	180	97
 2026-11	Germany	Bavaria	Planegg	5	3	8	5	151	634	319
-2026-11	Germany	Berlin	Berlin	80	70	94	92	520	1795	1205
+2026-11	Germany	Berlin	Berlin	82	72	96	94	543	1888	1260
 2026-11	Germany	Bremen	Bremen	9	9	9	9	14	6	42
 2026-11	Germany	Hamburg	Hamburg	44	44	50	48	138	1956	332
-2026-11	Germany	Hessen	Frankfurt am Main	1939	1913	1933	1926	2319	2619	6696
+2026-11	Germany	Hessen	Frankfurt am Main	1945	1920	1940	1933	2326	2619	6720
 2026-11	Germany	Hessen	Giessen	5	5	6	5	39	333	100
 2026-11	Germany	Hessen	Wiesbaden	6	5	6	6	7	14	20
 2026-11	Germany	Lower Saxony	Braunschweig	6	6	7	6	55	196	111
@@ -14473,6 +14479,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Germany	Lower Saxony	Hanover	12	12	12	12	12	19	38
 2026-11	Germany	North Rhine-Westphalia	(not set)	6	4	11	11	59	200	141
 2026-11	Germany	North Rhine-Westphalia	Aachen	7	5	19	18	374	1155	737
+2026-11	Germany	North Rhine-Westphalia	Bielefeld	5	4	5	5	10	158	31
 2026-11	Germany	North Rhine-Westphalia	Bochum	5	5	7	6	123	530	209
 2026-11	Germany	North Rhine-Westphalia	Cologne	35	31	56	51	443	6962	1318
 2026-11	Germany	North Rhine-Westphalia	Dortmund	8	7	9	9	36	170	86
@@ -14483,6 +14490,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Germany	North Rhine-Westphalia	Munster	12	8	21	20	628	4175	1177
 2026-11	Germany	Rhineland-Palatinate	Mainz	8	6	12	11	526	2499	849
 2026-11	Germany	Saarland	Saarbrucken	6	6	6	6	16	46	41
+2026-11	Germany	Saxony	Dresden	5	4	5	5	8	32	32
 2026-11	Germany	Saxony	Hoyerswerda	5	3	5	5	35	48	72
 2026-11	Germany	Saxony	Leipzig	10	7	19	15	181	2702	378
 2026-11	Germany	Schleswig-Holstein	Norderstedt	5	5	6	6	63	373	128
@@ -14491,23 +14499,24 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Guatemala	Chiquimula Department	Esquipulas	9	9	9	9	9	24	33
 2026-11	Guatemala	Guatemala Department	Guatemala City	18	18	18	18	37	148	114
 2026-11	Guatemala	Izabal Department	Puerto Barrios	6	5	6	5	5	0	17
-2026-11	Guyana	Demerara-Mahaica	Georgetown	5	5	5	5	10	33	32
+2026-11	Guyana	Demerara-Mahaica	Georgetown	6	6	6	6	16	58	48
+2026-11	Haiti	Ouest Department	Port-au-Prince	5	5	5	5	5	0	15
 2026-11	Honduras	Cortes Department	San Pedro Sula	6	6	6	6	6	2	20
 2026-11	Honduras	Francisco Morazan Department	Tegucigalpa	7	6	7	7	7	6	23
-2026-11	Hong Kong		Hong Kong	12256	9999	12105	9938	32563	25999	134628
-2026-11	Hong Kong	(not set)	(not set)	543	541	545	545	552	709	1773
-2026-11	Hong Kong	(not set)	Hong Kong	280759	202826	278287	216714	691732	572674	2747365
+2026-11	Hong Kong		Hong Kong	11377	9822	11769	10022	31835	26301	135439
+2026-11	Hong Kong	(not set)	(not set)	544	541	546	546	564	735	1800
+2026-11	Hong Kong	(not set)	Hong Kong	294157	214433	291736	228528	729328	603029	2903603
 2026-11	Hungary	Budapest	Budapest	23	22	31	28	124	486	306
-2026-11	India	(not set)	(not set)	20	19	22	21	109	495	273
+2026-11	India	(not set)	(not set)	21	20	23	22	110	499	277
 2026-11	India	Andhra Pradesh	(not set)	9	9	10	10	80	248	161
 2026-11	India	Assam	Guwahati	10	9	10	10	87	495	208
 2026-11	India	Bihar	Patna	14	14	15	15	156	459	352
-2026-11	India	Delhi	Delhi	66	62	74	70	486	2259	1152
+2026-11	India	Delhi	Delhi	67	63	75	71	492	2265	1168
 2026-11	India	Delhi	New Delhi	16	15	17	17	57	341	174
 2026-11	India	Gujarat	Ahmedabad	29	27	36	33	137	1264	380
 2026-11	India	Gujarat	Surat	7	7	8	7	35	290	120
 2026-11	India	Haryana	Gurugram	12	10	13	11	24	72	83
-2026-11	India	Karnataka	Bengaluru	112	96	129	121	723	5050	1914
+2026-11	India	Karnataka	Bengaluru	113	97	130	122	762	5105	1984
 2026-11	India	Karnataka	Mangaluru	5	5	8	8	21	66	64
 2026-11	India	Karnataka	Mysuru	9	9	9	9	57	148	165
 2026-11	India	Kerala	(not set)	5	5	5	5	22	90	53
@@ -14517,34 +14526,34 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	India	Madhya Pradesh	Bhopal	5	5	5	5	38	141	85
 2026-11	India	Madhya Pradesh	Indore	18	16	25	23	131	1399	344
 2026-11	India	Maharashtra	(not set)	9	9	9	9	77	548	193
-2026-11	India	Maharashtra	Mumbai	52	46	62	62	307	2648	782
+2026-11	India	Maharashtra	Mumbai	55	49	65	65	315	2701	806
 2026-11	India	Maharashtra	Nagpur	6	4	7	6	8	24	29
 2026-11	India	Maharashtra	Pimpri-Chinchwad	11	11	12	12	63	180	149
-2026-11	India	Maharashtra	Pune	29	25	32	29	72	507	219
-2026-11	India	Odisha	Bhubaneswar	10	9	12	11	129	384	269
+2026-11	India	Maharashtra	Pune	31	27	34	31	112	678	360
+2026-11	India	Odisha	Bhubaneswar	11	10	13	12	130	384	272
 2026-11	India	Punjab	(not set)	7	6	8	8	24	141	85
 2026-11	India	Punjab	Amritsar	5	5	5	5	15	53	46
 2026-11	India	Punjab	Jalandhar	5	5	5	5	10	49	29
-2026-11	India	Punjab	Ludhiana	23	23	27	26	79	353	256
-2026-11	India	Punjab	Sahibzada Ajit Singh Nagar	6	5	8	7	87	313	159
+2026-11	India	Punjab	Ludhiana	25	25	29	28	86	364	281
+2026-11	India	Punjab	Sahibzada Ajit Singh Nagar	7	5	9	8	92	326	175
 2026-11	India	Rajasthan	Jaipur	17	16	20	20	184	1061	412
-2026-11	India	Tamil Nadu	Chennai	54	52	60	59	408	2234	951
+2026-11	India	Tamil Nadu	Chennai	56	54	62	61	423	2308	986
 2026-11	India	Tamil Nadu	Coimbatore	8	8	8	8	43	157	117
-2026-11	India	Telangana	Hyderabad	38	36	50	50	434	1759	903
+2026-11	India	Telangana	Hyderabad	41	39	53	53	458	1827	954
 2026-11	India	Uttar Pradesh	(not set)	7	5	15	14	31	222	76
-2026-11	India	Uttar Pradesh	Agra	13	12	24	23	246	1053	760
+2026-11	India	Uttar Pradesh	Agra	13	12	25	24	255	1054	790
 2026-11	India	Uttar Pradesh	Ghaziabad	6	6	8	7	42	150	121
 2026-11	India	Uttar Pradesh	Kanpur	7	7	9	8	47	223	107
 2026-11	India	Uttar Pradesh	Lucknow	19	19	21	20	126	645	272
-2026-11	India	Uttar Pradesh	Noida	8	6	10	10	100	458	227
-2026-11	India	West Bengal	(not set)	5	4	5	5	16	172	55
+2026-11	India	Uttar Pradesh	Noida	8	6	11	10	100	458	229
+2026-11	India	West Bengal	(not set)	6	5	6	6	24	1174	77
 2026-11	India	West Bengal	Durgapur	6	5	6	6	70	565	125
 2026-11	India	West Bengal	Kolkata	24	20	25	25	218	638	458
 2026-11	Indonesia	Aceh	Banda Aceh	10	10	10	10	24	57	60
 2026-11	Indonesia	Aceh	Lhokseumawe	11	10	11	11	10	0	32
 2026-11	Indonesia	Bali	Denpasar	22	21	22	22	23	23	77
 2026-11	Indonesia	Banten	South Tangerang	18	18	18	18	117	189	289
-2026-11	Indonesia	Banten	Tangerang	26	25	27	27	90	276	228
+2026-11	Indonesia	Banten	Tangerang	27	26	28	28	96	283	244
 2026-11	Indonesia	Central Java	(not set)	19	18	19	19	19	40	61
 2026-11	Indonesia	Central Java	Banjarnegara	7	7	7	7	7	0	21
 2026-11	Indonesia	Central Java	Blora	6	6	6	6	6	0	19
@@ -14561,7 +14570,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Indonesia	Central Kalimantan	(not set)	7	5	7	7	5	0	17
 2026-11	Indonesia	Central Kalimantan	Palangkaraya	12	10	12	12	11	99	34
 2026-11	Indonesia	Central Sulawesi	Palu	5	4	5	5	28	19	54
-2026-11	Indonesia	East Java	(not set)	41	39	41	41	47	170	155
+2026-11	Indonesia	East Java	(not set)	42	40	42	42	48	170	158
 2026-11	Indonesia	East Java	Banyuwangi	6	6	6	6	6	0	18
 2026-11	Indonesia	East Java	Blitar	5	5	5	5	5	0	15
 2026-11	Indonesia	East Java	Jember	15	15	15	15	15	11	51
@@ -14571,17 +14580,17 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Indonesia	East Java	Malang	29	27	29	29	58	250	191
 2026-11	Indonesia	East Java	Ngawi	5	5	5	5	5	0	15
 2026-11	Indonesia	East Java	Pasuruan	9	9	9	9	9	29	36
-2026-11	Indonesia	East Java	Surabaya	64	61	65	64	391	693	758
+2026-11	Indonesia	East Java	Surabaya	65	62	68	67	394	693	765
 2026-11	Indonesia	East Java	Tulungagung	10	10	10	10	10	45	35
 2026-11	Indonesia	East Kalimantan	Balikpapan	13	13	13	13	17	186	55
 2026-11	Indonesia	East Kalimantan	Samarinda	9	8	10	10	27	94	89
-2026-11	Indonesia	Jakarta	Jakarta	126	124	135	132	420	3739	1206
+2026-11	Indonesia	Jakarta	Jakarta	127	125	136	133	421	3739	1209
 2026-11	Indonesia	Jambi	(not set)	7	6	7	7	6	18	30
 2026-11	Indonesia	Lampung	(not set)	11	10	11	11	10	0	31
 2026-11	Indonesia	Lampung	Bandar Lampung	8	8	8	8	23	48	61
 2026-11	Indonesia	North Sulawesi	Manado	5	5	5	5	118	209	213
 2026-11	Indonesia	North Sumatra	(not set)	6	5	6	6	5	1	17
-2026-11	Indonesia	North Sumatra	Medan	76	72	79	78	102	202	326
+2026-11	Indonesia	North Sumatra	Medan	77	73	80	79	106	244	343
 2026-11	Indonesia	Riau	(not set)	23	22	22	22	25	29	80
 2026-11	Indonesia	Riau	Dumai	12	12	12	12	25	79	72
 2026-11	Indonesia	Riau	Pekanbaru	23	23	23	23	100	152	210
@@ -14592,15 +14601,15 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Indonesia	South Kalimantan	Banjarmasin	11	11	11	11	12	34	42
 2026-11	Indonesia	South Sulawesi	Makassar	21	20	21	21	97	268	190
 2026-11	Indonesia	South Sumatra	Palembang	26	26	26	26	29	78	101
-2026-11	Indonesia	Special Region of Yogyakarta	Banguntapan	468	461	468	466	499	183	1526
+2026-11	Indonesia	Special Region of Yogyakarta	Banguntapan	469	462	469	467	500	183	1529
 2026-11	Indonesia	Special Region of Yogyakarta	Depok	19	17	19	19	37	139	126
 2026-11	Indonesia	Special Region of Yogyakarta	Wonosari	28	28	28	28	28	0	84
 2026-11	Indonesia	Special Region of Yogyakarta	Yogyakarta	6	6	6	6	6	8	19
 2026-11	Indonesia	West Java	(not set)	12	11	12	12	16	10	46
 2026-11	Indonesia	West Java	Bandung	48	48	48	48	146	234	346
 2026-11	Indonesia	West Java	Bekasi	13	13	13	13	88	265	217
-2026-11	Indonesia	West Java	Bekasi Regency	15	15	18	18	35	103	89
-2026-11	Indonesia	West Java	Bogor	7	6	8	7	53	724	114
+2026-11	Indonesia	West Java	Bekasi Regency	16	16	19	19	53	159	122
+2026-11	Indonesia	West Java	Bogor	8	7	9	8	54	724	117
 2026-11	Indonesia	West Java	Central Jampang	5	4	5	5	5	0	13
 2026-11	Indonesia	West Java	Cikampek	7	6	7	7	6	0	19
 2026-11	Indonesia	West Java	Cirebon	6	6	6	6	6	0	18
@@ -14608,45 +14617,46 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Indonesia	West Java	Sukabumi	5	5	5	5	10	36	29
 2026-11	Indonesia	West Java	Tasikmalaya	6	6	6	6	6	0	18
 2026-11	Indonesia	West Kalimantan	(not set)	5	5	5	5	5	15	21
-2026-11	Indonesia	West Kalimantan	Pontianak	16	16	17	17	70	367	171
+2026-11	Indonesia	West Kalimantan	Pontianak	17	17	18	18	71	384	175
 2026-11	Indonesia	West Sumatra	Bukittinggi	8	8	8	8	8	0	24
 2026-11	Indonesia	West Sumatra	Padang	8	7	8	8	29	53	65
 2026-11	Iran	(not set)	(not set)	8	7	8	8	86	305	169
-2026-11	Iran	(not set)	Tehran	32	26	33	32	368	1382	765
+2026-11	Iran	(not set)	Tehran	35	29	36	35	383	1679	894
 2026-11	Iran	East Azerbaijan Province	(not set)	5	0	5	0	0	25	5
-2026-11	Iraq	Baghdad Governorate	Baghdad	46	41	48	47	205	777	548
+2026-11	Iraq	Baghdad Governorate	Baghdad	49	44	51	50	218	796	587
 2026-11	Iraq	Basra Governorate	Basrah	9	8	9	9	56	316	130
 2026-11	Iraq	Erbil Governorate	Erbil	10	9	10	9	30	204	98
-2026-11	Iraq	Karbala Governorate	(not set)	7	6	8	8	17	35	54
+2026-11	Iraq	Karbala Governorate	(not set)	8	7	9	9	18	45	62
 2026-11	Iraq	Nineveh Governorate	(not set)	10	9	11	11	39	67	118
 2026-11	Ireland	County Cork	Cork	7	7	7	7	226	360	369
-2026-11	Ireland	County Dublin	Dublin	96	90	106	104	543	2010	1408
+2026-11	Ireland	County Dublin	Dublin	99	93	109	107	555	2048	1446
 2026-11	Ireland	Limerick	Limerick	5	4	6	6	46	211	124
 2026-11	Israel	Center District	Holon	5	5	7	6	13	35	44
 2026-11	Israel	Center District	Netanya	7	6	7	7	11	29	38
 2026-11	Israel	Center District	Petah Tikva	11	10	11	11	69	127	150
 2026-11	Israel	Center District	Rishon LeZion	13	12	14	13	58	108	137
 2026-11	Israel	Haifa District	Haifa	11	9	21	18	74	376	220
-2026-11	Israel	Jerusalem District	Jerusalem	19	18	19	19	38	69	122
+2026-11	Israel	Jerusalem District	Jerusalem	20	19	20	20	60	143	170
 2026-11	Israel	South District	Yeruham	9	8	9	9	17	17	49
 2026-11	Israel	Tel Aviv District	Ramat Gan	7	7	8	7	65	166	165
-2026-11	Israel	Tel Aviv District	Ramat Hasharon	7	8	12	12	61	383	136
-2026-11	Israel	Tel Aviv District	Tel Aviv-Yafo	37	35	42	41	203	931	462
+2026-11	Israel	Tel Aviv District	Ramat Hasharon	8	8	13	13	62	383	138
+2026-11	Israel	Tel Aviv District	Tel Aviv-Yafo	38	36	43	42	209	943	478
 2026-11	Italy	(not set)	(not set)	11	9	17	14	46	104	165
 2026-11	Italy	Campania	Naples	19	18	19	19	18	0	60
 2026-11	Italy	Emilia-Romagna	Bologna	6	5	6	6	54	103	102
 2026-11	Italy	Lazio	Rome	21	17	23	21	283	742	539
 2026-11	Italy	Liguria	Genoa	9	7	10	9	64	124	164
 2026-11	Italy	Lombardy	(not set)	7	6	7	7	13	61	41
-2026-11	Italy	Lombardy	Milan	44	43	51	50	355	1018	863
+2026-11	Italy	Lombardy	Milan	45	44	52	51	356	1018	866
 2026-11	Italy	Piedmont	Turin	13	12	18	16	65	326	217
 2026-11	Italy	Tuscany	Florence	5	4	5	5	7	47	32
-2026-11	Jamaica	St. Andrew Parish	Kingston	25	24	26	25	55	81	150
-2026-11	Jamaica	St. Catherine Parish	(not set)	9	8	9	9	27	132	86
+2026-11	Jamaica	St. Andrew Parish	Kingston	27	26	28	27	62	97	173
+2026-11	Jamaica	St. Catherine Parish	(not set)	10	9	10	10	28	132	89
 2026-11	Japan	(not set)	(not set)	43	33	43	38	50	77	159
 2026-11	Japan	Aichi	Nagoya	5	5	5	5	20	69	46
 2026-11	Japan	Kanagawa	Yokohama	7	6	19	18	981	4554	2387
 2026-11	Japan	Kyoto	Kyoto	7	7	7	7	14	117	52
+2026-11	Japan	Nagano		5	4	5	4	4	0	13
 2026-11	Japan	Nagano	(not set)	109	98	109	103	107	29	347
 2026-11	Japan	Nagano	Matsumoto	12	12	12	12	12	0	37
 2026-11	Japan	Nagano	Tateshina	10	10	10	10	10	0	30
@@ -14664,34 +14674,35 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Japan	Tokyo	Shinagawa City	6	6	6	6	85	111	171
 2026-11	Japan	Tokyo	Shinjuku City	100	96	103	101	466	1410	887
 2026-11	Japan	Tokyo	Suginami City	435	422	436	430	436	34	1346
-2026-11	Jordan	Amman Governorate	Amman	28	24	29	29	54	148	178
+2026-11	Jordan	Amman Governorate	Amman	31	27	32	32	67	157	213
 2026-11	Kazakhstan	(not set)	Semey	7	7	7	7	8	48	30
 2026-11	Kazakhstan	Almaty Region	Almaty	32	28	33	33	154	300	356
 2026-11	Kazakhstan	Astana	Astana	20	19	21	21	44	298	135
 2026-11	Kazakhstan	East Kazakhstan Region	Oskemen	5	3	5	5	3	0	11
 2026-11	Kazakhstan	Karaganda Region	Karaganda	8	8	8	8	8	0	25
 2026-11	Kazakhstan	Kostanay Region	Kostanay	6	4	6	6	7	8	25
-2026-11	Kazakhstan	Pavlodar Region	Pavlodar	9	8	9	9	13	5	38
+2026-11	Kazakhstan	Pavlodar Region	Pavlodar	10	9	10	10	31	39	81
 2026-11	Kenya	Kisumu County	Kisumu	7	7	7	7	11	4	32
 2026-11	Kenya	Mombasa County	Mombasa	7	6	7	6	20	18	59
-2026-11	Kenya	Nairobi County	Nairobi	80	74	82	82	137	227	418
+2026-11	Kenya	Nairobi County	Nairobi	82	76	84	84	139	292	425
 2026-11	Kenya	Nakuru County	Nakuru	8	8	8	8	18	11	50
 2026-11	Kenya	Uasin Gishu County	Eldoret	5	5	5	5	10	55	61
 2026-11	Kosovo	District of Prizren	(not set)	9	8	10	10	60	169	152
 2026-11	Kuwait	Al Ahmadi Governorate	Mangaf	7	7	7	7	7	0	21
 2026-11	Kuwait	Al Farwaniyah Governorate	Al Farwaniyah	11	11	11	11	11	0	34
 2026-11	Kuwait	Al Jahra Governorate	Al Jahra	7	7	7	7	106	130	158
-2026-11	Kuwait	Hawalli Governorate	Hawally	9	8	9	9	13	5	38
+2026-11	Kuwait	Hawalli Governorate	Hawally	10	9	10	10	14	6	43
 2026-11	Kuwait	Hawalli Governorate	Jabriya	10	10	10	10	15	10	48
 2026-11	Kuwait	Hawalli Governorate	Salmiya	42	38	42	42	56	57	169
 2026-11	Kyrgyzstan	Bishkek City	Bishkek	14	11	15	13	22	121	75
-2026-11	Laos	Vientiane Prefecture	Vientiane	22	21	22	22	25	16	79
+2026-11	Laos	Vientiane Prefecture	Vientiane	23	22	23	23	26	16	82
 2026-11	Latvia	Riga	Riga	17	17	18	18	122	343	255
 2026-11	Lebanon	Beirut Governorate	Beirut	19	17	19	19	33	532	114
+2026-11	Lithuania	Kaunas County	Kaunas	5	3	5	5	7	27	24
 2026-11	Lithuania	Klaipeda County	Klaipeda	6	5	6	6	36	74	91
-2026-11	Lithuania	Vilnius County	Vilnius	38	38	41	41	99	415	248
-2026-11	Macao	(not set)	Macau	7	6	7	7	7	26	27
-2026-11	Malaysia	Federal Territory of Kuala Lumpur	Kuala Lumpur	380	369	381	381	602	1189	1689
+2026-11	Lithuania	Vilnius County	Vilnius	40	39	43	43	101	415	253
+2026-11	Macao	(not set)	Macau	8	7	8	8	8	26	30
+2026-11	Malaysia	Federal Territory of Kuala Lumpur	Kuala Lumpur	382	371	383	383	604	1203	1700
 2026-11	Malaysia	Johor	Batu Pahat	5	5	5	5	5	0	15
 2026-11	Malaysia	Johor	Johor Bahru	30	30	30	30	35	40	108
 2026-11	Malaysia	Johor	Kluang	5	5	5	5	5	0	15
@@ -14699,6 +14710,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Malaysia	Kedah	Alor Setar	6	6	6	6	6	26	22
 2026-11	Malaysia	Kedah	Sungai Petani	9	7	9	9	8	24	29
 2026-11	Malaysia	Malacca	Malacca	11	11	11	11	11	0	33
+2026-11	Malaysia	Negeri Sembilan	Seremban	5	4	5	5	4	6	13
 2026-11	Malaysia	Pahang	Chini	6	6	6	6	6	0	18
 2026-11	Malaysia	Pahang	Kuantan	14	14	14	14	19	135	71
 2026-11	Malaysia	Penang	Bayan Lepas	17	15	18	18	17	2	57
@@ -14706,9 +14718,9 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Malaysia	Penang	Butterworth	8	8	8	8	8	5	27
 2026-11	Malaysia	Perak	Ipoh	23	22	23	23	130	512	249
 2026-11	Malaysia	Sabah	Donggongon	5	4	5	4	4	13	14
-2026-11	Malaysia	Sabah	Kota Kinabalu	23	20	23	23	35	89	106
+2026-11	Malaysia	Sabah	Kota Kinabalu	24	21	24	24	37	112	112
 2026-11	Malaysia	Sabah	Sandakan	5	5	5	5	5	59	22
-2026-11	Malaysia	Sarawak	Kuching	38	37	38	37	85	260	210
+2026-11	Malaysia	Sarawak	Kuching	39	38	40	39	131	382	299
 2026-11	Malaysia	Sarawak	Miri	9	9	9	9	11	17	37
 2026-11	Malaysia	Selangor	Ampang Jaya	17	16	17	16	17	30	54
 2026-11	Malaysia	Selangor	Banting	5	5	5	5	5	0	16
@@ -14717,10 +14729,10 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Malaysia	Selangor	Kajang	28	25	28	27	36	44	113
 2026-11	Malaysia	Selangor	Klang	16	13	16	16	13	1	44
 2026-11	Malaysia	Selangor	Petaling Jaya	26	24	26	26	24	12	75
-2026-11	Malaysia	Selangor	Puchong	27	25	27	27	25	25	79
+2026-11	Malaysia	Selangor	Puchong	28	26	28	28	26	25	82
 2026-11	Malaysia	Selangor	Rawang	10	10	10	10	10	13	35
 2026-11	Malaysia	Selangor	Semenyih	8	8	8	8	58	82	117
-2026-11	Malaysia	Selangor	Shah Alam	43	43	43	43	92	140	251
+2026-11	Malaysia	Selangor	Shah Alam	45	45	45	45	94	140	257
 2026-11	Malaysia	Selangor	Subang Jaya	8	7	8	8	8	1	22
 2026-11	Maldives	Male	Male	5	5	5	5	14	110	51
 2026-11	Mali	Koulikoro Region	Kalabancoro	11	9	11	11	9	0	29
@@ -14736,16 +14748,17 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Mexico	Coahuila	Saltillo	11	11	11	11	11	0	33
 2026-11	Mexico	Coahuila	Torreon	16	15	21	18	83	362	187
 2026-11	Mexico	Durango	Durango	6	5	6	6	16	212	87
+2026-11	Mexico	Guanajuato	(not set)	5	5	5	5	8	42	28
 2026-11	Mexico	Guanajuato	Celaya	9	9	9	9	9	0	27
 2026-11	Mexico	Guanajuato	Leon	33	29	34	32	32	25	114
-2026-11	Mexico	Hidalgo	(not set)	17	16	17	16	45	67	115
+2026-11	Mexico	Hidalgo	(not set)	18	17	18	17	46	71	124
 2026-11	Mexico	Hidalgo	Pachuca	16	15	16	16	15	58	56
 2026-11	Mexico	Jalisco	(not set)	7	7	7	7	7	4	26
 2026-11	Mexico	Jalisco	Ciudad Guzman	5	5	5	5	5	0	17
-2026-11	Mexico	Jalisco	Guadalajara	27	25	27	27	65	102	159
+2026-11	Mexico	Jalisco	Guadalajara	28	26	28	28	66	109	167
 2026-11	Mexico	Jalisco	Tonala	10	10	10	10	10	5	31
 2026-11	Mexico	Jalisco	Zapopan	15	15	15	15	29	118	87
-2026-11	Mexico	Mexico City	Mexico City	257	238	262	257	457	2167	1252
+2026-11	Mexico	Mexico City	Mexico City	258	239	263	258	458	2168	1257
 2026-11	Mexico	Michoacan	(not set)	5	5	5	5	5	0	16
 2026-11	Mexico	Michoacan	Morelia	15	14	15	15	24	81	70
 2026-11	Mexico	Michoacan	Uruapan	8	8	8	8	10	101	32
@@ -14753,7 +14766,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Mexico	Nayarit	Tepic	5	5	5	5	31	99	74
 2026-11	Mexico	Nuevo Leon	Ciudad Apodaca	10	9	10	10	13	59	50
 2026-11	Mexico	Nuevo Leon	General Escobedo	7	6	7	7	108	202	180
-2026-11	Mexico	Nuevo Leon	Guadalupe	11	11	11	11	25	145	74
+2026-11	Mexico	Nuevo Leon	Guadalupe	12	12	12	12	26	145	77
 2026-11	Mexico	Nuevo Leon	Juarez	8	6	8	8	8	5	22
 2026-11	Mexico	Nuevo Leon	Monterrey	21	20	21	20	21	92	71
 2026-11	Mexico	Nuevo Leon	San Nicolas de los Garza	8	8	8	8	8	21	27
@@ -14761,18 +14774,18 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Mexico	Puebla	(not set)	9	9	9	9	11	23	36
 2026-11	Mexico	Puebla	Puebla	29	27	30	30	63	195	163
 2026-11	Mexico	Queretaro	San Juan del Rio	6	6	6	6	14	53	37
-2026-11	Mexico	Queretaro	Santiago de Queretaro	31	29	33	32	99	410	274
+2026-11	Mexico	Queretaro	Santiago de Queretaro	32	30	34	33	100	410	277
 2026-11	Mexico	Quintana Roo	Cancun	8	8	8	8	10	67	39
 2026-11	Mexico	San Luis Potosi	San Luis Potosi	8	6	8	7	12	126	53
 2026-11	Mexico	Sinaloa	Culiacan	5	5	5	5	19	86	54
 2026-11	Mexico	Sinaloa	Mazatlan	6	6	7	6	59	256	125
-2026-11	Mexico	State of Mexico	(not set)	20	17	22	22	68	438	188
+2026-11	Mexico	State of Mexico	(not set)	21	18	23	23	73	452	203
 2026-11	Mexico	State of Mexico	Chimalhuacan	13	13	13	13	13	0	40
 2026-11	Mexico	State of Mexico	Ciudad Lopez Mateos	8	7	8	8	7	0	23
 2026-11	Mexico	State of Mexico	Ciudad Nezahualcoyotl	14	13	14	14	22	33	66
 2026-11	Mexico	State of Mexico	Ciudad Nicolas Romero	9	9	9	9	14	23	40
 2026-11	Mexico	State of Mexico	Coacalco	11	12	12	12	17	93	51
-2026-11	Mexico	State of Mexico	Cuautitlan Izcalli	10	10	10	10	10	5	32
+2026-11	Mexico	State of Mexico	Cuautitlan Izcalli	11	11	11	11	11	22	39
 2026-11	Mexico	State of Mexico	Ecatepec de Morelos	49	42	49	49	42	22	145
 2026-11	Mexico	State of Mexico	Naucalpan de Juarez	11	11	21	20	71	60	196
 2026-11	Mexico	State of Mexico	Ojo de Agua	11	11	11	11	11	51	43
@@ -14790,33 +14803,33 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Mexico	Yucatan	Merida	6	6	6	6	6	4	19
 2026-11	Moldova	Chisinau	Chisinau	8	8	8	8	26	140	81
 2026-11	Mongolia	Ulaanbaatar	Ulaanbaatar	30	30	33	33	160	745	518
-2026-11	Morocco	Beni Mellal-Khenifra	Beni-Mellal	5	4	5	5	10	5	26
-2026-11	Morocco	Casablanca-Settat	Casablanca	109	97	109	107	283	707	770
+2026-11	Morocco	Beni Mellal-Khenifra	Beni-Mellal	6	5	6	6	11	12	33
+2026-11	Morocco	Casablanca-Settat	Casablanca	115	103	115	113	299	722	817
 2026-11	Morocco	Casablanca-Settat	El Jadida	7	6	7	7	6	0	19
 2026-11	Morocco	Fez-Meknes	Fes	18	14	18	18	39	37	114
 2026-11	Morocco	Fez-Meknes	Meknes	17	16	17	17	41	43	114
 2026-11	Morocco	Marrakesh-Safi	Marrakesh	48	42	48	47	73	61	222
 2026-11	Morocco	Oriental	Oujda	15	13	15	15	28	42	81
-2026-11	Morocco	Rabat-Sale-Kenitra	Kenitra	13	10	13	13	15	5	46
-2026-11	Morocco	Rabat-Sale-Kenitra	Rabat	22	19	22	21	49	105	119
-2026-11	Morocco	Rabat-Sale-Kenitra	Sale	15	12	15	15	23	25	74
+2026-11	Morocco	Rabat-Sale-Kenitra	Kenitra	15	12	15	15	17	5	52
+2026-11	Morocco	Rabat-Sale-Kenitra	Rabat	24	20	24	23	64	215	146
+2026-11	Morocco	Rabat-Sale-Kenitra	Sale	16	12	16	16	37	94	104
 2026-11	Morocco	Rabat-Sale-Kenitra	Temara	19	15	19	18	23	67	76
-2026-11	Morocco	Souss-Massa	Agadir	25	25	25	25	56	88	163
-2026-11	Morocco	Tangier-Tetouan-Al Hoceima	Tangier	18	16	18	18	41	199	124
+2026-11	Morocco	Souss-Massa	Agadir	27	27	27	27	68	118	197
+2026-11	Morocco	Tangier-Tetouan-Al Hoceima	Tangier	19	16	19	19	41	200	125
 2026-11	Morocco	Tangier-Tetouan-Al Hoceima	Tetouan	5	4	5	5	4	1	13
 2026-11	Myanmar (Burma)	Yangon Region	Yangon	18	17	18	18	171	555	363
-2026-11	Nepal	(not set)	Dhangadhi	5	4	5	5	4	0	13
+2026-11	Nepal	(not set)	Dhangadhi	6	5	6	6	5	0	16
 2026-11	Nepal	Bagmati Province	(not set)	18	18	18	18	19	3	56
 2026-11	Nepal	Bagmati Province	Kathmandu	57	57	57	57	116	198	299
 2026-11	Nepal	Bagmati Province	Lalitpur	19	19	19	19	45	75	126
-2026-11	Nepal	Gandaki Province	(not set)	19	19	19	19	19	34	58
-2026-11	Nepal	Koshi Province	(not set)	35	34	35	35	43	23	131
+2026-11	Nepal	Gandaki Province	(not set)	20	20	20	20	25	45	74
+2026-11	Nepal	Koshi Province	(not set)	36	35	36	36	44	23	134
 2026-11	Nepal	Koshi Province	Biratnagar	7	6	8	7	98	276	183
 2026-11	Nepal	Lumbini Province	(not set)	25	24	25	25	29	4	86
 2026-11	Nepal	Lumbini Province	Butwal	6	6	6	6	11	26	32
 2026-11	Nepal	Madhesh Province	(not set)	18	18	18	18	18	0	55
 2026-11	Nepal	Madhesh Province	Janakpur	6	6	6	6	11	5	31
-2026-11	Netherlands	(not set)	(not set)	21	18	23	21	186	648	401
+2026-11	Netherlands	(not set)	(not set)	23	20	25	23	207	703	440
 2026-11	Netherlands	Gelderland	Nijmegen	5	4	7	7	339	1040	593
 2026-11	Netherlands	Groningen	Groningen	9	9	9	9	12	49	49
 2026-11	Netherlands	Limburg	Venlo	5	5	5	5	5	25	18
@@ -14824,7 +14837,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Netherlands	North Holland	(not set)	5	3	6	6	18	20	53
 2026-11	Netherlands	North Holland	Amsterdam	95	91	108	104	246	864	710
 2026-11	Netherlands	North Holland	Haarlem	9	7	11	11	24	98	80
-2026-11	Netherlands	South Holland	Naaldwijk	16	15	18	16	71	1134	157
+2026-11	Netherlands	South Holland	Naaldwijk	16	15	18	17	71	1134	157
 2026-11	Netherlands	South Holland	Rotterdam	13	12	23	20	112	592	282
 2026-11	Netherlands	South Holland	The Hague	7	7	7	7	34	89	80
 2026-11	Netherlands	Utrecht	Soest	10	10	10	10	15	1	45
@@ -14832,37 +14845,37 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	New Zealand	Canterbury Region	Christchurch	6	5	9	9	20	340	64
 2026-11	New Zealand	Wellington Region	Wellington	7	5	8	7	24	117	77
 2026-11	Nicaragua	Managua	Managua	7	6	7	7	13	41	51
-2026-11	Nigeria	Federal Capital Territory	Abuja	10	8	10	9	47	520	95
-2026-11	Nigeria	Lagos	Lagos	67	56	79	77	225	4266	628
-2026-11	Nigeria	Rivers	Port Harcourt	12	11	15	15	39	738	113
+2026-11	Nigeria	Federal Capital Territory	Abuja	11	8	11	10	47	520	96
+2026-11	Nigeria	Lagos	Lagos	70	57	83	81	234	4311	651
+2026-11	Nigeria	Rivers	Port Harcourt	12	11	16	16	41	1046	119
 2026-11	North Macedonia	Greater Skopje	Skopje	8	6	8	7	10	19	35
 2026-11	Norway	Oslo	Oslo Municipality	24	25	30	29	136	1033	349
 2026-11	Norway	Vestland	Bergen Municipality	7	5	8	8	72	122	151
 2026-11	Oman	Dhofar Governorate	(not set)	14	14	14	14	19	5	55
-2026-11	Oman	Muscat Governorate	Muscat	48	46	50	49	210	542	469
+2026-11	Oman	Muscat Governorate	Muscat	49	47	51	50	216	548	485
 2026-11	Oman	Muscat Governorate	Seeb	18	15	18	18	15	1	48
 2026-11	Pakistan	Azad Jammu and Kashmir	(not set)	6	5	7	7	9	47	43
 2026-11	Pakistan	Balochistan	Quetta	9	8	9	9	17	26	56
 2026-11	Pakistan	Islamabad Capital Territory	Islamabad	69	58	72	70	311	876	717
 2026-11	Pakistan	Khyber Pakhtunkhwa	Peshawar	16	15	17	16	20	22	67
-2026-11	Pakistan	Punjab	(not set)	29	29	29	29	44	459	147
+2026-11	Pakistan	Punjab	(not set)	31	31	31	31	46	464	157
 2026-11	Pakistan	Punjab	Bahawalpur	6	6	6	6	11	5	30
-2026-11	Pakistan	Punjab	Faisalabad	45	41	45	44	59	49	185
-2026-11	Pakistan	Punjab	Gujranwala	25	22	25	25	34	128	122
+2026-11	Pakistan	Punjab	Faisalabad	47	43	47	46	66	59	208
+2026-11	Pakistan	Punjab	Gujranwala	27	24	27	27	41	162	145
 2026-11	Pakistan	Punjab	Gujrat	5	3	5	5	3	0	11
-2026-11	Pakistan	Punjab	Lahore	148	138	156	152	402	757	959
+2026-11	Pakistan	Punjab	Lahore	150	140	158	154	414	769	991
 2026-11	Pakistan	Punjab	Multan	29	28	30	29	161	536	312
 2026-11	Pakistan	Punjab	Okara	5	5	5	5	5	11	19
-2026-11	Pakistan	Punjab	Rahim Yar Khan	5	4	5	5	4	0	13
+2026-11	Pakistan	Punjab	Rahim Yar Khan	6	5	6	6	10	6	29
 2026-11	Pakistan	Punjab	Rawalpindi	36	33	36	36	61	77	178
-2026-11	Pakistan	Punjab	Sahiwal	11	11	11	11	11	0	33
-2026-11	Pakistan	Punjab	Sargodha	10	10	10	10	20	15	55
+2026-11	Pakistan	Punjab	Sahiwal	12	12	12	12	17	10	49
+2026-11	Pakistan	Punjab	Sargodha	11	11	11	11	26	19	71
 2026-11	Pakistan	Punjab	Sialkot	6	5	6	6	5	29	29
 2026-11	Pakistan	Sindh	Hyderabad	15	15	15	15	20	35	67
-2026-11	Pakistan	Sindh	Karachi	128	120	129	127	339	2197	878
+2026-11	Pakistan	Sindh	Karachi	130	121	132	130	348	2211	906
 2026-11	Palestine	(not set)	(not set)	6	6	6	6	12	47	33
-2026-11	Palestine	Nablus	Nablus	9	9	9	9	9	17	33
-2026-11	Panama	(not set)	Panama City	51	47	53	53	86	108	254
+2026-11	Palestine	Nablus	Nablus	10	10	10	10	10	17	36
+2026-11	Panama	(not set)	Panama City	52	48	54	54	92	113	270
 2026-11	Panama	Chiriqui Province	(not set)	5	4	5	5	4	0	13
 2026-11	Panama	Chiriqui Province	David	5	5	5	5	10	4	28
 2026-11	Panama	Panama Oeste Province	La Chorrera	12	10	12	11	20	25	57
@@ -14876,10 +14889,10 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Peru	Cusco	Cusco	12	10	13	13	11	5	39
 2026-11	Peru	Ica	Ica	7	7	7	7	7	14	27
 2026-11	Peru	La Libertad	Trujillo	7	6	7	7	9	76	33
-2026-11	Peru	Lima Province	(not set)	133	113	142	135	450	2758	1093
+2026-11	Peru	Lima Province	(not set)	134	114	143	136	451	2758	1096
 2026-11	Philippines	Calabarzon	(not set)	6	6	6	6	7	24	29
 2026-11	Philippines	Calabarzon	Antipolo	20	17	20	20	48	186	137
-2026-11	Philippines	Calabarzon	Bacoor	11	10	19	19	122	635	264
+2026-11	Philippines	Calabarzon	Bacoor	12	10	20	20	123	681	268
 2026-11	Philippines	Calabarzon	Batangas City	8	8	8	8	49	89	103
 2026-11	Philippines	Calabarzon	Calamba	26	24	27	27	39	288	125
 2026-11	Philippines	Calabarzon	City of Santa Rosa	8	8	8	8	12	42	47
@@ -14891,7 +14904,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Philippines	Caraga	(not set)	6	6	6	6	6	0	18
 2026-11	Philippines	Central Luzon	(not set)	13	12	13	13	20	39	90
 2026-11	Philippines	Central Luzon	Angeles	36	34	36	36	108	274	302
-2026-11	Philippines	Central Luzon	Malolos	5	5	5	5	5	0	16
+2026-11	Philippines	Central Luzon	Malolos	6	6	6	6	6	0	19
 2026-11	Philippines	Central Luzon	Meycauayan	12	10	13	13	69	49	140
 2026-11	Philippines	Central Luzon	San Fernando	5	5	5	5	5	0	15
 2026-11	Philippines	Central Luzon	San Jose del Monte	20	19	22	21	54	78	148
@@ -14911,7 +14924,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Philippines	Metro Manila	Paranaque	9	9	9	9	16	44	53
 2026-11	Philippines	Metro Manila	Pasay City	5	4	5	5	4	1	13
 2026-11	Philippines	Metro Manila	Pasig	32	31	33	33	75	392	206
-2026-11	Philippines	Metro Manila	Quezon City	76	72	77	76	167	618	504
+2026-11	Philippines	Metro Manila	Quezon City	76	72	80	79	190	619	576
 2026-11	Philippines	Metro Manila	Taguig	7	7	7	7	90	327	179
 2026-11	Philippines	Mimaropa	(not set)	7	7	7	7	7	0	21
 2026-11	Philippines	Northern Mindanao	Cagayan De Oro City	19	19	20	20	45	315	149
@@ -14919,61 +14932,61 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Philippines	Western Visayas	(not set)	10	9	10	10	10	0	31
 2026-11	Philippines	Western Visayas	Bacolod	10	11	11	11	25	154	93
 2026-11	Philippines	Western Visayas	Iloilo City	10	8	10	10	10	23	34
-2026-11	Poland	Greater Poland Voivodeship	Poznan	14	12	37	34	300	411	734
+2026-11	Poland	Greater Poland Voivodeship	Poznan	14	12	38	35	305	411	750
 2026-11	Poland	Kuyavian-Pomeranian Voivodeship	Torun	6	6	7	6	43	162	94
 2026-11	Poland	Lesser Poland Voivodeship	Krakow	10	10	15	13	256	2752	456
 2026-11	Poland	Lodz Voivodeship	Lodz	10	10	35	35	143	486	307
 2026-11	Poland	Lower Silesian Voivodeship	Wroclaw	22	20	35	34	86	422	235
 2026-11	Poland	Lublin Voivodeship	Lublin	6	6	6	6	34	337	99
-2026-11	Poland	Masovian Voivodeship	Warsaw	104	103	121	117	1103	3667	2304
+2026-11	Poland	Masovian Voivodeship	Warsaw	106	105	123	119	1140	3880	2380
 2026-11	Poland	Pomeranian Voivodeship	Gdansk	13	11	16	16	111	924	246
-2026-11	Poland	Silesian Voivodeship	Katowice	8	8	9	8	54	203	147
-2026-11	Portugal	Lisbon	Lisbon	43	37	60	55	1150	3511	1970
+2026-11	Poland	Silesian Voivodeship	Katowice	9	8	10	9	55	233	151
+2026-11	Portugal	Lisbon	Lisbon	44	37	61	56	1150	3532	1971
 2026-11	Puerto Rico	San Juan	San Juan	11	10	13	12	26	169	95
-2026-11	Qatar	Doha Municipality	Doha	20	20	20	20	81	135	200
-2026-11	Romania	(not set)	(not set)	6	5	6	6	9	14	34
-2026-11	Romania	Bucharest	Bucharest	19	19	20	19	347	1082	633
+2026-11	Qatar	Doha Municipality	Doha	22	22	22	22	88	145	219
+2026-11	Romania	(not set)	(not set)	8	7	8	8	11	19	42
+2026-11	Romania	Bucharest	Bucharest	20	20	21	20	353	1088	649
 2026-11	Romania	Iasi County	Iasi	7	7	7	7	48	756	114
 2026-11	Russia	Altai Krai	Barnaul	8	7	8	8	7	0	22
-2026-11	Russia	Chelyabinsk Oblast	Chelyabinsk	13	10	13	12	23	78	62
+2026-11	Russia	Chelyabinsk Oblast	Chelyabinsk	14	10	14	13	23	78	63
 2026-11	Russia	Irkutsk Oblast	Irkutsk	6	6	6	6	26	130	82
 2026-11	Russia	Krasnodar Krai	(not set)	6	4	19	18	18	50	45
 2026-11	Russia	Krasnodar Krai	Krasnodar	22	19	22	22	219	803	428
 2026-11	Russia	Krasnodar Krai	Sochi	5	2	6	5	5	3	13
 2026-11	Russia	Krasnoyarsk Krai	Krasnoyarsk	9	8	9	9	13	0	44
-2026-11	Russia	Moscow	Moscow	98	84	160	149	865	2236	2151
+2026-11	Russia	Moscow	Moscow	101	86	166	155	903	2325	2263
 2026-11	Russia	Nizhny Novgorod Oblast	Nizhny Novgorod	14	12	20	20	48	173	251
 2026-11	Russia	Novosibirsk Oblast	Novosibirsk	18	14	25	25	80	65	243
 2026-11	Russia	Orenburg Oblast	Orenburg	7	5	7	6	5	24	21
-2026-11	Russia	Perm Krai	Perm	15	11	15	14	15	9	49
+2026-11	Russia	Perm Krai	Perm	14	11	15	14	15	9	49
 2026-11	Russia	Republic of Bashkortostan	Ufa	7	7	7	7	14	130	58
 2026-11	Russia	Republic of Tatarstan	Kazan	11	9	11	10	29	87	78
 2026-11	Russia	Rostov Oblast	Rostov-on-Don	10	9	10	10	12	87	41
-2026-11	Russia	Saint Petersburg	Saint Petersburg	18	13	45	42	138	406	377
-2026-11	Russia	Samara Oblast	Samara	11	11	11	11	76	242	149
-2026-11	Russia	Saratov Oblast	Saratov	9	9	9	9	17	632	59
+2026-11	Russia	Saint Petersburg	Saint Petersburg	19	14	46	43	140	408	382
+2026-11	Russia	Samara Oblast	Samara	12	11	12	12	76	297	150
+2026-11	Russia	Saratov Oblast	Saratov	10	9	10	10	19	656	66
 2026-11	Russia	Stavropol Krai	Stavropol	5	5	6	5	44	808	95
 2026-11	Russia	Sverdlovsk Oblast	Yekaterinburg	11	9	13	13	33	135	77
 2026-11	Russia	Tomsk Oblast	Tomsk	7	7	7	7	10	64	36
 2026-11	Russia	Tyumen Oblast	Tyumen	8	8	8	8	8	0	24
 2026-11	Russia	Volgograd Oblast	Volgograd	7	7	7	7	7	0	21
 2026-11	Russia	Voronezh Oblast	Voronezh	9	9	9	9	11	32	33
-2026-11	Saudi Arabia	Al Madinah Province	Madinah	9	7	9	8	106	544	202
+2026-11	Saudi Arabia	Al Madinah Province	Madinah	11	9	11	10	108	546	216
 2026-11	Saudi Arabia	Aseer Province	Abha	6	5	7	6	29	228	80
 2026-11	Saudi Arabia	Eastern Province	Dammam	30	28	30	30	45	55	140
-2026-11	Saudi Arabia	Makkah Province	Jeddah	50	46	55	53	205	505	580
+2026-11	Saudi Arabia	Makkah Province	Jeddah	51	47	56	54	211	510	596
 2026-11	Saudi Arabia	Makkah Province	Makkah	5	5	6	5	28	233	72
-2026-11	Saudi Arabia	Riyadh Province	Riyadh	58	52	59	58	207	702	568
-2026-11	Senegal	Dakar Region	Dakar	20	16	20	20	22	35	76
+2026-11	Saudi Arabia	Riyadh Province	Riyadh	59	52	60	59	207	732	571
+2026-11	Senegal	Dakar Region	Dakar	21	16	21	21	23	35	77
 2026-11	Senegal	Thies Region	Thies	5	4	5	5	4	0	13
-2026-11	Serbia	Vojvodina	Belgrade	38	37	46	45	270	748	606
+2026-11	Serbia	Vojvodina	Belgrade	39	38	47	46	271	754	614
 2026-11	Serbia	Vojvodina	Novi Sad	5	4	5	5	74	158	159
-2026-11	Singapore			26	25	26	26	26	0	76
-2026-11	Singapore		Singapore	1002	1001	1004	1004	1761	764	5143
-2026-11	Singapore	(not set)	(not set)	85805	84623	85026	85026	92713	13612	298165
-2026-11	Singapore	(not set)	Singapore	64172	62602	64867	64864	81434	23022	254873
-2026-11	Slovakia	Bratislava Region	Bratislava	9	8	13	12	56	729	126
-2026-11	Slovenia	Ljubljana	Ljubljana	7	7	11	11	21	124	74
+2026-11	Singapore			20	20	20	20	20	0	60
+2026-11	Singapore		Singapore	685	684	686	686	1466	744	4295
+2026-11	Singapore	(not set)	(not set)	85834	84650	85026	85026	92741	13612	298247
+2026-11	Singapore	(not set)	Singapore	65148	63659	65866	65863	83251	23786	260184
+2026-11	Slovakia	Bratislava Region	Bratislava	13	11	17	16	61	795	146
+2026-11	Slovenia	Ljubljana	Ljubljana	8	8	12	12	22	128	78
 2026-11	South Africa	Eastern Cape	Gqeberha	7	6	7	7	6	0	20
 2026-11	South Africa	Gauteng	Boksburg	5	3	5	5	5	26	16
 2026-11	South Africa	Gauteng	Brakpan	5	5	5	5	5	0	15
@@ -14981,36 +14994,39 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	South Africa	Gauteng	Johannesburg	18	15	21	18	521	2030	816
 2026-11	South Africa	Gauteng	Kempton Park	12	11	12	12	88	121	178
 2026-11	South Africa	Gauteng	Krugersdorp	10	10	10	10	15	22	51
-2026-11	South Africa	Gauteng	Pretoria	48	46	48	48	80	328	264
+2026-11	South Africa	Gauteng	Pretoria	49	47	49	49	81	328	267
 2026-11	South Africa	Gauteng	Sandton	9	8	10	9	41	294	118
 2026-11	South Africa	Gauteng	Soweto	25	24	25	24	24	25	86
 2026-11	South Africa	KwaZulu-Natal	Durban	22	19	22	21	39	220	149
-2026-11	South Africa	KwaZulu-Natal	Pietermaritzburg	5	4	5	5	4	26	17
+2026-11	South Africa	KwaZulu-Natal	Pietermaritzburg	6	5	6	6	5	76	21
 2026-11	South Africa	North West	Potchefstroom	5	5	5	5	10	10	28
 2026-11	South Africa	Western Cape	Cape Town	105	93	108	107	292	1154	783
-2026-11	South Korea	Busan	Busan	11	9	66	63	1038	4948	1831
+2026-11	South Korea	(not set)	(not set)	5	5	5	5	5	1	27
+2026-11	South Korea	Busan	Busan	11	9	69	66	1050	4948	1867
 2026-11	South Korea	Daejeon	Daejeon	13	10	34	32	324	1077	825
 2026-11	South Korea	Gwangju	Gwangju	6	5	6	6	12	35	35
+2026-11	South Korea	Gyeonggi-do	Ansan-si	5	5	6	6	41	172	95
 2026-11	South Korea	Gyeonggi-do	Pyeongtaek-si	6	5	10	9	30	37	87
 2026-11	South Korea	Jeonbuk State	Muju-gun	6	6	6	6	6	20	23
-2026-11	South Korea	Seoul	Seoul	48	44	57	51	300	1520	738
+2026-11	South Korea	Seoul	Seoul	50	46	60	53	302	1525	748
 2026-11	Spain	Andalusia	(not set)	22	19	22	22	62	97	150
 2026-11	Spain	Andalusia	Cordoba	7	7	7	7	36	107	86
 2026-11	Spain	Andalusia	Malaga	8	5	15	13	40	165	104
 2026-11	Spain	Andalusia	Marbella	7	7	7	7	19	97	52
 2026-11	Spain	Andalusia	Seville	18	15	18	18	59	162	160
-2026-11	Spain	Aragon	Zaragoza	7	6	10	10	79	245	164
+2026-11	Spain	Aragon	Zaragoza	8	7	11	11	98	474	209
+2026-11	Spain	Balearic Islands	(not set)	5	5	5	5	5	0	15
 2026-11	Spain	Canary Islands	(not set)	9	9	9	9	23	377	74
 2026-11	Spain	Castile and Leon	Valladolid	9	9	12	10	43	358	112
-2026-11	Spain	Castile-La Mancha	(not set)	11	11	11	11	11	8	37
+2026-11	Spain	Castile-La Mancha	(not set)	12	13	13	13	15	53	50
 2026-11	Spain	Catalonia	(not set)	6	5	6	6	17	73	50
 2026-11	Spain	Catalonia	Barcelona	29	26	33	32	172	727	465
 2026-11	Spain	Catalonia	Sabadell	6	6	6	6	6	19	22
 2026-11	Spain	Community of Madrid	(not set)	5	5	5	5	86	374	222
-2026-11	Spain	Community of Madrid	Madrid	54	52	63	57	473	1737	1003
+2026-11	Spain	Community of Madrid	Madrid	55	53	64	58	474	1740	1007
 2026-11	Spain	Galicia	(not set)	5	5	6	6	6	34	19
 2026-11	Spain	Galicia	Vigo	6	5	6	6	39	57	83
-2026-11	Spain	Valencian Community	(not set)	26	26	27	27	37	73	115
+2026-11	Spain	Valencian Community	(not set)	26	26	28	28	38	73	117
 2026-11	Spain	Valencian Community	Elx	5	5	7	6	11	164	45
 2026-11	Spain	Valencian Community	Torrevieja	10	9	10	10	9	0	29
 2026-11	Spain	Valencian Community	Valencia	22	20	26	24	77	490	216
@@ -15019,9 +15035,9 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Sweden	Norrbotten County	Lulea	6	6	6	6	7	79	30
 2026-11	Sweden	Skane County	Malmo	5	3	5	5	10	39	36
 2026-11	Sweden	Stockholm County	Sollentuna	15	14	17	17	83	266	218
-2026-11	Sweden	Stockholm County	Stockholm	23	22	27	27	262	711	543
+2026-11	Sweden	Stockholm County	Stockholm	24	23	28	28	266	780	558
 2026-11	Sweden	Vasternorrland County	Ornskoldsvik	6	5	6	6	6	1	18
-2026-11	Sweden	Vastra Gotaland County	Gothenburg	13	9	18	15	94	306	227
+2026-11	Sweden	Vastra Gotaland County	Gothenburg	13	9	19	16	95	306	229
 2026-11	Switzerland	(not set)	(not set)	20	19	20	20	27	120	86
 2026-11	Switzerland	Basel City	Basel	6	5	7	6	34	166	103
 2026-11	Switzerland	Fribourg	Fribourg	8	5	12	10	142	513	261
@@ -15035,10 +15051,10 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Taiwan	Taipei City	Da’an District	6	4	7	6	12	93	47
 2026-11	Taiwan	Taipei City	Zhongshan District	7	6	7	7	15	26	46
 2026-11	Tanzania	Dar es Salam	Dar es Salaam	5	5	6	6	15	220	46
-2026-11	Thailand	Bangkok	Bangkok	236	217	248	243	827	3616	1999
+2026-11	Thailand	Bangkok	Bangkok	237	218	249	244	833	3621	2015
 2026-11	Thailand	Chanthaburi	(not set)	5	5	5	5	5	0	15
 2026-11	Thailand	Chiang Mai	(not set)	7	7	7	7	11	62	37
-2026-11	Thailand	Chiang Mai	Chiang Mai	25	25	25	25	29	68	96
+2026-11	Thailand	Chiang Mai	Chiang Mai	26	25	26	26	30	68	98
 2026-11	Thailand	Chon Buri	Laem Chabang	5	5	5	5	5	0	15
 2026-11	Thailand	Chon Buri	Na Pa	5	5	5	5	5	0	15
 2026-11	Thailand	Chon Buri	Pattaya City	30	30	30	30	35	109	121
@@ -15066,59 +15082,59 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Tunisia	Ariana Governorate	Ariana Superieur	9	7	10	9	14	18	42
 2026-11	Tunisia	Ben Arous Governorate	(not set)	8	7	8	7	12	5	34
 2026-11	Tunisia	Sfax Governorate	Sfax	17	14	17	17	19	18	62
-2026-11	Tunisia	Sousse Governorate	Sousse	16	15	16	16	25	19	72
+2026-11	Tunisia	Sousse Governorate	Sousse	17	16	17	17	31	24	88
 2026-11	Tunisia	Tunis Governorate	Tunis	90	76	90	89	103	103	336
-2026-11	Türkiye	Ankara	Ankara	56	52	60	58	567	1331	1088
+2026-11	Türkiye	Ankara	Ankara	58	54	63	61	579	1344	1118
 2026-11	Türkiye	Antalya	Antalya	13	13	13	13	133	674	300
 2026-11	Türkiye	Bursa	Bursa	20	19	20	20	159	761	340
 2026-11	Türkiye	Denizli	Denizli	5	5	5	5	10	5	28
 2026-11	Türkiye	Diyarbakir	Diyarbakir	7	7	7	7	7	18	22
 2026-11	Türkiye	Gaziantep	Gaziantep	10	10	10	10	20	17	58
 2026-11	Türkiye	Isparta	Isparta	5	5	6	6	9	31	27
-2026-11	Türkiye	Istanbul	Istanbul	136	131	153	150	1025	3492	2293
+2026-11	Türkiye	Istanbul	Istanbul	140	135	157	154	1036	3623	2344
 2026-11	Türkiye	Izmir	Izmir	24	22	27	26	66	220	173
 2026-11	Türkiye	Kahramanmaras	Kahramanmaras	5	5	5	5	23	113	68
 2026-11	Türkiye	Konya	Konya	11	11	12	12	82	1184	205
 2026-11	Türkiye	Mersin	Mersin	15	14	15	15	60	38	125
-2026-11	Türkiye	Samsun	Samsun	5	4	5	5	12	46	39
+2026-11	Türkiye	Samsun	Samsun	6	5	6	6	13	46	42
 2026-11	Ukraine	Chernivtsi Oblast	Chernivtsi	9	9	11	11	106	152	217
 2026-11	Ukraine	Dnipropetrovsk Oblast	Dnipro	12	11	12	12	11	0	35
 2026-11	Ukraine	Ivano-Frankivsk Oblast	Ivano-Frankivsk	5	4	5	5	5	37	14
 2026-11	Ukraine	Kharkiv Oblast	Kharkiv	18	14	21	21	22	7	68
-2026-11	Ukraine	Kyiv city	Kyiv	44	43	49	49	193	332	470
-2026-11	Ukraine	Lviv Oblast	Lviv	15	14	15	15	18	129	74
+2026-11	Ukraine	Kyiv city	Kyiv	45	44	50	50	194	333	474
+2026-11	Ukraine	Lviv Oblast	Lviv	16	15	16	16	19	138	79
 2026-11	Ukraine	Mykolaiv Oblast	Mykolaiv	6	5	7	7	6	0	18
 2026-11	Ukraine	Odesa Oblast	Odesa	11	8	12	11	14	13	67
 2026-11	Ukraine	Vinnytsia Oblast	Vinnytsia	9	9	9	9	30	106	79
 2026-11	Ukraine	Zakarpattia Oblast	Uzhhorod	5	3	6	4	3	1	14
 2026-11	Ukraine	Zaporizhia Oblast	Zaporizhzhia	6	5	6	6	10	7	30
-2026-11	United Arab Emirates	Abu Dhabi	Abu Dhabi	95	90	95	95	216	265	555
+2026-11	United Arab Emirates	Abu Dhabi	Abu Dhabi	97	92	97	97	228	283	587
 2026-11	United Arab Emirates	Abu Dhabi	Al Ain	18	17	18	18	37	105	100
 2026-11	United Arab Emirates	Ajman	Ajman	21	21	22	21	55	191	141
 2026-11	United Arab Emirates	Dubai	Dubai	146	137	147	144	366	821	967
 2026-11	United Arab Emirates	Emirate of Umm Al Quwain	Umm Al Quwain	6	2	6	5	3	0	10
 2026-11	United Arab Emirates	Ras Al Khaimah	Ras Al-Khaimah	9	8	9	9	13	20	39
 2026-11	United Arab Emirates	Sharjah	Sharjah	68	63	69	69	107	179	315
-2026-11	United Kingdom	(not set)	(not set)	37	37	39	39	60	80	452
-2026-11	United Kingdom	England	(not set)	114	97	147	143	1261	7059	2894
+2026-11	United Kingdom	(not set)	(not set)	40	40	42	42	63	80	461
+2026-11	United Kingdom	England	(not set)	117	100	150	146	1268	7079	2919
 2026-11	United Kingdom	England	Basildon	5	5	5	5	5	7	21
 2026-11	United Kingdom	England	Basingstoke	7	5	7	6	59	69	129
-2026-11	United Kingdom	England	Bath	61	55	76	76	559	2206	1411
+2026-11	United Kingdom	England	Bath	63	57	78	78	561	2286	1419
 2026-11	United Kingdom	England	Birkenhead	11	9	11	11	65	224	152
-2026-11	United Kingdom	England	Birmingham	50	44	62	57	328	1998	1036
+2026-11	United Kingdom	England	Birmingham	51	45	63	58	386	2117	1129
 2026-11	United Kingdom	England	Blackburn	5	5	5	5	6	2	17
 2026-11	United Kingdom	England	Bolton	13	11	15	14	37	191	106
-2026-11	United Kingdom	England	Bradford	8	8	8	8	27	117	70
+2026-11	United Kingdom	England	Bradford	9	8	9	9	27	117	71
 2026-11	United Kingdom	England	Brighton and Hove	18	14	39	31	121	2251	335
-2026-11	United Kingdom	England	Bristol	37	33	48	41	1124	3193	2227
-2026-11	United Kingdom	England	Cambridge	48	36	69	61	673	2601	1486
+2026-11	United Kingdom	England	Bristol	38	34	49	42	1125	3193	2230
+2026-11	United Kingdom	England	Cambridge	49	37	70	62	674	2601	1489
 2026-11	United Kingdom	England	Colchester	10	9	10	10	133	483	243
 2026-11	United Kingdom	England	Coventry	25	22	38	34	583	1611	1104
 2026-11	United Kingdom	England	Croydon	7	6	8	8	9	7	28
-2026-11	United Kingdom	England	Derby	5	5	6	6	14	8	40
+2026-11	United Kingdom	England	Derby	7	6	8	8	18	10	50
 2026-11	United Kingdom	England	Eastbourne	5	5	5	5	48	141	98
 2026-11	United Kingdom	England	Edgware	5	5	5	5	13	23	34
-2026-11	United Kingdom	England	Epsom	5	5	9	9	20	14	71
+2026-11	United Kingdom	England	Epsom	5	5	10	10	23	14	82
 2026-11	United Kingdom	England	Exeter	6	5	7	7	71	554	156
 2026-11	United Kingdom	England	Gateshead	5	5	5	5	5	0	15
 2026-11	United Kingdom	England	Gloucester	5	5	5	5	25	86	61
@@ -15126,34 +15142,35 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United Kingdom	England	Halifax	5	4	5	5	45	125	96
 2026-11	United Kingdom	England	Huddersfield	7	7	8	7	13	57	45
 2026-11	United Kingdom	England	Ilford	5	5	8	8	79	1578	165
-2026-11	United Kingdom	England	Kingston upon Hull	16	17	20	19	99	1096	221
+2026-11	United Kingdom	England	Keighley	5	3	5	5	12	55	40
+2026-11	United Kingdom	England	Kingston upon Hull	17	18	21	20	116	1118	252
 2026-11	United Kingdom	England	Lancaster	7	7	7	7	43	418	106
 2026-11	United Kingdom	England	Leeds	19	19	20	20	86	180	211
 2026-11	United Kingdom	England	Leicester	12	12	13	12	101	155	194
 2026-11	United Kingdom	England	Liverpool	36	32	36	36	93	380	256
-2026-11	United Kingdom	England	London	423	382	527	495	2594	10241	6447
+2026-11	United Kingdom	England	London	443	389	548	516	2668	10375	6624
 2026-11	United Kingdom	England	Loughborough	6	5	8	7	9	69	26
 2026-11	United Kingdom	England	Luton	12	10	14	13	65	575	165
 2026-11	United Kingdom	England	Maidstone	5	4	5	4	30	205	70
 2026-11	United Kingdom	England	Manchester	48	43	53	51	327	1201	725
 2026-11	United Kingdom	England	Middlesbrough	5	4	7	6	24	78	53
 2026-11	United Kingdom	England	Middleton	5	5	5	5	86	54	152
-2026-11	United Kingdom	England	Milton Keynes	19	11	19	19	105	546	480
-2026-11	United Kingdom	England	Newcastle upon Tyne	30	27	34	34	125	636	349
+2026-11	United Kingdom	England	Milton Keynes	20	12	20	20	118	556	506
+2026-11	United Kingdom	England	Newcastle upon Tyne	32	29	36	36	131	657	370
 2026-11	United Kingdom	England	Northampton	9	9	11	11	131	366	259
-2026-11	United Kingdom	England	Norwich	14	11	17	17	113	309	221
+2026-11	United Kingdom	England	Norwich	16	12	19	19	119	309	238
 2026-11	United Kingdom	England	Nottingham	21	21	21	21	182	656	366
 2026-11	United Kingdom	England	Oxford	19	15	24	21	79	376	239
 2026-11	United Kingdom	England	Peterborough	7	7	7	7	14	28	31
-2026-11	United Kingdom	England	Plymouth	15	12	23	23	221	670	461
+2026-11	United Kingdom	England	Plymouth	16	13	24	24	223	680	471
 2026-11	United Kingdom	England	Poole	6	5	6	6	16	84	51
 2026-11	United Kingdom	England	Romford	6	5	6	6	8	46	29
 2026-11	United Kingdom	England	Rugby	5	5	5	5	60	348	125
 2026-11	United Kingdom	England	Runcorn	8	8	8	8	8	5	27
 2026-11	United Kingdom	England	Sheffield	26	23	31	29	519	4213	1480
-2026-11	United Kingdom	England	Slough	2047	2044	2052	2049	2238	1363	6547
-2026-11	United Kingdom	England	Southampton	11	9	21	19	23	78	79
-2026-11	United Kingdom	England	Southend-on-Sea	41	39	49	48	241	255	684
+2026-11	United Kingdom	England	Slough	2051	2048	2056	2053	2242	1363	6559
+2026-11	United Kingdom	England	Southampton	13	10	23	21	25	78	84
+2026-11	United Kingdom	England	Southend-on-Sea	68	64	77	76	386	403	1117
 2026-11	United Kingdom	England	Stockton-on-Tees	9	9	9	9	19	12	52
 2026-11	United Kingdom	England	Stoke-on-Trent	16	15	19	17	98	241	218
 2026-11	United Kingdom	England	Sunderland	10	8	10	10	8	0	26
@@ -15167,40 +15184,41 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United Kingdom	England	York	5	5	5	5	27	38	57
 2026-11	United Kingdom	Northern Ireland	(not set)	8	5	8	8	117	340	281
 2026-11	United Kingdom	Northern Ireland	Belfast	31	29	37	37	303	782	716
-2026-11	United Kingdom	Scotland	(not set)	15	12	32	29	197	1716	551
+2026-11	United Kingdom	Scotland	(not set)	15	12	37	34	224	1842	649
 2026-11	United Kingdom	Scotland	Aberdeen	15	14	17	17	152	555	364
 2026-11	United Kingdom	Scotland	Dundee	10	6	26	26	452	2560	1269
-2026-11	United Kingdom	Scotland	Edinburgh	53	44	87	82	1968	7236	4718
-2026-11	United Kingdom	Scotland	Glasgow	40	37	52	48	418	979	976
+2026-11	United Kingdom	Scotland	Edinburgh	54	45	88	83	1969	7236	4721
+2026-11	United Kingdom	Scotland	Glasgow	41	38	53	49	419	979	979
 2026-11	United Kingdom	Scotland	Paisley	6	6	6	6	41	159	87
 2026-11	United Kingdom	Scotland	Perth	5	5	16	16	46	174	155
 2026-11	United Kingdom	Wales	(not set)	7	7	7	7	27	67	78
 2026-11	United Kingdom	Wales	Aberdare	5	5	5	5	5	0	15
 2026-11	United Kingdom	Wales	Cardiff	53	49	55	55	287	999	574
-2026-11	United States			10	9	10	10	24	63	104
-2026-11	United States	(not set)	(not set)	655	508	694	688	2372	6623	6009
+2026-11	United Kingdom	Wales	Newport	5	5	5	5	511	959	1048
+2026-11	United States			12	8	14	14	75	171	170
+2026-11	United States	(not set)	(not set)	666	518	705	699	2402	6686	6130
 2026-11	United States	Alabama	(not set)	19	19	20	20	49	198	136
 2026-11	United States	Alabama	Auburn	6	5	7	7	31	417	99
-2026-11	United States	Alabama	Birmingham	58	57	60	59	125	491	347
+2026-11	United States	Alabama	Birmingham	61	60	63	62	128	499	357
 2026-11	United States	Alabama	Decatur	5	5	5	5	32	54	70
 2026-11	United States	Alabama	Dothan	8	8	8	8	20	20	53
 2026-11	United States	Alabama	Enterprise	7	7	7	7	7	0	21
-2026-11	United States	Alabama	Huntsville	35	34	37	36	61	385	213
+2026-11	United States	Alabama	Huntsville	37	36	39	38	92	434	281
 2026-11	United States	Alabama	Madison	5	5	5	5	27	105	63
 2026-11	United States	Alabama	Mobile	33	33	33	33	43	42	131
 2026-11	United States	Alabama	Montgomery	18	18	18	18	23	5	66
 2026-11	United States	Alabama	Phenix City	7	7	7	7	7	0	21
-2026-11	United States	Alabama	Tuscaloosa	5	4	5	5	33	9	60
+2026-11	United States	Alabama	Tuscaloosa	6	5	6	6	34	9	63
 2026-11	United States	Alabama	West End-Cobb Town	6	6	6	6	18	44	63
 2026-11	United States	Alaska	Anchorage	7	7	7	7	28	173	75
 2026-11	United States	Arizona	Buckeye	9	9	9	9	103	191	183
 2026-11	United States	Arizona	Chandler	15	14	18	18	336	2198	621
 2026-11	United States	Arizona	Gilbert	13	14	13	13	110	625	237
-2026-11	United States	Arizona	Glendale	10	9	10	10	10	5	30
+2026-11	United States	Arizona	Glendale	12	11	12	12	25	38	70
 2026-11	United States	Arizona	Goodyear	17	16	17	17	35	283	102
 2026-11	United States	Arizona	Maricopa	9	7	9	8	12	48	40
 2026-11	United States	Arizona	Mesa	22	21	22	22	64	293	166
-2026-11	United States	Arizona	Phoenix	409	369	417	414	2425	4653	5999
+2026-11	United States	Arizona	Phoenix	411	371	419	416	2428	4680	6009
 2026-11	United States	Arizona	Scottsdale	6	4	6	5	5	25	15
 2026-11	United States	Arizona	Surprise	16	15	17	16	45	239	143
 2026-11	United States	Arizona	Tempe	18	16	20	20	135	850	297
@@ -15208,18 +15226,19 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Arizona	Yuma	9	9	9	9	33	196	95
 2026-11	United States	Arkansas	(not set)	8	8	8	8	20	50	50
 2026-11	United States	Arkansas	Conway	7	7	9	9	24	84	63
-2026-11	United States	Arkansas	Fayetteville	5	4	10	10	27	376	75
+2026-11	United States	Arkansas	Fayetteville	6	5	11	11	28	380	79
 2026-11	United States	Arkansas	Fort Smith	6	6	6	6	21	67	56
 2026-11	United States	Arkansas	Little Rock	21	19	23	23	77	129	176
 2026-11	United States	Arkansas	North Little Rock	5	5	5	5	5	0	15
+2026-11	United States	Arkansas	Rogers	5	6	6	6	111	195	204
 2026-11	United States	Arkansas	West Memphis	6	6	6	6	6	0	18
-2026-11	United States	California	(not set)	385	366	392	386	664	1095	1775
+2026-11	United States	California	(not set)	389	370	396	390	675	1178	1895
 2026-11	United States	California	Acton	19	19	19	19	19	0	58
 2026-11	United States	California	Alameda	6	5	8	7	19	27	62
 2026-11	United States	California	Anaheim	31	30	31	31	33	29	112
 2026-11	United States	California	Antioch	6	6	6	6	47	114	101
 2026-11	United States	California	Apple Valley	5	5	5	5	5	0	15
-2026-11	United States	California	Bakersfield	38	37	39	39	185	374	359
+2026-11	United States	California	Bakersfield	39	38	40	40	187	422	366
 2026-11	United States	California	Baldwin Park	5	5	5	5	7	39	26
 2026-11	United States	California	Banning	5	5	5	5	48	52	95
 2026-11	United States	California	Berkeley	12	9	18	14	285	1063	774
@@ -15229,13 +15248,13 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	California	Chico	8	7	15	15	49	15	141
 2026-11	United States	California	Chino	8	8	8	8	8	8	31
 2026-11	United States	California	Chino Hills	7	7	7	7	7	8	22
-2026-11	United States	California	Chula Vista	22	21	23	22	54	81	130
+2026-11	United States	California	Chula Vista	23	22	24	23	57	91	141
 2026-11	United States	California	Claremont	5	5	7	7	102	549	170
 2026-11	United States	California	Clovis	10	10	11	11	60	262	175
 2026-11	United States	California	Coarsegold	10	10	10	10	11	4	36
 2026-11	United States	California	Concord	5	5	5	5	32	103	65
 2026-11	United States	California	Corona	8	8	8	8	9	21	33
-2026-11	United States	California	Daly City	5	5	5	5	48	33	92
+2026-11	United States	California	Daly City	5	5	6	5	48	33	94
 2026-11	United States	California	Downey	9	9	9	9	22	128	57
 2026-11	United States	California	El Cajon	5	5	5	5	5	20	18
 2026-11	United States	California	El Monte	8	8	8	8	14	90	51
@@ -15245,7 +15264,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	California	Folsom	6	6	6	6	77	162	138
 2026-11	United States	California	Fontana	18	18	18	18	18	0	54
 2026-11	United States	California	Fremont	13	12	14	13	118	400	239
-2026-11	United States	California	Fresno	32	32	32	32	110	276	276
+2026-11	United States	California	Fresno	33	33	33	33	111	276	279
 2026-11	United States	California	Friant	28	25	28	28	25	1	79
 2026-11	United States	California	Garden Grove	147	147	146	146	1089	1279	2693
 2026-11	United States	California	Gardena	6	6	6	6	9	13	29
@@ -15255,7 +15274,8 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	California	Hemet	8	8	8	8	66	211	134
 2026-11	United States	California	Hollister	6	5	6	6	61	408	112
 2026-11	United States	California	Inglewood	9	9	9	9	9	3	30
-2026-11	United States	California	Irvine	14	14	17	17	59	375	178
+2026-11	United States	California	Irvine	15	15	18	18	62	430	203
+2026-11	United States	California	Julian	5	5	5	5	5	0	16
 2026-11	United States	California	Jurupa Valley	9	9	9	9	9	0	27
 2026-11	United States	California	La Habra	6	6	6	6	21	29	51
 2026-11	United States	California	La Puente	11	10	11	10	36	22	80
@@ -15263,7 +15283,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	California	Lancaster	8	8	8	8	8	0	24
 2026-11	United States	California	Lodi	7	6	7	6	21	95	52
 2026-11	United States	California	Long Beach	43	43	44	43	95	149	240
-2026-11	United States	California	Los Angeles	352	326	395	385	1830	9908	4320
+2026-11	United States	California	Los Angeles	359	333	405	395	1862	9973	4402
 2026-11	United States	California	Lynwood	6	6	6	6	6	0	18
 2026-11	United States	California	Manteca	7	6	7	6	11	24	33
 2026-11	United States	California	Menifee	7	7	7	7	7	27	24
@@ -15281,7 +15301,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	California	Oakland	14	14	15	15	46	137	123
 2026-11	United States	California	Oakley	5	5	5	5	73	223	134
 2026-11	United States	California	Oceanside	7	7	7	7	7	6	23
-2026-11	United States	California	Ontario	17	17	17	17	17	5	54
+2026-11	United States	California	Ontario	19	19	19	19	38	53	95
 2026-11	United States	California	Orange	6	6	6	6	7	58	21
 2026-11	United States	California	Oxnard	10	10	10	10	12	4	42
 2026-11	United States	California	Palmdale	8	8	8	8	105	403	235
@@ -15298,12 +15318,12 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	California	Reedley	93	88	93	91	93	3	281
 2026-11	United States	California	Riverside	18	18	24	22	426	1818	791
 2026-11	United States	California	Roseville	8	8	8	8	8	10	27
-2026-11	United States	California	Sacramento	38	37	42	42	69	260	208
+2026-11	United States	California	Sacramento	39	38	43	43	73	287	224
 2026-11	United States	California	Salinas	11	11	11	11	69	39	142
 2026-11	United States	California	San Bernardino	20	20	20	20	22	3	66
-2026-11	United States	California	San Diego	84	83	91	89	298	1081	744
+2026-11	United States	California	San Diego	86	85	93	91	300	1081	751
 2026-11	United States	California	San Francisco	58	49	65	59	338	1331	1041
-2026-11	United States	California	San Jose	584	575	602	599	3876	7468	9489
+2026-11	United States	California	San Jose	587	578	605	602	3926	7535	9590
 2026-11	United States	California	San Mateo	5	5	5	5	11	105	40
 2026-11	United States	California	Santa Ana	16	14	16	16	22	168	71
 2026-11	United States	California	Santa Barbara	10	10	11	11	84	436	176
@@ -15328,13 +15348,13 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	California	Westminster	10	9	10	10	66	116	147
 2026-11	United States	California	Whittier	11	11	11	11	14	85	48
 2026-11	United States	California	Yorba Linda	5	5	5	5	7	181	21
-2026-11	United States	Colorado		9	9	9	9	14	14	47
-2026-11	United States	Colorado	(not set)	313	301	313	312	367	318	1261
-2026-11	United States	Colorado	Aurora	13	13	14	14	81	624	253
+2026-11	United States	Colorado		7	6	7	7	7	11	26
+2026-11	United States	Colorado	(not set)	322	310	322	321	381	332	1308
+2026-11	United States	Colorado	Aurora	14	14	15	15	82	624	256
 2026-11	United States	Colorado	Boulder	8	9	17	16	189	876	438
 2026-11	United States	Colorado	Coal Creek	16	16	16	16	18	17	61
 2026-11	United States	Colorado	Colorado Springs	16	16	19	17	197	1333	410
-2026-11	United States	Colorado	Denver	81	77	89	87	483	1739	1090
+2026-11	United States	Colorado	Denver	84	81	93	91	545	1914	1202
 2026-11	United States	Colorado	Englewood	13	13	15	15	18	121	67
 2026-11	United States	Colorado	Fort Collins	12	12	14	14	175	778	340
 2026-11	United States	Colorado	Gunnison	15	15	15	15	15	0	48
@@ -15351,14 +15371,14 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Connecticut	East Haven	6	6	6	6	7	9	24
 2026-11	United States	Connecticut	Fairfield	6	6	6	6	6	3	23
 2026-11	United States	Connecticut	Greenwich	5	5	5	5	5	0	15
-2026-11	United States	Connecticut	Hartford	28	25	31	30	132	508	298
+2026-11	United States	Connecticut	Hartford	29	25	32	31	133	509	301
 2026-11	United States	Connecticut	Middletown	11	11	12	12	53	143	137
 2026-11	United States	Connecticut	New Britain	5	5	5	5	5	15	17
 2026-11	United States	Connecticut	New Haven	46	46	55	54	200	828	541
 2026-11	United States	Connecticut	Stamford	5	5	5	5	5	0	16
 2026-11	United States	Connecticut	Stratford	6	6	6	6	31	42	63
-2026-11	United States	Connecticut	Torrington	6	5	7	6	55	62	96
-2026-11	United States	Connecticut	Waterbury	22	22	22	22	22	35	75
+2026-11	United States	Connecticut	Torrington	7	6	8	7	60	123	110
+2026-11	United States	Connecticut	Waterbury	23	23	23	23	23	35	78
 2026-11	United States	Connecticut	West Hartford	5	5	6	6	101	261	187
 2026-11	United States	Connecticut	West Haven	6	6	6	6	6	0	19
 2026-11	United States	Delaware	Christiana	5	4	5	5	15	46	66
@@ -15371,8 +15391,8 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Delaware	Newark	6	7	9	9	18	68	56
 2026-11	United States	Delaware	Smyrna	7	7	7	7	7	0	22
 2026-11	United States	Delaware	Wilmington	16	16	16	16	54	58	128
-2026-11	United States	District of Columbia	Washington	78	74	83	81	429	989	854
-2026-11	United States	Florida	(not set)	132	126	139	137	470	1605	1192
+2026-11	United States	District of Columbia	Washington	80	76	85	83	431	989	860
+2026-11	United States	Florida	(not set)	134	127	141	139	479	1621	1223
 2026-11	United States	Florida	Altamonte Springs	5	5	5	5	5	2	18
 2026-11	United States	Florida	Apopka	11	11	11	11	14	19	52
 2026-11	United States	Florida	Aventura	6	6	6	6	33	59	68
@@ -15394,7 +15414,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Florida	Delray Beach	8	7	8	8	7	0	22
 2026-11	United States	Florida	Deltona	7	7	7	7	7	7	24
 2026-11	United States	Florida	Doral	7	7	7	7	7	0	21
-2026-11	United States	Florida	Fort Lauderdale	20	19	21	21	109	332	261
+2026-11	United States	Florida	Fort Lauderdale	21	20	22	22	110	332	264
 2026-11	United States	Florida	Fort Myers	10	8	11	11	76	217	164
 2026-11	United States	Florida	Fort Pierce	7	6	7	7	11	23	31
 2026-11	United States	Florida	Four Corners	8	8	9	9	15	40	50
@@ -15403,7 +15423,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Florida	Hialeah	10	10	10	10	13	26	47
 2026-11	United States	Florida	Hollywood	13	12	13	13	15	7	53
 2026-11	United States	Florida	Homestead	6	6	6	6	9	42	31
-2026-11	United States	Florida	Jacksonville	136	134	139	138	378	1753	1069
+2026-11	United States	Florida	Jacksonville	136	135	140	139	379	1753	1072
 2026-11	United States	Florida	Jupiter	8	6	14	12	237	2094	491
 2026-11	United States	Florida	Kissimmee	11	11	11	11	60	158	122
 2026-11	United States	Florida	Lakeland	15	15	16	15	20	52	63
@@ -15440,15 +15460,16 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Florida	Port St. Lucie	26	26	26	26	73	233	174
 2026-11	United States	Florida	Riverview	12	12	12	12	35	40	88
 2026-11	United States	Florida	Riviera Beach	5	4	5	5	4	16	16
+2026-11	United States	Florida	Sanford	5	5	5	5	5	0	16
 2026-11	United States	Florida	Sarasota	8	8	9	8	17	160	52
 2026-11	United States	Florida	Seminole	6	6	6	6	55	163	105
 2026-11	United States	Florida	Spring Hill	10	10	10	10	10	12	33
 2026-11	United States	Florida	St. Cloud	9	9	9	9	9	0	27
 2026-11	United States	Florida	St. Petersburg	15	15	15	15	168	451	313
 2026-11	United States	Florida	Sunrise	9	8	9	9	45	53	77
-2026-11	United States	Florida	Tallahassee	22	22	22	22	25	85	83
-2026-11	United States	Florida	Tamarac	6	6	7	7	12	3	39
-2026-11	United States	Florida	Tampa	48	47	50	48	198	676	454
+2026-11	United States	Florida	Tallahassee	23	23	23	23	26	91	87
+2026-11	United States	Florida	Tamarac	7	7	8	8	13	3	42
+2026-11	United States	Florida	Tampa	49	48	51	49	199	676	457
 2026-11	United States	Florida	Temple Terrace	5	5	5	5	5	0	15
 2026-11	United States	Florida	The Villages	7	7	7	7	11	8	33
 2026-11	United States	Florida	Titusville	5	4	6	5	10	28	30
@@ -15463,10 +15484,11 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Georgia	Acworth	6	6	6	6	150	666	285
 2026-11	United States	Georgia	Albany	7	7	7	7	7	5	24
 2026-11	United States	Georgia	Alpharetta	13	13	14	13	55	209	137
-2026-11	United States	Georgia	Athens	17	10	84	59	1629	18046	3088
-2026-11	United States	Georgia	Atlanta	159	154	173	169	1136	3468	2421
+2026-11	United States	Georgia	Athens	18	10	85	60	1650	18112	3131
+2026-11	United States	Georgia	Atlanta	163	158	177	173	1143	3478	2445
 2026-11	United States	Georgia	Augusta	21	21	21	21	22	47	68
 2026-11	United States	Georgia	Byron	6	6	6	6	6	3	19
+2026-11	United States	Georgia	Camilla	5	5	5	5	5	0	15
 2026-11	United States	Georgia	Columbus	26	27	27	27	35	21	118
 2026-11	United States	Georgia	Conyers	17	16	17	17	44	276	123
 2026-11	United States	Georgia	Cumming	11	10	16	14	67	311	165
@@ -15474,6 +15496,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Georgia	Dallas	5	5	6	6	28	49	68
 2026-11	United States	Georgia	Dalton	6	6	6	6	6	39	52
 2026-11	United States	Georgia	Douglasville	12	12	12	12	15	31	52
+2026-11	United States	Georgia	East Cobb	6	5	7	7	11	19	38
 2026-11	United States	Georgia	East Point	9	9	9	9	16	8	53
 2026-11	United States	Georgia	Evans	8	8	8	8	10	16	29
 2026-11	United States	Georgia	Fayetteville	7	7	8	8	17	27	56
@@ -15510,7 +15533,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Georgia	Warner Robins	12	11	13	13	65	251	168
 2026-11	United States	Georgia	Woodstock	10	9	10	10	127	328	225
 2026-11	United States	Hawaii	(not set)	5	2	5	5	2	0	10
-2026-11	United States	Hawaii	Honolulu	17	13	17	17	26	128	105
+2026-11	United States	Hawaii	Honolulu	19	15	19	19	29	134	114
 2026-11	United States	Idaho	Boise	18	17	20	18	95	1585	225
 2026-11	United States	Idaho	Meridian	9	9	9	9	43	247	120
 2026-11	United States	Illinois	(not set)	17	17	17	17	188	701	352
@@ -15520,14 +15543,14 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Illinois	Calumet City	10	10	10	10	15	5	45
 2026-11	United States	Illinois	Carbondale	5	4	5	4	21	165	72
 2026-11	United States	Illinois	Champaign	7	7	7	7	7	0	21
-2026-11	United States	Illinois	Chicago	398	382	432	430	1362	4203	3489
+2026-11	United States	Illinois	Chicago	403	386	437	435	1367	4203	3503
 2026-11	United States	Illinois	Cicero	6	6	6	6	15	212	44
 2026-11	United States	Illinois	Des Plaines	5	5	5	5	5	0	15
 2026-11	United States	Illinois	Elgin	5	4	5	4	9	4	25
 2026-11	United States	Illinois	Evanston	7	7	7	7	8	59	24
 2026-11	United States	Illinois	Flossmoor	5	5	5	5	5	0	15
-2026-11	United States	Illinois	Glenview	95	95	95	95	105	3	432
-2026-11	United States	Illinois	Joliet	10	10	11	11	18	149	54
+2026-11	United States	Illinois	Glenview	97	97	97	97	107	3	439
+2026-11	United States	Illinois	Joliet	11	11	12	12	19	149	57
 2026-11	United States	Illinois	Lombard	5	5	6	5	5	7	18
 2026-11	United States	Illinois	Moline	6	6	6	6	6	0	18
 2026-11	United States	Illinois	Naperville	11	10	12	11	65	121	151
@@ -15535,21 +15558,21 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Illinois	Orland Park	14	14	14	14	14	3	45
 2026-11	United States	Illinois	Palatine	9	9	9	9	12	52	35
 2026-11	United States	Illinois	Park Forest	5	5	5	5	5	0	15
-2026-11	United States	Illinois	Pekin	5	5	5	5	5	5	40
+2026-11	United States	Illinois	Pekin	6	6	6	6	6	5	43
 2026-11	United States	Illinois	Peoria	7	7	10	8	41	302	106
 2026-11	United States	Illinois	Rockford	20	20	20	20	28	29	90
 2026-11	United States	Illinois	Romeoville	5	5	5	5	5	0	15
-2026-11	United States	Illinois	Springfield	11	11	11	11	11	0	33
+2026-11	United States	Illinois	Springfield	12	12	12	12	12	0	36
 2026-11	United States	Illinois	Tinley Park	5	5	5	5	5	0	15
 2026-11	United States	Illinois	Urbana	5	4	6	5	15	64	51
 2026-11	United States	Indiana	(not set)	15	14	15	14	21	68	72
-2026-11	United States	Indiana	Bloomington	10	9	10	10	39	81	106
+2026-11	United States	Indiana	Bloomington	11	9	11	11	48	109	135
 2026-11	United States	Indiana	Carmel	14	13	14	14	30	189	97
 2026-11	United States	Indiana	Evansville	7	7	7	7	7	63	23
-2026-11	United States	Indiana	Fort Wayne	18	16	19	19	75	211	198
+2026-11	United States	Indiana	Fort Wayne	19	17	20	20	76	211	201
 2026-11	United States	Indiana	Gary	10	10	10	10	16	12	52
 2026-11	United States	Indiana	Hammond	13	12	14	14	24	62	72
-2026-11	United States	Indiana	Indianapolis	118	114	134	132	500	1859	1198
+2026-11	United States	Indiana	Indianapolis	119	115	136	134	502	1859	1203
 2026-11	United States	Indiana	Jeffersonville	9	8	10	10	34	283	90
 2026-11	United States	Indiana	Lafayette	5	5	5	5	105	516	192
 2026-11	United States	Indiana	Merrillville	5	5	5	5	5	0	15
@@ -15557,7 +15580,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Indiana	Richmond	10	10	10	10	59	294	124
 2026-11	United States	Indiana	South Bend	10	9	10	10	13	23	48
 2026-11	United States	Indiana	Terre Haute	11	11	12	11	28	107	73
-2026-11	United States	Iowa	Council Bluffs	558	558	558	558	735	383	2149
+2026-11	United States	Iowa	Council Bluffs	559	559	559	559	737	390	2154
 2026-11	United States	Iowa	Davenport	6	6	6	6	6	18	26
 2026-11	United States	Iowa	Des Moines	346	342	345	344	2417	3072	6028
 2026-11	United States	Iowa	Dubuque	5	4	5	5	31	140	61
@@ -15565,20 +15588,21 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Iowa	Waterloo	5	5	5	5	16	112	40
 2026-11	United States	Kansas	(not set)	13	12	14	14	14	1	41
 2026-11	United States	Kansas	Cheney	5	4	5	5	4	2	19
-2026-11	United States	Kansas	Independence	9	8	9	9	8	17	28
+2026-11	United States	Kansas	Independence	10	9	10	10	9	17	31
 2026-11	United States	Kansas	Kansas City	13	12	15	15	51	329	159
 2026-11	United States	Kansas	Lawrence	5	5	5	5	5	71	17
 2026-11	United States	Kansas	Overland Park	6	6	8	7	158	548	375
 2026-11	United States	Kansas	Topeka	6	6	6	6	9	86	35
-2026-11	United States	Kansas	Wichita	115	111	117	117	136	65	438
-2026-11	United States	Kentucky	(not set)	16	15	16	16	18	52	58
+2026-11	United States	Kansas	Wichita	117	113	119	119	138	65	444
+2026-11	United States	Kentucky	(not set)	17	16	17	17	19	52	61
 2026-11	United States	Kentucky	Bardstown	8	8	8	8	20	22	50
 2026-11	United States	Kentucky	Bowling Green	7	7	8	8	50	202	110
 2026-11	United States	Kentucky	Elizabethtown	7	5	7	7	6	6	18
 2026-11	United States	Kentucky	Florence	10	10	10	10	33	64	71
 2026-11	United States	Kentucky	Hopkinsville	6	6	6	6	6	0	18
-2026-11	United States	Kentucky	Lexington	15	16	16	16	23	97	73
+2026-11	United States	Kentucky	Lexington	16	17	17	17	24	97	76
 2026-11	United States	Kentucky	Louisville	72	71	85	81	267	1211	627
+2026-11	United States	Kentucky	Owensboro	5	5	5	5	5	0	15
 2026-11	United States	Louisiana	(not set)	16	16	16	16	76	178	184
 2026-11	United States	Louisiana	Alexandria	5	5	5	5	10	5	27
 2026-11	United States	Louisiana	Baton Rouge	9	9	11	11	11	5	36
@@ -15594,16 +15618,17 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Maine	Portland	5	5	8	8	46	174	124
 2026-11	United States	Maryland	(not set)	39	35	39	39	47	75	174
 2026-11	United States	Maryland	Aberdeen	5	5	5	5	10	8	30
-2026-11	United States	Maryland	Aspen Hill	7	7	7	7	7	0	21
-2026-11	United States	Maryland	Baltimore	118	115	122	121	265	1313	779
+2026-11	United States	Maryland	Aspen Hill	8	8	8	8	8	0	24
+2026-11	United States	Maryland	Ballenger Creek	5	5	6	5	17	48	40
+2026-11	United States	Maryland	Baltimore	119	116	123	122	266	1313	782
 2026-11	United States	Maryland	Bel Air South	6	6	6	6	20	20	45
 2026-11	United States	Maryland	Beltsville	5	5	5	5	5	1	16
 2026-11	United States	Maryland	Bowie	10	10	10	10	10	1	34
 2026-11	United States	Maryland	Edgewood	8	8	8	8	8	0	24
 2026-11	United States	Maryland	Eldersburg	5	5	5	5	5	0	16
 2026-11	United States	Maryland	Ellicott City	8	7	8	8	8	7	28
-2026-11	United States	Maryland	Essex	8	8	8	8	8	5	27
-2026-11	United States	Maryland	Glen Burnie	8	8	8	8	35	53	72
+2026-11	United States	Maryland	Essex	9	9	9	9	9	5	30
+2026-11	United States	Maryland	Glen Burnie	9	9	9	9	36	53	75
 2026-11	United States	Maryland	Glenarden	7	7	7	7	7	0	22
 2026-11	United States	Maryland	Greater Landover	8	8	10	8	73	842	290
 2026-11	United States	Maryland	Hyattsville	7	7	7	7	18	31	46
@@ -15617,10 +15642,10 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Maryland	Woodlawn	5	5	5	5	5	0	15
 2026-11	United States	Massachusetts	(not set)	7	2	7	7	31	148	69
 2026-11	United States	Massachusetts	Ayer	6	6	6	6	6	0	19
-2026-11	United States	Massachusetts	Boston	94	87	116	113	582	2608	1409
+2026-11	United States	Massachusetts	Boston	95	87	117	114	583	2608	1411
 2026-11	United States	Massachusetts	Bourne	5	3	5	5	6	7	27
 2026-11	United States	Massachusetts	Brockton	13	13	13	13	13	17	42
-2026-11	United States	Massachusetts	Cambridge	17	15	22	21	254	1214	453
+2026-11	United States	Massachusetts	Cambridge	18	16	23	22	255	1217	457
 2026-11	United States	Massachusetts	Canton	6	6	6	6	21	43	51
 2026-11	United States	Massachusetts	Chicopee	8	7	9	9	26	64	68
 2026-11	United States	Massachusetts	Concord	8	7	9	9	19	27	65
@@ -15631,14 +15656,14 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Massachusetts	Newton	6	7	7	7	7	73	26
 2026-11	United States	Massachusetts	Quincy	7	7	8	7	28	40	63
 2026-11	United States	Massachusetts	Randolph	6	6	6	6	6	2	21
-2026-11	United States	Massachusetts	Springfield	21	19	25	25	130	457	280
+2026-11	United States	Massachusetts	Springfield	23	21	27	27	136	463	298
 2026-11	United States	Massachusetts	Sudbury	5	5	5	5	5	0	16
 2026-11	United States	Massachusetts	Waltham	7	6	7	7	16	341	50
 2026-11	United States	Massachusetts	Worcester	13	13	13	13	74	166	165
 2026-11	United States	Michigan	(not set)	20	18	23	22	108	529	263
 2026-11	United States	Michigan	Ann Arbor	13	11	13	13	42	236	135
 2026-11	United States	Michigan	Dearborn	5	5	5	5	41	181	79
-2026-11	United States	Michigan	Detroit	112	109	113	113	191	610	552
+2026-11	United States	Michigan	Detroit	114	111	115	115	193	610	558
 2026-11	United States	Michigan	Eastpointe	6	4	6	5	5	0	14
 2026-11	United States	Michigan	Flint	10	10	11	11	11	2	35
 2026-11	United States	Michigan	Grand Rapids	8	8	9	8	13	105	41
@@ -15651,7 +15676,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Michigan	Muskegon	6	6	6	6	82	263	167
 2026-11	United States	Michigan	Pontiac	8	8	8	8	27	32	57
 2026-11	United States	Michigan	Rochester Hills	9	9	10	9	84	367	199
-2026-11	United States	Michigan	Romulus	6	6	6	6	6	57	19
+2026-11	United States	Michigan	Romulus	7	7	7	7	7	57	22
 2026-11	United States	Michigan	Southfield	7	7	7	7	7	1	24
 2026-11	United States	Michigan	Sterling Heights	8	8	8	8	22	56	59
 2026-11	United States	Michigan	Troy	6	5	7	7	6	9	18
@@ -15662,7 +15687,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Minnesota	(not set)	8	7	8	8	39	40	117
 2026-11	United States	Minnesota	Brooklyn Park	5	5	5	5	5	0	15
 2026-11	United States	Minnesota	Eagan	5	4	5	5	12	30	38
-2026-11	United States	Minnesota	Minneapolis	56	55	67	66	469	1239	1116
+2026-11	United States	Minnesota	Minneapolis	58	57	69	68	472	1269	1126
 2026-11	United States	Minnesota	Plymouth	7	7	7	7	7	4	24
 2026-11	United States	Minnesota	Rochester	6	7	7	7	68	315	124
 2026-11	United States	Minnesota	Saint Paul	14	14	14	14	42	161	115
@@ -15684,12 +15709,12 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Missouri	O'Fallon	7	5	8	7	40	459	96
 2026-11	United States	Missouri	Saint Charles	6	6	6	6	9	19	30
 2026-11	United States	Missouri	Springfield	8	9	11	10	73	1644	193
-2026-11	United States	Missouri	St. Louis	45	42	54	52	147	698	426
+2026-11	United States	Missouri	St. Louis	46	43	55	53	162	721	453
 2026-11	United States	Missouri	St. Peters	9	8	12	11	37	85	531
 2026-11	United States	Montana	Billings	5	5	6	5	44	555	104
-2026-11	United States	Nebraska	Lincoln	12	12	12	12	23	117	68
+2026-11	United States	Nebraska	Lincoln	13	13	13	13	24	117	71
 2026-11	United States	Nebraska	Omaha	36	36	40	39	381	1637	775
-2026-11	United States	Nevada	Las Vegas Valley	163	159	167	166	603	1545	1298
+2026-11	United States	Nevada	Las Vegas Valley	164	160	168	167	604	1545	1301
 2026-11	United States	Nevada	Reno	12	12	12	12	134	664	216
 2026-11	United States	New Hampshire	Concord	6	6	6	6	16	257	59
 2026-11	United States	New Hampshire	Manchester	5	4	5	5	78	297	129
@@ -15697,7 +15722,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	New Jersey	Bayonne	5	5	5	5	5	0	15
 2026-11	United States	New Jersey	Bloomfield	5	5	5	5	25	34	50
 2026-11	United States	New Jersey	Brick Township	6	6	6	6	10	183	32
-2026-11	United States	New Jersey	Burlington Township	6	6	6	6	11	4	51
+2026-11	United States	New Jersey	Burlington Township	7	7	7	7	12	4	54
 2026-11	United States	New Jersey	Camden	9	9	9	9	31	44	73
 2026-11	United States	New Jersey	Clifton	10	10	10	10	10	3	31
 2026-11	United States	New Jersey	East Orange	16	16	16	16	16	0	48
@@ -15710,14 +15735,14 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	New Jersey	Gloucester Township	6	6	6	6	8	14	23
 2026-11	United States	New Jersey	Hamilton	7	6	7	7	10	34	34
 2026-11	United States	New Jersey	Howell Township	5	5	5	5	22	74	58
-2026-11	United States	New Jersey	Jersey City	26	25	26	26	64	634	161
+2026-11	United States	New Jersey	Jersey City	27	26	27	27	65	634	164
 2026-11	United States	New Jersey	Linden	7	7	7	7	7	0	22
 2026-11	United States	New Jersey	Livingston	5	4	6	6	10	8	38
 2026-11	United States	New Jersey	Manalapan Township	5	5	5	5	5	0	15
 2026-11	United States	New Jersey	Montclair	6	6	6	6	7	68	22
 2026-11	United States	New Jersey	New Brunswick	8	8	9	8	68	279	142
-2026-11	United States	New Jersey	Newark	80	73	94	93	393	1002	906
-2026-11	United States	New Jersey	North Bergen	4859	4859	4743	4743	4872	2674	14812
+2026-11	United States	New Jersey	Newark	82	74	96	95	394	1002	909
+2026-11	United States	New Jersey	North Bergen	4860	4860	4760	4760	4873	2674	14815
 2026-11	United States	New Jersey	Ocean Township	8	8	8	8	28	99	67
 2026-11	United States	New Jersey	Parsippany-Troy Hills	6	6	6	6	6	22	21
 2026-11	United States	New Jersey	Paterson	16	16	19	18	22	48	74
@@ -15747,6 +15772,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	New York	Freeport	8	8	8	8	8	5	30
 2026-11	United States	New York	Garden City	10	10	11	11	61	283	161
 2026-11	United States	New York	Hempstead	6	6	6	6	134	526	240
+2026-11	United States	New York	Hicksville	5	4	5	5	4	0	14
 2026-11	United States	New York	Ithaca	5	3	6	5	76	680	178
 2026-11	United States	New York	Lockport	5	5	5	5	14	43	42
 2026-11	United States	New York	Manorville	5	5	5	5	15	46	43
@@ -15754,9 +15780,9 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	New York	Montgomery	44	29	44	44	128	141	397
 2026-11	United States	New York	Mount Vernon	10	10	10	10	10	0	30
 2026-11	United States	New York	New Rochelle	12	12	12	12	12	4	37
-2026-11	United States	New York	New York	976	936	1043	1027	3324	10583	8937
+2026-11	United States	New York	New York	985	944	1052	1036	3356	10878	9027
 2026-11	United States	New York	Oceanside	5	5	5	5	6	41	33
-2026-11	United States	New York	Rochester	31	30	32	31	85	268	252
+2026-11	United States	New York	Rochester	32	31	33	32	86	268	255
 2026-11	United States	New York	Rome	6	5	6	6	6	3	18
 2026-11	United States	New York	Sleepy Hollow	7	7	7	7	20	35	56
 2026-11	United States	New York	Syracuse	21	18	23	21	195	1154	411
@@ -15767,14 +15793,15 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	New York	Watertown	5	4	7	7	10	26	32
 2026-11	United States	New York	West Babylon	7	7	7	7	7	0	21
 2026-11	United States	New York	White Plains	6	6	6	6	11	5	30
-2026-11	United States	New York	Yonkers	16	16	16	16	16	5	51
+2026-11	United States	New York	Yonkers	18	18	18	18	18	5	57
 2026-11	United States	North Carolina	(not set)	54	52	62	60	596	1881	1251
+2026-11	United States	North Carolina	Apex	5	3	5	4	82	676	161
 2026-11	United States	North Carolina	Asheboro	8	8	8	8	53	176	97
 2026-11	United States	North Carolina	Asheville	5	4	6	6	46	120	94
 2026-11	United States	North Carolina	Burlington	14	14	14	14	14	2	45
 2026-11	United States	North Carolina	Cary	11	10	12	11	65	141	156
 2026-11	United States	North Carolina	Chapel Hill	10	9	21	17	1022	3329	1756
-2026-11	United States	North Carolina	Charlotte	129	128	133	133	457	1849	1034
+2026-11	United States	North Carolina	Charlotte	131	130	135	135	459	1849	1040
 2026-11	United States	North Carolina	Clayton	6	6	6	6	6	20	19
 2026-11	United States	North Carolina	Concord	13	13	13	13	15	45	48
 2026-11	United States	North Carolina	Durham	24	22	33	31	301	1105	683
@@ -15782,18 +15809,19 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	North Carolina	Elizabethtown	8	8	8	8	18	11	72
 2026-11	United States	North Carolina	Fayetteville	38	39	38	38	206	835	424
 2026-11	United States	North Carolina	Fuquay-Varina	5	4	5	5	4	0	13
-2026-11	United States	North Carolina	Garner	9	9	9	9	14	26	40
+2026-11	United States	North Carolina	Garner	10	10	11	10	21	71	62
 2026-11	United States	North Carolina	Gastonia	10	10	10	10	15	5	42
 2026-11	United States	North Carolina	Goldsboro	8	8	8	8	8	0	24
 2026-11	United States	North Carolina	Graham	5	5	5	5	5	0	15
 2026-11	United States	North Carolina	Greensboro	29	28	29	29	89	296	217
-2026-11	United States	North Carolina	Greenville	13	13	13	13	17	22	54
+2026-11	United States	North Carolina	Greenville	14	14	14	14	18	24	58
 2026-11	United States	North Carolina	Henderson	5	5	5	5	5	0	15
-2026-11	United States	North Carolina	High Point	10	10	11	11	29	178	88
+2026-11	United States	North Carolina	High Point	12	12	13	13	35	223	118
 2026-11	United States	North Carolina	Hope Mills	6	5	6	6	85	689	167
 2026-11	United States	North Carolina	Jacksonville	9	9	9	9	11	23	33
 2026-11	United States	North Carolina	Kannapolis	9	9	11	11	112	452	237
 2026-11	United States	North Carolina	Lewisville	5	4	6	5	17	16	109
+2026-11	United States	North Carolina	Lexington	5	5	5	5	10	10	29
 2026-11	United States	North Carolina	Lumberton	8	8	8	8	8	0	25
 2026-11	United States	North Carolina	Monroe	6	6	6	6	7	1	22
 2026-11	United States	North Carolina	Raleigh	55	54	60	57	500	1611	1012
@@ -15801,7 +15829,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	North Carolina	Salisbury	8	8	8	8	8	33	28
 2026-11	United States	North Carolina	Statesville	5	4	12	11	35	94	85
 2026-11	United States	North Carolina	Thomasville	5	5	5	5	5	11	17
-2026-11	United States	North Carolina	Wake Forest	5	5	5	5	55	27	102
+2026-11	United States	North Carolina	Wake Forest	6	6	6	6	56	27	105
 2026-11	United States	North Carolina	Wilmington	8	7	8	7	7	31	27
 2026-11	United States	North Carolina	Wilson	12	12	12	12	17	11	61
 2026-11	United States	North Carolina	Winston-Salem	20	20	20	20	45	135	118
@@ -15811,13 +15839,13 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Ohio	Ashland	5	5	5	5	8	21	26
 2026-11	United States	Ohio	Canton	9	8	9	9	11	0	34
 2026-11	United States	Ohio	Cincinnati	41	41	42	42	76	83	200
-2026-11	United States	Ohio	Cleveland	60	60	63	61	86	121	256
+2026-11	United States	Ohio	Cleveland	61	61	64	62	87	121	259
 2026-11	United States	Ohio	Cleveland Heights	6	5	6	6	5	1	17
 2026-11	United States	Ohio	Columbus	70	68	72	71	162	273	417
 2026-11	United States	Ohio	Dayton	20	20	20	20	25	82	76
 2026-11	United States	Ohio	Fairfield	5	5	5	5	9	12	27
 2026-11	United States	Ohio	Forest Park	7	7	7	7	12	10	36
-2026-11	United States	Ohio	Hamilton	17	17	17	17	38	38	93
+2026-11	United States	Ohio	Hamilton	18	18	18	18	39	38	96
 2026-11	United States	Ohio	Lima	6	5	7	7	12	87	38
 2026-11	United States	Ohio	Lorain	6	6	6	6	9	31	30
 2026-11	United States	Ohio	Mansfield	6	6	6	6	20	96	50
@@ -15826,24 +15854,25 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Ohio	Norwood	5	5	5	5	5	5	18
 2026-11	United States	Ohio	Shaker Heights	5	4	5	5	4	6	16
 2026-11	United States	Ohio	Springfield	8	7	8	8	94	193	173
-2026-11	United States	Ohio	Toledo	33	32	33	33	57	157	184
+2026-11	United States	Ohio	Toledo	34	33	34	34	58	157	187
 2026-11	United States	Ohio	Wooster	5	5	5	5	5	1	16
 2026-11	United States	Ohio	Youngstown	10	10	10	10	10	7	33
-2026-11	United States	Oklahoma	(not set)	8	7	8	8	23	233	101
+2026-11	United States	Ohio	Zanesville	5	5	5	5	5	9	18
+2026-11	United States	Oklahoma	(not set)	9	8	9	9	24	233	104
 2026-11	United States	Oklahoma	Broken Arrow	8	7	9	8	24	90	77
 2026-11	United States	Oklahoma	Lawton	6	6	6	6	9	131	27
-2026-11	United States	Oklahoma	Oklahoma City	40	37	45	45	713	1016	1172
+2026-11	United States	Oklahoma	Oklahoma City	41	38	46	46	714	1016	1175
 2026-11	United States	Oklahoma	Tulsa	11	11	14	13	85	464	181
 2026-11	United States	Oregon	(not set)	5	5	8	8	19	1161	57
-2026-11	United States	Oregon	Boardman	1372	1372	1373	1373	8463	15404	23409
+2026-11	United States	Oregon	Boardman	1373	1373	1377	1377	8464	15405	23413
 2026-11	United States	Oregon	Eugene	7	7	7	7	53	471	120
 2026-11	United States	Oregon	Gresham	9	9	10	10	81	486	168
 2026-11	United States	Oregon	Hillsboro	5	5	5	5	16	168	50
 2026-11	United States	Oregon	Medford	7	7	8	8	34	180	136
 2026-11	United States	Oregon	Portland	31	28	34	33	265	754	547
 2026-11	United States	Oregon	Prineville	10	10	10	10	10	30	43
-2026-11	United States	Oregon	The Dalles	66	66	66	66	111	244	393
-2026-11	United States	Pennsylvania	(not set)	113	110	116	116	277	802	772
+2026-11	United States	Oregon	The Dalles	67	67	67	67	112	244	396
+2026-11	United States	Pennsylvania	(not set)	114	111	117	117	278	802	775
 2026-11	United States	Pennsylvania	Aliquippa	8	8	8	8	8	0	24
 2026-11	United States	Pennsylvania	Allentown	16	16	18	17	17	26	64
 2026-11	United States	Pennsylvania	Bethlehem	14	13	14	13	16	9	51
@@ -15852,20 +15881,22 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Pennsylvania	Drexel Hill	5	5	5	5	8	12	27
 2026-11	United States	Pennsylvania	East Stroudsburg	6	6	6	6	6	0	18
 2026-11	United States	Pennsylvania	Emmaus	5	5	6	5	5	0	18
-2026-11	United States	Pennsylvania	Ephrata	5	5	5	5	5	8	21
+2026-11	United States	Pennsylvania	Ephrata	6	6	6	6	6	8	24
 2026-11	United States	Pennsylvania	Erie	12	12	12	12	12	16	44
 2026-11	United States	Pennsylvania	Greensburg	6	7	7	7	12	213	38
+2026-11	United States	Pennsylvania	Harrisburg	5	5	5	5	5	0	15
 2026-11	United States	Pennsylvania	Lancaster	11	10	12	11	19	79	63
 2026-11	United States	Pennsylvania	Lehighton	5	5	5	5	14	21	43
 2026-11	United States	Pennsylvania	Monroeville	7	7	7	7	8	15	24
 2026-11	United States	Pennsylvania	Mount Pocono	9	9	9	9	9	5	34
 2026-11	United States	Pennsylvania	Norristown	5	5	5	5	5	0	15
 2026-11	United States	Pennsylvania	Orwigsburg	6	6	6	6	59	314	124
-2026-11	United States	Pennsylvania	Philadelphia	335	324	358	355	838	2418	2602
-2026-11	United States	Pennsylvania	Pittsburgh	49	46	56	54	162	294	424
+2026-11	United States	Pennsylvania	Philadelphia	337	326	360	357	842	2436	2615
+2026-11	United States	Pennsylvania	Pittsburgh	51	47	58	56	163	295	428
+2026-11	United States	Pennsylvania	Reading	5	5	5	5	5	0	15
 2026-11	United States	Pennsylvania	Stroudsburg	5	5	5	5	5	3	19
 2026-11	United States	Pennsylvania	Villanova	7	7	7	7	15	70	63
-2026-11	United States	Pennsylvania	Williamsport	7	7	7	7	31	72	67
+2026-11	United States	Pennsylvania	Williamsport	9	9	9	9	33	72	73
 2026-11	United States	Rhode Island	Cranston	6	6	6	6	142	639	245
 2026-11	United States	Rhode Island	Cumberland	5	5	5	5	5	0	15
 2026-11	United States	Rhode Island	East Providence	17	18	21	21	91	318	228
@@ -15879,14 +15910,14 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	South Carolina	Columbia	13	11	15	13	22	38	77
 2026-11	United States	South Carolina	Darlington	6	6	6	6	6	0	19
 2026-11	United States	South Carolina	Dentsville	7	7	7	7	19	15	50
-2026-11	United States	South Carolina	Florence	11	11	11	11	11	0	34
+2026-11	United States	South Carolina	Florence	12	12	12	12	12	0	37
 2026-11	United States	South Carolina	Goose Creek	8	8	8	8	10	16	34
 2026-11	United States	South Carolina	Greenville	6	6	8	8	286	943	509
 2026-11	United States	South Carolina	Greenwood	5	5	5	5	5	0	15
 2026-11	United States	South Carolina	Greer	8	8	9	8	8	20	30
 2026-11	United States	South Carolina	Lancaster	5	5	5	5	5	3	18
 2026-11	United States	South Carolina	Little River	8	8	8	8	8	0	25
-2026-11	United States	South Carolina	North Charleston	22	21	25	25	43	105	169
+2026-11	United States	South Carolina	North Charleston	23	22	26	26	44	105	172
 2026-11	United States	South Carolina	North Myrtle Beach	5	5	5	5	5	5	18
 2026-11	United States	South Carolina	Rock Hill	20	18	23	22	28	174	103
 2026-11	United States	South Carolina	Seneca	5	5	5	5	5	0	15
@@ -15894,6 +15925,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	South Carolina	Summerville	7	6	7	7	55	250	121
 2026-11	United States	South Carolina	Sumter	7	7	7	7	7	6	27
 2026-11	United States	South Carolina	Walterboro	7	6	7	7	6	5	23
+2026-11	United States	South Carolina	West Columbia	5	6	6	6	17	140	55
 2026-11	United States	South Dakota	Sioux Falls	6	6	6	6	20	67	46
 2026-11	United States	Tennessee	(not set)	16	16	19	19	193	496	370
 2026-11	United States	Tennessee	Bartlett	10	8	10	10	8	4	29
@@ -15907,17 +15939,17 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Tennessee	La Vergne	6	7	7	7	7	20	23
 2026-11	United States	Tennessee	Lebanon	5	5	5	5	5	15	23
 2026-11	United States	Tennessee	Memphis	82	81	84	84	141	273	414
-2026-11	United States	Tennessee	Murfreesboro	11	12	12	12	20	33	65
+2026-11	United States	Tennessee	Murfreesboro	12	13	13	13	21	33	68
 2026-11	United States	Tennessee	Nashville	85	80	87	86	182	1345	510
-2026-11	United States	Texas	(not set)	86	72	92	90	529	3358	1310
+2026-11	United States	Texas	(not set)	89	75	96	94	540	3391	1340
 2026-11	United States	Texas	Abilene	9	9	9	9	10	58	32
 2026-11	United States	Texas	Allen	9	9	9	9	106	382	245
 2026-11	United States	Texas	Amarillo	5	5	5	5	5	0	16
-2026-11	United States	Texas	Arlington	23	23	25	24	295	683	545
-2026-11	United States	Texas	Austin	72	72	79	76	432	1377	955
+2026-11	United States	Texas	Arlington	24	24	26	25	301	688	561
+2026-11	United States	Texas	Austin	74	74	82	79	446	1492	992
 2026-11	United States	Texas	Baytown	13	12	17	17	28	120	103
 2026-11	United States	Texas	Beaumont	10	10	10	10	10	6	35
-2026-11	United States	Texas	Brownsville	8	8	9	9	46	36	99
+2026-11	United States	Texas	Brownsville	10	10	12	11	63	69	138
 2026-11	United States	Texas	Carrollton	6	5	6	6	10	146	27
 2026-11	United States	Texas	Cedar Hill	5	5	5	5	5	0	16
 2026-11	United States	Texas	Cedar Park	5	5	6	6	129	378	246
@@ -15925,11 +15957,11 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Texas	Conroe	13	12	14	13	123	149	204
 2026-11	United States	Texas	Copperas Cove	7	7	7	7	88	231	139
 2026-11	United States	Texas	Corpus Christi	14	13	14	13	41	103	114
-2026-11	United States	Texas	Dallas	145	137	161	157	687	3540	1799
+2026-11	United States	Texas	Dallas	152	142	167	163	740	3645	1903
 2026-11	United States	Texas	DeSoto	8	8	8	8	8	0	24
 2026-11	United States	Texas	Denton	5	5	6	6	19	162	56
 2026-11	United States	Texas	Edinburg	5	5	5	5	5	18	17
-2026-11	United States	Texas	El Paso	58	55	67	62	375	1340	863
+2026-11	United States	Texas	El Paso	60	57	70	65	388	1375	911
 2026-11	United States	Texas	Flower Mound	8	8	9	9	27	131	70
 2026-11	United States	Texas	Forney	6	6	7	7	8	0	22
 2026-11	United States	Texas	Fort Worth	60	57	69	67	266	843	664
@@ -15939,7 +15971,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Texas	Grand Prairie	7	7	7	7	7	44	26
 2026-11	United States	Texas	Harker Heights	5	5	5	5	5	0	15
 2026-11	United States	Texas	Horizon City	8	8	10	10	24	216	72
-2026-11	United States	Texas	Houston	281	273	294	285	1092	3554	2562
+2026-11	United States	Texas	Houston	286	277	298	289	1096	3555	2577
 2026-11	United States	Texas	Huntsville	6	6	7	7	324	195	582
 2026-11	United States	Texas	Irving	10	10	10	10	25	81	71
 2026-11	United States	Texas	Killeen	13	12	13	12	84	135	169
@@ -15950,7 +15982,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Texas	Lewisville	8	8	8	8	38	238	83
 2026-11	United States	Texas	Little Elm	7	7	7	7	10	25	35
 2026-11	United States	Texas	Longview	7	7	7	7	7	0	21
-2026-11	United States	Texas	Lubbock	14	13	32	30	138	327	359
+2026-11	United States	Texas	Lubbock	15	14	33	31	139	327	362
 2026-11	United States	Texas	Lufkin	6	6	6	6	12	101	37
 2026-11	United States	Texas	Mansfield	8	7	9	9	18	293	63
 2026-11	United States	Texas	McAllen	11	11	11	11	53	209	110
@@ -15966,7 +15998,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Texas	Port Arthur	11	11	11	11	11	6	41
 2026-11	United States	Texas	Princeton	5	4	6	6	92	207	190
 2026-11	United States	Texas	Red Oak	10	10	10	10	15	4	43
-2026-11	United States	Texas	Richardson	7	5	7	5	65	164	127
+2026-11	United States	Texas	Richardson	8	6	8	6	66	164	130
 2026-11	United States	Texas	Robstown	5	5	5	5	5	1	18
 2026-11	United States	Texas	Rosenberg	8	7	8	8	10	31	36
 2026-11	United States	Texas	Rowlett	5	5	5	5	5	15	16
@@ -15978,7 +16010,7 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Texas	Sugar Land	8	7	8	8	34	85	89
 2026-11	United States	Texas	Texarkana	5	5	5	5	63	77	102
 2026-11	United States	Texas	Texas City	6	5	7	6	13	49	47
-2026-11	United States	Texas	The Woodlands	7	5	7	7	19	6	67
+2026-11	United States	Texas	The Woodlands	8	6	8	8	20	30	71
 2026-11	United States	Texas	Waco	10	11	19	19	88	468	199
 2026-11	United States	Texas	Wichita Falls	5	5	5	5	6	0	16
 2026-11	United States	Texas	Wylie	6	6	8	7	116	353	212
@@ -15989,10 +16021,10 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Utah	St. George	6	6	6	6	28	236	73
 2026-11	United States	Utah	West Valley City	5	5	9	8	31	586	96
 2026-11	United States	Vermont	Burlington	9	6	12	12	82	196	182
-2026-11	United States	Virginia	(not set)	111	103	119	113	510	1766	1256
+2026-11	United States	Virginia	(not set)	113	105	121	115	512	1770	1263
 2026-11	United States	Virginia	Alexandria	20	15	21	21	55	181	155
 2026-11	United States	Virginia	Arlington	9	9	10	10	60	641	116
-2026-11	United States	Virginia	Ashburn	2074	2064	2132	2131	3980	6535	11300
+2026-11	United States	Virginia	Ashburn	2245	2234	2303	2302	5176	7897	14346
 2026-11	United States	Virginia	Burke	6	6	6	6	9	31	30
 2026-11	United States	Virginia	Chesapeake	23	23	24	24	64	152	170
 2026-11	United States	Virginia	Chester	5	5	5	5	6	42	20
@@ -16001,7 +16033,8 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Virginia	Flint Hill	412	392	412	412	2926	4280	7303
 2026-11	United States	Virginia	Fredericksburg	8	8	8	8	11	37	38
 2026-11	United States	Virginia	Gainesville	6	5	6	6	58	166	112
-2026-11	United States	Virginia	Hampton	14	14	14	14	14	0	42
+2026-11	United States	Virginia	Hampton	15	15	15	15	15	0	45
+2026-11	United States	Virginia	Harrisonburg	5	5	5	5	26	44	54
 2026-11	United States	Virginia	Newport News	25	24	25	25	43	59	130
 2026-11	United States	Virginia	Norfolk	36	35	39	39	102	243	316
 2026-11	United States	Virginia	Portsmouth	22	22	22	22	48	64	121
@@ -16010,22 +16043,22 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Virginia	Roanoke	10	10	10	10	15	14	44
 2026-11	United States	Virginia	Spotsylvania Courthouse	7	7	7	7	7	0	22
 2026-11	United States	Virginia	Stafford	5	5	5	5	57	155	118
-2026-11	United States	Virginia	Suffolk	20	19	21	21	48	691	139
+2026-11	United States	Virginia	Suffolk	22	21	23	23	50	691	145
 2026-11	United States	Virginia	Tuckahoe	7	7	7	7	15	65	43
 2026-11	United States	Virginia	Virginia Beach	40	35	43	42	105	993	279
 2026-11	United States	Virginia	Williamsburg	9	8	9	9	73	304	147
 2026-11	United States	Washington	(not set)	14	14	17	17	112	589	240
 2026-11	United States	Washington	Bellevue	7	7	8	7	189	571	385
 2026-11	United States	Washington	Kent	11	11	12	12	25	186	81
-2026-11	United States	Washington	Moses Lake	611	607	612	612	4363	5612	10778
-2026-11	United States	Washington	Seattle	108	100	124	119	596	4273	1959
+2026-11	United States	Washington	Moses Lake	612	608	613	613	4364	5612	10781
+2026-11	United States	Washington	Seattle	113	105	129	124	619	4941	2033
 2026-11	United States	Washington	Spokane	8	8	11	11	23	109	71
 2026-11	United States	Washington	Spokane Valley	5	5	5	5	49	702	87
 2026-11	United States	Washington	Tacoma	9	9	9	9	37	328	93
 2026-11	United States	Washington	Vancouver	6	4	9	8	15	179	54
 2026-11	United States	Washington	Wenatchee	6	4	7	6	65	167	138
 2026-11	United States	Washington	Yakima	5	5	5	5	5	0	15
-2026-11	United States	West Virginia	(not set)	9	9	9	9	12	31	42
+2026-11	United States	West Virginia	(not set)	10	10	10	10	13	42	46
 2026-11	United States	West Virginia	Charleston	13	12	13	13	36	76	90
 2026-11	United States	Wisconsin	(not set)	9	9	9	9	15	85	56
 2026-11	United States	Wisconsin	Appleton	6	6	6	6	34	27	85
@@ -16039,29 +16072,31 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	United States	Wyoming	Casper	5	5	5	5	12	241	33
 2026-11	Uruguay	Maldonado Department	Maldonado	14	14	15	15	71	278	188
 2026-11	Uruguay	Montevideo Department	Montevideo	53	48	57	56	179	2304	489
-2026-11	Uzbekistan	(not set)	Samarkand	37	37	37	37	90	153	277
-2026-11	Uzbekistan	(not set)	Tashkent	75	69	75	74	246	557	591
+2026-11	Uzbekistan	(not set)	Nukus	5	5	5	5	15	20	47
+2026-11	Uzbekistan	(not set)	Samarkand	39	39	38	38	97	158	296
+2026-11	Uzbekistan	(not set)	Tashkent	76	70	76	75	247	557	594
 2026-11	Venezuela	Anzoategui	Barcelona	10	10	10	10	15	18	45
 2026-11	Venezuela	Anzoategui	El Tigre	6	6	6	6	6	0	18
+2026-11	Venezuela	Anzoategui	Puerto La Cruz	5	4	5	5	4	0	13
 2026-11	Venezuela	Apure	San Fernando de Apure	9	9	9	9	14	7	40
 2026-11	Venezuela	Aragua	Maracay	20	20	20	20	30	55	109
 2026-11	Venezuela	Barinas	Barinas	10	9	11	11	27	14	75
-2026-11	Venezuela	Bolivar	Ciudad Bolivar	14	14	14	14	19	10	55
-2026-11	Venezuela	Bolivar	Guayana City	18	17	18	18	17	0	52
-2026-11	Venezuela	Capital District	Caracas	174	160	175	174	217	139	659
+2026-11	Venezuela	Bolivar	Ciudad Bolivar	15	15	15	15	24	17	69
+2026-11	Venezuela	Bolivar	Guayana City	19	18	19	19	18	0	55
+2026-11	Venezuela	Capital District	Caracas	175	161	176	175	218	143	663
 2026-11	Venezuela	Carabobo	(not set)	10	8	10	9	8	0	27
 2026-11	Venezuela	Carabobo	Guacara	6	5	6	6	6	0	17
 2026-11	Venezuela	Carabobo	Puerto Cabello	6	6	6	6	6	0	18
 2026-11	Venezuela	Carabobo	Valencia	36	35	36	36	56	52	166
-2026-11	Venezuela	Cojedes	San Carlos	6	6	6	6	6	19	21
+2026-11	Venezuela	Cojedes	San Carlos	7	7	7	7	7	19	24
 2026-11	Venezuela	Falcon	(not set)	12	12	12	12	12	5	40
 2026-11	Venezuela	Falcon	Coro	8	7	8	8	12	9	35
 2026-11	Venezuela	Falcon	Punto Fijo	29	28	29	29	39	41	123
 2026-11	Venezuela	La Guaira	Maiquetia	10	9	10	9	9	7	32
 2026-11	Venezuela	Lara	(not set)	25	25	25	25	30	10	91
-2026-11	Venezuela	Lara	Barquisimeto	84	83	84	84	108	65	331
+2026-11	Venezuela	Lara	Barquisimeto	85	84	85	85	109	65	334
 2026-11	Venezuela	Lara	Cabudare	8	7	8	8	8	2	25
-2026-11	Venezuela	Merida	(not set)	5	5	5	5	5	0	16
+2026-11	Venezuela	Merida	(not set)	6	6	6	6	6	0	19
 2026-11	Venezuela	Merida	Merida	10	10	10	10	10	9	37
 2026-11	Venezuela	Miranda	(not set)	13	12	13	12	12	19	40
 2026-11	Venezuela	Miranda	Guarenas	5	5	5	5	5	0	15
@@ -16072,8 +16107,8 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Venezuela	Nueva Esparta	Porlamar	7	5	7	7	66	1069	203
 2026-11	Venezuela	Portuguesa	(not set)	5	5	5	5	5	6	18
 2026-11	Venezuela	Portuguesa	Acarigua	13	13	13	13	13	7	45
-2026-11	Venezuela	Portuguesa	Araure	23	22	23	22	27	3	79
-2026-11	Venezuela	Portuguesa	Guanare	14	14	14	14	26	243	71
+2026-11	Venezuela	Portuguesa	Araure	24	23	24	23	28	3	82
+2026-11	Venezuela	Portuguesa	Guanare	15	15	15	15	32	251	87
 2026-11	Venezuela	Portuguesa	San Rafael De Onoto	5	5	5	5	5	0	15
 2026-11	Venezuela	Portuguesa	Villa Bruzual	5	5	5	5	5	3	18
 2026-11	Venezuela	Sucre	(not set)	6	6	6	6	11	17	39
@@ -16084,20 +16119,20 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Venezuela	Yaracuy	(not set)	16	16	16	16	21	10	63
 2026-11	Venezuela	Yaracuy	San Felipe	14	14	14	14	14	12	48
 2026-11	Venezuela	Yaracuy	Yaritagua	11	11	11	11	11	0	33
-2026-11	Venezuela	Zulia	(not set)	10	10	10	10	19	11	52
-2026-11	Venezuela	Zulia	Cabimas	9	9	9	9	9	2	30
+2026-11	Venezuela	Zulia	(not set)	11	11	11	11	20	11	55
+2026-11	Venezuela	Zulia	Cabimas	10	10	10	10	10	2	33
 2026-11	Venezuela	Zulia	Ciudad Ojeda	11	10	11	11	20	33	63
-2026-11	Venezuela	Zulia	Maracaibo	40	39	40	40	47	42	142
+2026-11	Venezuela	Zulia	Maracaibo	41	40	41	41	48	42	145
 2026-11	Venezuela	Zulia	Santa Rita	5	5	5	5	5	0	15
 2026-11	Vietnam	(not set)	(not set)	6	6	6	6	6	0	18
-2026-11	Vietnam	An Giang	(not set)	34	34	34	34	53	61	153
-2026-11	Vietnam	An Giang	Long Xuyen	7	6	7	7	6	0	19
+2026-11	Vietnam	An Giang	(not set)	35	35	35	35	54	61	156
+2026-11	Vietnam	An Giang	Long Xuyen	8	7	8	8	12	5	35
 2026-11	Vietnam	An Giang	Phu Quoc	14	14	17	16	42	186	127
-2026-11	Vietnam	Bac Ninh	(not set)	55	53	55	55	54	0	162
+2026-11	Vietnam	Bac Ninh	(not set)	56	54	56	56	55	0	165
 2026-11	Vietnam	Ca Mau	(not set)	24	23	24	24	23	0	71
 2026-11	Vietnam	Ca Mau	Bac Lieu	8	8	8	8	8	0	25
-2026-11	Vietnam	Can Tho	Can Tho	54	52	54	54	132	176	321
-2026-11	Vietnam	Da Nang	Da Nang	54	54	55	55	122	257	316
+2026-11	Vietnam	Can Tho	Can Tho	55	53	55	55	133	176	324
+2026-11	Vietnam	Da Nang	Da Nang	56	56	57	57	124	259	323
 2026-11	Vietnam	Dak Lak	(not set)	35	31	35	35	31	5	106
 2026-11	Vietnam	Dak Lak	Buon Ma Thuot	6	5	6	6	5	11	19
 2026-11	Vietnam	Dak Lak	Tuy Hoa	7	7	7	7	12	4	34
@@ -16108,28 +16143,28 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Vietnam	Gia Lai	(not set)	35	34	35	35	40	248	117
 2026-11	Vietnam	Gia Lai	Pleiku	5	5	5	5	5	0	15
 2026-11	Vietnam	Gia Lai	Quy Nhon	8	8	8	8	8	0	24
-2026-11	Vietnam	Ha Noi	Hanoi	344	329	344	342	1186	1884	2543
+2026-11	Vietnam	Ha Noi	Hanoi	348	333	348	346	1200	1899	2584
 2026-11	Vietnam	Ha Tinh	(not set)	19	17	19	19	21	17	66
 2026-11	Vietnam	Hai Phong	Haiphong	104	98	103	103	129	135	369
-2026-11	Vietnam	Ho Chi Minh	Ho Chi Minh City	445	425	450	447	1063	2185	2712
+2026-11	Vietnam	Ho Chi Minh	Ho Chi Minh City	451	431	456	453	1074	2191	2745
 2026-11	Vietnam	Hue	Hue	17	17	17	17	17	0	51
-2026-11	Vietnam	Hung Yen	(not set)	60	56	60	60	57	1	173
+2026-11	Vietnam	Hung Yen	(not set)	63	59	63	63	60	2	184
 2026-11	Vietnam	Khanh Hoa	(not set)	31	29	31	31	76	108	173
-2026-11	Vietnam	Lam Dong	(not set)	73	68	73	73	115	94	321
+2026-11	Vietnam	Lam Dong	(not set)	74	69	74	74	116	94	324
 2026-11	Vietnam	Lang Son	(not set)	15	14	15	15	17	37	69
 2026-11	Vietnam	Lao Cai	(not set)	12	9	12	10	16	23	56
-2026-11	Vietnam	Nghe An	(not set)	44	42	44	44	84	216	228
-2026-11	Vietnam	Ninh Binh	(not set)	63	62	63	63	154	123	341
+2026-11	Vietnam	Nghe An	(not set)	45	43	45	45	85	216	231
+2026-11	Vietnam	Ninh Binh	(not set)	64	63	64	64	155	123	344
 2026-11	Vietnam	Ninh Binh	Hoa Lu	5	5	5	5	5	0	15
 2026-11	Vietnam	Ninh Binh	Nam Dinh	9	8	9	9	9	0	25
-2026-11	Vietnam	Phu Tho	(not set)	37	35	37	37	35	5	115
+2026-11	Vietnam	Phu Tho	(not set)	39	37	39	39	38	84	128
 2026-11	Vietnam	Quang Ngai	(not set)	25	25	25	25	27	40	81
 2026-11	Vietnam	Quang Ninh	(not set)	28	25	28	27	25	0	79
 2026-11	Vietnam	Quang Tri	(not set)	6	6	6	6	6	15	19
-2026-11	Vietnam	Son La	(not set)	31	30	31	31	35	32	114
+2026-11	Vietnam	Son La	(not set)	32	31	32	32	36	32	117
 2026-11	Vietnam	Tay Ninh	(not set)	70	64	70	68	94	106	282
 2026-11	Vietnam	Thai Nguyen	(not set)	18	17	18	18	23	63	90
-2026-11	Vietnam	Thanh Hoa	(not set)	48	46	48	48	59	90	183
+2026-11	Vietnam	Thanh Hoa	(not set)	49	47	49	49	60	90	186
 2026-11	Vietnam	Tuyen Quang	(not set)	14	14	14	14	19	5	57
-2026-11	Vietnam	Vinh Long	(not set)	90	86	90	90	91	31	314
+2026-11	Vietnam	Vinh Long	(not set)	91	87	91	91	92	31	317
 2026-11	Vietnam	Vinh Long	Tra Vinh	8	8	8	8	8	0	24
