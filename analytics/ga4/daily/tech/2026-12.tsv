@@ -1,0 +1,23 @@
+date	deviceCategory	operatingSystem	browser	activeUsers	sessions	userEngagementDuration
+2026-12-01	desktop			1	0	0
+2026-12-01	desktop		(not set)	1	1	0
+2026-12-01	desktop	Chrome OS	Chrome	31	33	6769
+2026-12-01	desktop	Linux	Chrome	168	169	1535
+2026-12-01	desktop	Linux	Firefox	2	3	113
+2026-12-01	desktop	Linux	Opera	1	1	0
+2026-12-01	desktop	Macintosh	Chrome	444	447	6219
+2026-12-01	desktop	Macintosh	Firefox	3	3	76
+2026-12-01	desktop	Macintosh	Opera	5	6	483
+2026-12-01	desktop	Macintosh	Safari	18	21	235
+2026-12-01	desktop	Windows	Chrome	24964	25702	38482
+2026-12-01	desktop	Windows	Edge	26	36	5127
+2026-12-01	desktop	Windows	Firefox	13	16	671
+2026-12-01	desktop	Windows	Opera	11	11	286
+2026-12-01	mobile	Android	Android Webview	5	5	0
+2026-12-01	mobile	Android	Chrome	58	63	1406
+2026-12-01	mobile	Android	Firefox	3	3	106
+2026-12-01	mobile	Android	Samsung Internet	1	1	0
+2026-12-01	mobile	iOS	Chrome	9	9	212
+2026-12-01	mobile	iOS	Safari	23	25	328
+2026-12-01	mobile	iOS	Safari (in-app)	3	3	0
+2026-12-01	tablet	iOS	Safari	5	5	83

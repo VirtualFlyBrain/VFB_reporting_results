@@ -652,22 +652,24 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-11-29	google	organic	302	293	10120
 2026-11-29	splitgal4.janelia.org	referral	1	1	104
 2026-11-29	yahoo	organic	1	1	0
-2026-11-30	(direct)	(none)	16799	16799	35497
-2026-11-30	(not set)	(not set)	3383	4	9799
+2026-11-30	(direct)	(none)	19655	19641	41841
+2026-11-30	(not set)	(not set)	2994	0	7926
 2026-11-30	at.search.yahoo.com	referral	1	1	0
-2026-11-30	bing	organic	27	26	2314
-2026-11-30	chatgpt.com	ai-assistant	5	4	145
+2026-11-30	bing	organic	33	32	2576
+2026-11-30	chatgpt.com	ai-assistant	6	5	145
+2026-11-30	chatgpt.com	organic	1	1	0
 2026-11-30	cn.bing.com	referral	1	1	98
 2026-11-30	codex.flywire.ai	referral	1	1	0
-2026-11-30	duckduckgo	organic	3	3	80
-2026-11-30	en.wikipedia.org	referral	1	1	0
+2026-11-30	duckduckgo	organic	5	5	618
+2026-11-30	en.wikipedia.org	referral	1	1	22
 2026-11-30	flybase.org	referral	3	2	8
-2026-11-30	google	organic	309	287	13719
+2026-11-30	google	organic	380	352	17895
 2026-11-30	homepages.inf.ed.ac.uk	referral	1	1	32
 2026-11-30	mayo.inf.ed.ac.uk	referral	1	1	24
-2026-11-30	perplexity		1	1	107
+2026-11-30	perplexity	(not set)	1	1	107
 2026-11-30	perplexity.ai	ai-assistant	1	1	0
 2026-11-30	secretome.home.emer	referral	3	2	235
 2026-11-30	ukc-word-edit.officeapps.live.com	referral	1	1	0
+2026-11-30	www-virtualflybrain-org.translate.goog	referral	1	1	168
 2026-11-30	yahoo	organic	1	1	141
 2026-11-30	youtube.com	referral	1	1	31
