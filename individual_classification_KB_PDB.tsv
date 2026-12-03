@@ -1,1007 +1,500 @@
 FBbt_ID	FBbt_label	times_added	times_removed
-FBbt_00058205	adult cholinergic neuron	61450	0
-FBbt_00047095	adult neuron	21349	544066
-FBbt_00058208	adult glutamatergic neuron	15846	0
-FBbt_00058206	adult dopaminergic neuron	14283	0
-FBbt_00059289	adult VNC neuron	13449	24
-FBbt_00058207	adult GABAergic neuron	11299	0
+FBbt_00058205	adult cholinergic neuron	61237	0
+FBbt_00047095	adult neuron	21348	544066
+FBbt_00058208	adult glutamatergic neuron	15788	0
+FBbt_00058206	adult dopaminergic neuron	14278	0
+FBbt_00059289	adult VNC neuron	13436	1
 FBbt_00048138	mushroom body dopaminergic neuron	11096	0
+FBbt_00058207	adult GABAergic neuron	11047	0
 FBbt_00001446	larval neuron	10635	0
-FBbt_00001985	mesothoracic neuron	4199	0
-FBbt_00001984	prothoracic neuron	3627	0
-FBbt_00001986	metathoracic neuron	3565	0
+FBbt_00001985	mesothoracic neuron	4206	0
+FBbt_00001984	prothoracic neuron	3617	0
+FBbt_00001986	metathoracic neuron	3574	0
 FBbt_00110385	adult VPNd2 lineage neuron	2750	0
-FBbt_00001987	abdominal neuron	2745	0
+FBbt_00001987	abdominal neuron	2743	0
 FBbt_00110566	adult MBp4 lineage neuron	2387	0
 FBbt_00110563	adult MBp3 lineage neuron	2340	0
 FBbt_00050272	adult MBp1 lineage neuron	2327	0
 FBbt_00110560	adult MBp2 lineage neuron	2310	0
-FBbt_00049526	adult serotonergic neuron	2072	0
+FBbt_00001366	supraesophageal ganglion neuron	2078	0
+FBbt_00049526	adult serotonergic neuron	2032	0
 FBbt_00050254	adult DM4 lineage neuron	2013	0
 FBbt_00050108	adult VPNd1 lineage neuron	1748	0
-FBbt_00058244	adult sensory neuron	1725	1
 FBbt_00050102	adult DM3 lineage neuron	1625	0
-FBbt_00050123	adult DM2 lineage neuron	1597	0
-FBbt_00059276	adult PNS neuron	1482	0
-FBbt_00050020	adult DM1 lineage neuron	1376	0
+FBbt_00050123	adult DM2 lineage neuron	1595	0
+FBbt_00058244	adult sensory neuron	1518	1
+FBbt_00059276	adult PNS neuron	1421	0
+FBbt_00050020	adult DM1 lineage neuron	1363	0
 FBbt_00110403	adult VPNv1 lineage neuron	1142	0
 FBbt_00110388	adult VPNd3 lineage neuron	1065	0
-FBbt_00049828	adult gamma Kenyon cell	1040	0
-FBbt_00048301	adult ascending neuron	1026	0
-FBbt_00052032	gnathal ganglion neuron	1004	0
+FBbt_00049828	adult gamma Kenyon cell	1043	0
+FBbt_00052032	gnathal ganglion neuron	1003	0
 FBbt_00110397	adult VPNp3 lineage neuron	938	0
 FBbt_00058210	adult histaminergic neuron	816	0
-FBbt_00049466	adult CREa1 lineage neuron	785	0
+FBbt_00051420	adult mechanosensory neuron	799	0
+FBbt_00049834	adult alpha'/beta' Kenyon cell	737	0
 FBbt_00051501	adult antennal lobe local neuron l2LN	711	0
-FBbt_00051420	adult mechanosensory neuron	665	0
 FBbt_00110394	adult VPNp2 lineage neuron	633	0
-FBbt_00050186	adult DL1 lineage neuron	621	0
+FBbt_00050186	adult DL1 lineage neuron	600	0
 FBbt_00050275	adult CREa2 lineage neuron	597	0
 FBbt_00110406	adult VPNv2 lineage neuron	595	0
-FBbt_00050005	adult SLPa&l1 lineage neuron	589	0
-FBbt_00059274	adult CNS neuron	560	35
 FBbt_00049542	Notch OFF hemilineage secondary neuron	546	0
+FBbt_00049466	adult CREa1 lineage neuron	536	0
 FBbt_00059273	larval CNS neuron	522	0
-FBbt_00058249	adult gustatory receptor neuron	518	0
-FBbt_00048286	adult visual projection neuron	499	0
-FBbt_00100248	alpha/beta Kenyon cell	478	1
-FBbt_00050227	adult VLPl2 lineage neuron	466	0
-FBbt_00050144	adult DM6 lineage neuron	450	1
+FBbt_00050005	adult SLPa&l1 lineage neuron	511	0
+FBbt_00048286	adult visual projection neuron	477	0
+FBbt_00050227	adult VLPl2 lineage neuron	454	0
+FBbt_00050144	adult DM6 lineage neuron	436	1
 FBbt_00050251	adult VPNp1 lineage neuron	416	0
-FBbt_00050168	adult LALv1 lineage neuron	403	0
-FBbt_00052517	primary interneuron	393	0
-FBbt_00050025	adult ALl1 lineage neuron	359	0
-FBbt_00050209	adult VLPd&p1 lineage neuron	344	0
+FBbt_00052517	primary interneuron	401	0
+FBbt_00050168	adult LALv1 lineage neuron	397	0
+FBbt_00050025	adult ALl1 lineage neuron	344	0
 FBbt_00048942	NB6-1 lineage neuron	331	0
 FBbt_00007403	cholinergic local interneuron of the adult antennal lobe	329	0
+FBbt_00050209	adult VLPd&p1 lineage neuron	328	0
 FBbt_00050230	adult SLPpl1 lineage neuron	326	0
-FBbt_00048930	NB3-2 lineage neuron	322	0
-FBbt_00050076	adult VLPl&d1 lineage neuron	306	0
-FBbt_00007402	GABAergic local interneuron of the adult antennal lobe	297	0
-FBbt_00048926	NB2-3 lineage neuron	283	0
+FBbt_00059274	adult CNS neuron	321	35
+FBbt_00048930	NB3-2 lineage neuron	320	0
+FBbt_00007402	GABAergic local interneuron of the adult antennal lobe	288	0
+FBbt_00048926	NB2-3 lineage neuron	282	0
 FBbt_00067362	antennal lobe projection neuron of ALl1 lineage	281	0
 FBbt_00053280	secondary motor neuron	279	0
 FBbt_00050269	adult SLPal2 lineage neuron	272	0
-FBbt_00048943	NB6-2 lineage neuron	270	0
-FBbt_00049834	adult alpha'/beta' Kenyon cell	264	0
+FBbt_00048943	NB6-2 lineage neuron	268	0
+FBbt_00050076	adult VLPl&d1 lineage neuron	266	0
 FBbt_00050263	adult LHl4 lineage neuron	254	0
-FBbt_00050064	adult AOTUv4 lineage neuron	254	0
 FBbt_00050260	adult VLPl4 lineage neuron	250	0
-FBbt_00050126	adult SLPad1 lineage neuron	248	0
 FBbt_00067350	medial antennal lobe tract projection neuron	248	0
-FBbt_20011263	adult SNta02 neuron	241	0
-FBbt_00047105	Notch OFF hemilineage primary neuron	239	0
+FBbt_00050126	adult SLPad1 lineage neuron	242	0
+FBbt_00050064	adult AOTUv4 lineage neuron	239	0
 FBbt_00050014	adult VPNl&d1 lineage neuron	237	0
-FBbt_00110138	glutamatergic local interneuron of the adult antennal lobe	233	0
-FBbt_00050147	adult VLPl&p2 lineage neuron	231	0
+FBbt_00047105	Notch OFF hemilineage primary neuron	236	0
+FBbt_00110138	glutamatergic local interneuron of the adult antennal lobe	229	0
+FBbt_00050147	adult VLPl&p2 lineage neuron	222	0
 FBbt_00049826	larval Kenyon cell	218	0
-FBbt_00058203	adult octopaminergic neuron	213	4
+FBbt_00058203	adult octopaminergic neuron	210	4
 FBbt_00007441	adult multiglomerular antennal lobe projection neuron	210	0
 FBbt_00050138	adult EBa1 lineage neuron	206	0
-FBbt_00100734	DALv3 lineage neuron	200	0
-FBbt_00050114	adult SMPpv2 lineage neuron	200	0
-FBbt_00051964	adult efferent neuron	197	0
-FBbt_00050242	adult WEDd1 lineage neuron	190	0
-FBbt_00049822	fan-shaped body extrinsic columnar neuron	187	0
-FBbt_00050165	adult PSp2 lineage neuron	185	0
+FBbt_00051964	adult efferent neuron	196	0
+FBbt_00100734	DALv3 lineage neuron	179	0
 FBbt_00050266	adult SLPav1 lineage neuron	178	0
-FBbt_00049451	adult mAL-PN lateral horn input neuron	175	0
-FBbt_00059245	adult central brain intrinsic neuron	173	99
+FBbt_00048301	adult ascending neuron	177	0
+FBbt_00050242	adult WEDd1 lineage neuron	174	0
 FBbt_00050141	adult LHp2 lineage neuron	173	0
-FBbt_00050067	adult VLPl&p1 lineage neuron	171	0
+FBbt_00048931	NB3-3 lineage neuron	172	0
 FBbt_00007414	adult multiglomerular antennal lobe projection neuron vPN	169	0
 FBbt_00047717	mediolateral antennal lobe tract projection neuron	169	0
-FBbt_00048931	NB3-3 lineage neuron	169	0
-FBbt_00050129	adult AOTUv3 lineage neuron	163	0
-FBbt_00048921	MNB lineage neuron	160	0
+FBbt_00050165	adult PSp2 lineage neuron	166	0
+FBbt_00048921	MNB lineage neuron	162	0
+FBbt_00050114	adult SMPpv2 lineage neuron	160	0
 FBbt_00050132	adult VLPp&l1 lineage neuron	153	0
-FBbt_00049465	adult SMPad1 lineage neuron	148	0
+FBbt_00050067	adult VLPl&p1 lineage neuron	152	0
+FBbt_00050129	adult AOTUv3 lineage neuron	150	0
 FBbt_00050159	adult VLPa1 lineage neuron	148	0
-FBbt_00049778	adult multiglomerular antennal lobe projection neuron lPN	141	0
-FBbt_00048057	sensory neuron of campaniform sensillum	140	1
+FBbt_00049465	adult SMPad1 lineage neuron	148	0
 FBbt_00100389	adult antennal lobe projection neuron DL2d adPN	139	0
 FBbt_00050034	adult LHl2 lineage neuron	138	0
 FBbt_00050281	adult LHa3 lineage neuron	136	0
 FBbt_00050111	adult PSa1 lineage neuron	135	0
-FBbt_00050031	adult SMPpv1 lineage neuron	128	0
 FBbt_00050195	adult SMPp&v1 lineage neuron	128	0
-FBbt_00050189	adult FLAa2 lineage neuron	127	0
 FBbt_00048922	NB1-1 lineage neuron	127	0
-FBbt_00050046	adult SLPpm1 lineage neuron	123	0
+FBbt_00050189	adult FLAa2 lineage neuron	127	0
+FBbt_00049778	adult multiglomerular antennal lobe projection neuron lPN	123	0
 FBbt_00047319	adult serotonergic SE neuron	117	0
+FBbt_00050031	adult SMPpv1 lineage neuron	116	0
+FBbt_00048928	NB2-5 lineage neuron	114	0
 FBbt_00050135	adult VLPa2 lineage neuron	111	0
 FBbt_00047528	neuron projection bundle of adult ventral nerve cord	108	0
-FBbt_00050061	adult DM5 lineage neuron	107	0
 FBbt_00050162	adult VPNp&v1 lineage neuron	104	0
 FBbt_00050049	adult LHl1 lineage neuron	103	0
-FBbt_00050002	adult LHa2 lineage neuron	102	0
 FBbt_00048944	NB7-1 lineage neuron	100	0
-FBbt_00048928	NB2-5 lineage neuron	99	0
-FBbt_00050174	adult SMPad3 lineage neuron	99	0
 FBbt_00051463	hemilineage 12A secondary neuron	99	0
+FBbt_00050046	adult SLPpm1 lineage neuron	99	0
 FBbt_00050203	adult SMPad2 lineage neuron	98	0
-FBbt_00100672	TRdl lineage neuron	97	0
 FBbt_00048900	lineage 15 secondary neuron	97	0
 FBbt_00050183	adult AOTUv2 lineage neuron	97	0
+FBbt_00100672	TRdl lineage neuron	97	0
 FBbt_00058204	adult tyraminergic neuron	96	0
-FBbt_00050212	adult VLPp2 lineage neuron	95	0
-FBbt_00048508	mechanosensory neuron of chaeta	95	295
+FBbt_00050002	adult LHa2 lineage neuron	95	0
+FBbt_00050174	adult SMPad3 lineage neuron	94	0
 FBbt_00050200	adult VLPp1 lineage neuron	94	0
 FBbt_00048945	NB7-2 lineage neuron	92	0
-FBbt_00050094	adult PSp3 lineage neuron	88	0
 FBbt_00050088	adult WEDa1 lineage neuron	88	0
 FBbt_00050233	adult VLPd1 lineage neuron	86	0
+FBbt_00050094	adult PSp3 lineage neuron	86	0
+FBbt_00050212	adult VLPp2 lineage neuron	83	0
+FBbt_00050061	adult DM5 lineage neuron	82	0
 FBbt_00048939	NB5-3 lineage neuron	82	0
 FBbt_00047106	Notch ON hemilineage primary neuron	80	0
 FBbt_00050224	adult AOTUv1 lineage neuron	80	0
 FBbt_00052518	primary motor neuron	79	0
 FBbt_00004252	prothoracic leg sensillum	76	0
-FBbt_00050239	adult SLPav2 lineage neuron	74	0
 FBbt_00050085	adult DL2 lineage neuron	74	0
-FBbt_00052046	adult interneuron	72	91
-FBbt_00007440	adult uniglomerular antennal lobe projection neuron	72	0
+FBbt_00050239	adult SLPav2 lineage neuron	74	0
 FBbt_00050177	adult SLPal5 lineage neuron	71	0
 FBbt_00050070	adult SLPpl2 lineage neuron	68	0
-FBbt_00049820	fan-shaped body columnar neuron	67	0
+FBbt_00007440	adult uniglomerular antennal lobe projection neuron	67	0
 FBbt_00050206	adult CLp1 lineage neuron	67	0
 FBbt_00110465	adult fruitless aSP-i (female) neuron	64	0
 FBbt_00048938	NB5-2 lineage neuron	63	0
-FBbt_00050278	adult SIPa1 lineage neuron	60	0
 FBbt_00050028	adult LHa1 lineage neuron	60	0
 FBbt_00050055	adult CLp2 lineage neuron	60	0
-FBbt_00049613	bitter-sensing neuron	60	0
+FBbt_00110423	adult fruitless aDT-e (female) neuron	60	0
+FBbt_00050278	adult SIPa1 lineage neuron	60	0
 FBbt_00049467	adult FLAa3 lineage neuron	59	0
-FBbt_00050073	adult WEDd2 lineage neuron	59	0
 FBbt_00051299	adult olfactory projection neuron	59	0
+FBbt_00050073	adult WEDd2 lineage neuron	59	0
 FBbt_00059246	adult ring gland projection neuron	58	0
 FBbt_00048946	NB7-4 lineage neuron	57	0
+FBbt_00048933	NB3-5 lineage neuron	56	0
 FBbt_00050017	adult WEDa2 lineage neuron	55	0
 FBbt_00052819	DPMm2 lineage neuron	54	0
 FBbt_00051316	NB5-2 Notch ON hemilineage primary neuron	54	0
-FBbt_00110423	adult fruitless aDT-e (female) neuron	53	0
 FBbt_00050221	adult SLPal1 lineage neuron	52	0
-FBbt_00053100	motor neuron of adult dorsal prothoracic nerve	52	0
-FBbt_00053177	adult dorsal prothoracic nerve neck motor neuron	50	0
-FBbt_00048933	NB3-5 lineage neuron	47	0
+FBbt_00048936	NB4-3 lineage neuron	50	0
+FBbt_00047312	adult uniglomerular antennal lobe projection neuron lPN	50	0
+FBbt_00053100	motor neuron of adult dorsal prothoracic nerve	48	0
 FBbt_00050052	adult VESa2 lineage neuron	46	0
 FBbt_00050023	adult SMPpd1 lineage neuron	46	0
 FBbt_00049825	adult Kenyon cell	45	0
 FBbt_00050008	adult SLPpl3 lineage neuron	44	0
-FBbt_00050218	adult SLPpm2 lineage neuron	44	0
 FBbt_00050197	adult ALv1 lineage neuron	44	0
+FBbt_00050218	adult SLPpm2 lineage neuron	44	0
 FBbt_00048902	lineage 17 secondary neuron	43	0
 FBbt_00051468	hemilineage 8B secondary neuron	43	0
 FBbt_00048927	NB2-4 lineage neuron	42	0
 FBbt_00050058	adult SLPav3 lineage neuron	42	0
-FBbt_00110887	gustatory receptor neuron of the labellum	42	1
+FBbt_00111616	lineage MNB primary interneuron	41	0
 FBbt_00050091	adult SLPpm3 lineage neuron	41	0
+FBbt_00048934	NB4-1 lineage neuron	41	0
+FBbt_00052346	adult octopaminergic and glutamatergic neuron	41	0
 FBbt_00050257	adult LHl3 lineage neuron	41	0
 FBbt_00050236	adult SLPp&v1 lineage neuron	41	0
-FBbt_00111616	lineage MNB primary interneuron	41	0
-FBbt_00052346	adult octopaminergic and glutamatergic neuron	39	0
-FBbt_00048936	NB4-3 lineage neuron	38	0
 FBbt_00100388	adult antennal lobe projection neuron DL2v adPN	37	0
-FBbt_00001496	lineage NB5-2 primary interneuron	36	0
+FBbt_00001496	lineage NB5-2 primary interneuron	34	0
 FBbt_00048913	lineage 5 secondary neuron	34	0
-FBbt_00048896	lineage 16 secondary neuron	34	0
-FBbt_00048864	MNB lineage primary neuron	34	0
 FBbt_00100369	adult multiglomerular antennal lobe projection neuron adPN	33	0
+FBbt_00048864	MNB lineage primary neuron	33	0
 FBbt_00053132	metathoracic tibial depressor motor neuron	33	0
-FBbt_00047312	adult uniglomerular antennal lobe projection neuron lPN	32	0
-FBbt_00001366	supraesophageal ganglion neuron	32	0
-FBbt_00051310	NB7-1 Notch OFF hemilineage primary neuron	30	0
+FBbt_00048896	lineage 16 secondary neuron	33	0
+FBbt_00053177	adult dorsal prothoracic nerve neck motor neuron	30	0
 FBbt_00011534	lineage NB1-1 primary motor neuron	30	0
-FBbt_00047360	adult doublesex pC2l (male) neuron	29	0
+FBbt_00048923	NB1-2 lineage neuron	30	0
+FBbt_00051310	NB7-1 Notch OFF hemilineage primary neuron	30	0
 FBbt_00053130	prothoracic tibial depressor motor neuron	29	0
 FBbt_00001513	lineage NB6-2 primary interneuron	29	0
 FBbt_00047511	adult descending neuron	28	0
 FBbt_00051466	hemilineage 11A secondary neuron	28	0
-FBbt_00048923	NB1-2 lineage neuron	28	0
-FBbt_00051315	NB1-2 Notch ON hemilineage primary neuron	28	0
-FBbt_00048934	NB4-1 lineage neuron	27	0
-FBbt_00049786	adult uniglomerular antennal lobe projection neuron lvPN	27	0
 FBbt_00100224	lateral antennal lobe tract projection neuron	27	0
+FBbt_00051315	NB1-2 Notch ON hemilineage primary neuron	26	0
 FBbt_00001461	lineage NB1-2 primary interneuron	26	0
-FBbt_00050099	adult LHd1 lineage neuron	26	0
 FBbt_00050117	adult LHd2 lineage neuron	26	0
-FBbt_00016687	fruitless expressing neuron	26	0
+FBbt_00048266	adult dopaminergic neuron of gnathal ganglion	25	0
 FBbt_00110376	adult SMPpd2 lineage neuron	25	0
 FBbt_00001493	lineage NB4-2 primary interneuron	24	0
-FBbt_00048266	adult dopaminergic neuron of gnathal ganglion	24	0
 FBbt_00001482	lineage NB3-2 primary interneuron	23	0
-FBbt_00053055	hemilineage 0A secondary neuron	23	0
 FBbt_00051456	hemilineage 8A secondary neuron	23	0
 FBbt_00049899	BAmd1 Notch ON hemilineage neuron	23	0
-FBbt_00048061	mechanosensory neuron of hair plate	23	0
-FBbt_00050120	adult VESa1 lineage neuron	22	0
+FBbt_00053055	hemilineage 0A secondary neuron	22	0
 FBbt_00053131	mesothoracic tibial depressor motor neuron	22	0
 FBbt_00049895	DALcm1 Notch ON hemilineage neuron	22	62
-FBbt_00111517	adult pheromone projection neuron 1	22	2
 FBbt_00052821	CP5 lineage neuron	21	0
 FBbt_00007393	adult local interneuron of the ventral ALv2 neuroblast	21	0
-FBbt_00053112	prothoracic accessory nerve intracoxal trochanter levator muscle motor neuron	21	0
-FBbt_00110435	adult fruitless aIP-c (female) neuron	21	40
 FBbt_00001483	lineage NB3-3 primary interneuron	21	0
-FBbt_00051472	hemilineage 6B secondary neuron	20	0
+FBbt_00110435	adult fruitless aIP-c (female) neuron	21	0
+FBbt_00053112	prothoracic accessory nerve intracoxal trochanter levator muscle motor neuron	21	0
 FBbt_00067361	adult antennal lobe projection neuron VA1v adPN	20	0
 FBbt_00100385	adult antennal lobe projection neuron VM5d adPN	20	0
 FBbt_00048935	NB4-2 lineage neuron	19	0
-FBbt_00051478	hemilineage 11B secondary neuron	18	0
-FBbt_00049910	adult multiglomerular antennal lobe projection neuron l2PN	18	0
-FBbt_00052007	adult neurosecretory neuron	18	0
+FBbt_00058249	adult gustatory receptor neuron	19	0
 FBbt_00001558	lineage NB7-1 primary motor neuron	18	0
-FBbt_00067353	adult antennal lobe projection neuron DL1 adPN	17	0
+FBbt_00051478	hemilineage 11B secondary neuron	18	0
 FBbt_00048888	NB6-1 lineage primary neuron	17	0
+FBbt_00051472	hemilineage 6B secondary neuron	17	0
 FBbt_00067358	adult antennal lobe projection neuron VM7 adPN	17	0
-FBbt_00048516	wedge projection neuron	16	0
-FBbt_00058202	adult peptidergic neuron	16	0
+FBbt_00067353	adult antennal lobe projection neuron DL1 adPN	17	0
 FBbt_00048096	adult antennal lobe projection neuron DA1	16	0
-FBbt_00051978	labellar taste bristle chemosensory neuron	16	192
-FBbt_00051311	NB5-2 Notch OFF hemilineage primary neuron	16	0
+FBbt_00110970	adult serotonergic T1 neuron	16	0
 FBbt_00110459	adult fruitless aSP-f (female) neuron	16	0
+FBbt_00058202	adult peptidergic neuron	16	0
+FBbt_00050120	adult VESa1 lineage neuron	16	0
+FBbt_00052007	adult neurosecretory neuron	16	0
 FBbt_00051477	hemilineage 3B secondary neuron	15	0
-FBbt_00051464	hemilineage 19A secondary neuron	15	0
-FBbt_00048874	NB3-3 lineage primary neuron	14	2
 FBbt_00048889	NB6-2 lineage primary neuron	14	0
-FBbt_00049661	adult lateral horn centrifugal neuron	14	0
-FBbt_00048873	NB3-2 lineage primary neuron	14	0
+FBbt_00048874	NB3-3 lineage primary neuron	14	2
 FBbt_00053161	mesothoracic intracoxal trochanter levator muscle motor neuron	14	0
-FBbt_20009996	adult IN14A042 neuron	14	0
+FBbt_00048873	NB3-2 lineage primary neuron	14	0
+FBbt_00051464	hemilineage 19A secondary neuron	13	0
 FBbt_00050082	adult LHp1 lineage neuron	13	0
-FBbt_00110970	adult serotonergic T1 neuron	13	0
-FBbt_20008190	adult fruitless pMP1 (male) neuron	13	0
-FBbt_20011270	adult SNta19 neuron	13	0
-FBbt_00051317	NB2-1 Notch ON hemilineage primary neuron	13	0
 FBbt_00100386	adult antennal lobe projection neuron VM5v adPN	13	0
-FBbt_00001466	lineage NB2-1 primary interneuron	13	0
 FBbt_00052012	adult octopaminergic neuron of abdominal ganglion	13	0
+FBbt_00051317	NB2-1 Notch ON hemilineage primary neuron	13	0
+FBbt_00001466	lineage NB2-1 primary interneuron	13	0
 FBbt_00048901	lineage 18 secondary neuron	13	0
 FBbt_00053071	femoral pretarsal depressor muscle secondary motor neuron	12	0
-FBbt_20008263	adult DNut042 neuron	12	0
-FBbt_20010640	adult IN21A023 neuron	12	0
+FBbt_00051311	NB5-2 Notch OFF hemilineage primary neuron	12	0
 FBbt_00053116	metathoracic accessory trochanter levator muscle motor neuron	12	0
-FBbt_00053176	adult cervical nerve neck motor neuron	12	0
-FBbt_00051967	neck muscle motor neuron of VNC	12	30
-FBbt_00048137	mushroom body octopaminergic neuron	11	0
 FBbt_00052047	larval interneuron	11	0
-FBbt_20011273	adult SNta22 neuron	11	0
-FBbt_20002673	adult superior lateral protocerebrum neuron 279	11	0
+FBbt_00048137	mushroom body octopaminergic neuron	11	0
 FBbt_00100387	adult antennal lobe projection neuron VC3 adPN	11	0
+FBbt_00110501	adult fruitless pMP-b (female) neuron	11	0
+FBbt_00052204	CM4 lineage neuron	10	0
 FBbt_00050192	adult FLAa1 lineage neuron	10	0
 FBbt_00001520	lineage NB7-1 primary interneuron	10	0
 FBbt_00051469	hemilineage 9B secondary neuron	10	0
-FBbt_00052204	CM4 lineage neuron	10	0
+FBbt_00067360	adult antennal lobe projection neuron DM6 adPN	10	0
 FBbt_00053117	prothoracic femoral reductor muscle motor neuron	10	0
 FBbt_00053113	ventral prothoracic nerve intracoxal trochanter levator muscle motor neuron	10	0
-FBbt_00067360	adult antennal lobe projection neuron DM6 adPN	10	0
 FBbt_00048356	adult neurosecretory cell of pars intercerebralis	9	0
-FBbt_20010587	adult IN20A.22A061 neuron	9	0
-FBbt_00053037	adult ExR7 neuron of DM4 lineage	9	0
-FBbt_20008368	adult DNxn109 neuron	9	0
-FBbt_20009507	adult IN09A056 neuron	9	0
-FBbt_20008267	adult DNut046 neuron	9	0
 FBbt_00051476	hemilineage 19B secondary neuron	9	0
+FBbt_00053037	adult ExR7 neuron of DM4 lineage	9	0
+FBbt_00110967	adult serotonergic T2 neuron	9	0
 FBbt_00067359	adult antennal lobe projection neuron VM2 adPN	9	0
-FBbt_00110501	adult fruitless pMP-b (female) neuron	9	0
-FBbt_20011279	adult SNta28 neuron	9	0
 FBbt_00110061	adult Tachykinin neuron of the central nervous system	8	0
-FBbt_00001546	lineage NB2-5 primary motor neuron	8	0
-FBbt_20011276	adult SNta25 neuron	8	0
-FBbt_20010596	adult IN20A.22A070 neuron	8	0
-FBbt_20011138	adult MNad18 neuron	8	0
-FBbt_20011278	adult SNta27 neuron	8	0
-FBbt_00051966	haltere muscle motor neuron	8	0
-FBbt_00110967	adult serotonergic T2 neuron	8	0
-FBbt_00110964	adult serotonergic T3 neuron	8	0
-FBbt_00048929	NB3-1 lineage neuron	8	0
 FBbt_00110370	adult SLPpm4 lineage neuron	8	0
+FBbt_00110964	adult serotonergic T3 neuron	8	0
+FBbt_00001546	lineage NB2-5 primary motor neuron	8	0
+FBbt_00050099	adult LHd1 lineage neuron	8	0
 FBbt_00048869	NB2-3 lineage primary neuron	8	0
-FBbt_20008245	adult DNnt011 neuron	8	0
-FBbt_20009218	adult IN06A126 neuron	8	0
-FBbt_00053034	adult ExR1 neuron of DM3 lineage	7	0
-FBbt_00048925	NB2-2 lineage neuron	7	0
-FBbt_00051439	proprioceptive sensory neuron	7	0
-FBbt_00047604	descending neuron of the gnathal ganglion DNg12	7	17
-FBbt_00053038	adult ExR8 neuron of DM3 lineage	7	0
+FBbt_00048929	NB3-1 lineage neuron	8	0
 FBbt_00100225	transverse antennal lobe tract projection neuron	7	0
-FBbt_20011333	descending neuron of the gnathal ganglion DNg92	7	0
 FBbt_00048870	NB2-4 lineage primary neuron	7	0
-FBbt_20004721	adult CB1039 neuron	7	0
 FBbt_00052113	lateral antennal lobe tract projection neuron 4 (female)	7	0
-FBbt_20008242	adult DNnt008 neuron	7	0
-FBbt_00005922	chemosensory neuron	7	0
-FBbt_00049942	descending neuron of the posterior brain DNp13 (female)	7	0
+FBbt_00053034	adult ExR1 neuron of DM3 lineage	7	0
 FBbt_00052535	adult maxillary octopaminergic VM neuron	7	0
-FBbt_00053036	adult ExR7 neuron of DM3 lineage	6	0
-FBbt_00052751	adult mesothoracic ventral unpaired median neuron	6	1
-FBbt_20008046	adult AN19A018 neuron	6	8
-FBbt_00047516	descending neuron of the gnathal ganglion	6	1
-FBbt_20008402	adult DNxn144 neuron	6	0
-FBbt_00053039	adult ExR8 neuron of DM4 lineage	6	0
-FBbt_00053035	adult ExR1 neuron of DM4 lineage	6	0
-FBbt_00048876	NB3-5 lineage primary neuron	6	0
-FBbt_00053072	tibial pretarsal depressor muscle secondary motor neuron	6	0
-FBbt_00058257	adult chordotonal neuron	6	0
-FBbt_00049158	BLVp2 lineage neuron	6	0
+FBbt_00048925	NB2-2 lineage neuron	7	0
+FBbt_00053038	adult ExR8 neuron of DM3 lineage	7	0
+FBbt_00049942	descending neuron of the posterior brain DNp13 (female)	7	0
 FBbt_00053150	mesothoracic pleural remotor muscle motor neuron	6	0
-FBbt_20005319	adult CB1703 neuron	6	0
-FBbt_20008203	adult DNfl024 neuron	6	0
-FBbt_00053162	metathoracic intracoxal trochanter levator muscle motor neuron	6	0
-FBbt_20008275	adult DNut054 neuron	6	0
+FBbt_00053035	adult ExR1 neuron of DM4 lineage	6	0
+FBbt_00053036	adult ExR7 neuron of DM3 lineage	6	0
 FBbt_00047127	adult Dh44 neuron of pars intercerebralis	6	0
-FBbt_00047768	leg taste bristle ascending tarsal chemosensory neuron	6	0
+FBbt_00052751	adult mesothoracic ventral unpaired median neuron	6	0
+FBbt_00053114	prothoracic accessory trochanter levator muscle motor neuron	6	0
+FBbt_00053162	metathoracic intracoxal trochanter levator muscle motor neuron	6	0
+FBbt_00049158	BLVp2 lineage neuron	6	0
+FBbt_00053072	tibial pretarsal depressor muscle secondary motor neuron	6	0
+FBbt_00053039	adult ExR8 neuron of DM4 lineage	6	0
+FBbt_00048876	NB3-5 lineage primary neuron	6	0
 FBbt_00053118	mesothoracic femoral reductor muscle motor neuron	6	0
-FBbt_20010239	adult IN17A080 neuron	6	0
-FBbt_00053114	prothoracic accessory trochanter levator muscle motor neuron	6	1
-FBbt_20008226	adult DNit003 neuron	5	0
-FBbt_00051458	hemilineage 13A secondary neuron	5	0
-FBbt_00053151	metathoracic pleural remotor muscle motor neuron	5	0
-FBbt_00048878	NB4-2 lineage primary neuron	5	0
-FBbt_00051460	hemilineage 6A secondary neuron	5	0
-FBbt_20010575	adult IN20A.22A049 neuron	5	0
-FBbt_00048904	lineage 7 secondary neuron	5	0
-FBbt_00001472	lineage NB2-4 primary interneuron	5	0
-FBbt_00048883	NB5-3 lineage primary neuron	5	2
-FBbt_00053236	adult metathoracic ventral unpaired median neuron	5	2
-FBbt_00100671	TRdm lineage neuron	5	0
-FBbt_20011125	adult MNad04 neuron	5	0
-FBbt_20008247	adult DNnt013 neuron	5	0
-FBbt_20010271	adult IN17A113 neuron	5	0
+FBbt_00053236	adult metathoracic ventral unpaired median neuron	5	0
 FBbt_00048924	NB2-1 lineage neuron	5	0
+FBbt_00051460	hemilineage 6A secondary neuron	5	0
+FBbt_00100671	TRdm lineage neuron	5	0
+FBbt_00051458	hemilineage 13A secondary neuron	5	0
+FBbt_00001472	lineage NB2-4 primary interneuron	5	0
+FBbt_00048878	NB4-2 lineage primary neuron	5	0
+FBbt_00048464	adult dopaminergic neuron of ventral nerve cord	5	0
 FBbt_00052534	adult mandibular octopaminergic VM neuron	5	0
-FBbt_00001458	lineage NB1-1 primary interneuron	4	0
-FBbt_00110931	alpha/beta posterior Kenyon cell	4	0
-FBbt_00051459	hemilineage 21A secondary neuron	4	0
-FBbt_00051465	hemilineage 3A secondary neuron	4	0
-FBbt_20010562	adult IN20A.22A036 neuron	4	0
-FBbt_00053148	metathoracic femoral pretarsal depressor muscle motor neuron	4	0
-FBbt_00052753	adult mesothoracic VUM neuron 2	4	0
 FBbt_00053157	prothoracic intracoxal trochanter depressor muscle motor neuron	4	0
-FBbt_20008658	adult IN01B038 neuron	4	0
-FBbt_00053146	metathoracic tibial pretarsal depressor muscle motor neuron	4	0
-FBbt_00053158	mesothoracic intracoxal trochanter depressor muscle motor neuron	4	0
-FBbt_00052600	prothoracic femoral pretarsal depressor muscle motor neuron	4	0
-FBbt_00053104	prothoracic pleural remotor and abductor muscle motor neuron	4	0
-FBbt_00053147	mesothoracic femoral pretarsal depressor muscle motor neuron	4	0
-FBbt_00051475	hemilineage 12B secondary neuron	4	0
-FBbt_20008376	adult DNxn117 neuron	4	0
+FBbt_00001458	lineage NB1-1 primary interneuron	4	0
+FBbt_00051459	hemilineage 21A secondary neuron	4	0
+FBbt_00007439	adult antennal lobe projection neuron lPN	4	0
+FBbt_00051465	hemilineage 3A secondary neuron	4	0
 FBbt_00001489	lineage NB4-1 primary interneuron	4	0
 FBbt_00051314	NB4-1 Notch ON hemilineage primary neuron	4	0
 FBbt_00053123	metathoracic tibial levator muscle motor neuron	4	0
-FBbt_00053119	metathoracic femoral reductor muscle motor neuron	4	1
-FBbt_00053115	mesothoracic accessory trochanter levator muscle motor neuron	4	0
-FBbt_00053121	prothoracic tibial levator muscle motor neuron	4	0
-FBbt_00053122	mesothoracic tibial levator muscle motor neuron	4	0
-FBbt_20010223	adult IN17A059 neuron	4	0
-FBbt_00051127	adult prothoracic LUL130 neuron	4	0
-FBbt_00053235	adult prothoracic ventral unpaired median neuron	4	1
-FBbt_00051145	adult mesothoracic LUL130 neuron	4	0
-FBbt_00051162	adult metathoracic LUL130 neuron	4	0
-FBbt_00007439	adult antennal lobe projection neuron lPN	4	0
-FBbt_00047227	hygrosensory projection neuron	4	0
-FBbt_00100383	adult antennal lobe projection neuron VC4 adPN	4	0
+FBbt_00053158	mesothoracic intracoxal trochanter depressor muscle motor neuron	4	0
+FBbt_00053146	metathoracic tibial pretarsal depressor muscle motor neuron	4	0
+FBbt_00053148	metathoracic femoral pretarsal depressor muscle motor neuron	4	0
+FBbt_00051475	hemilineage 12B secondary neuron	4	0
+FBbt_00053104	prothoracic pleural remotor and abductor muscle motor neuron	4	0
+FBbt_00053147	mesothoracic femoral pretarsal depressor muscle motor neuron	4	0
 FBbt_00001500	lineage NB5-3 primary interneuron	4	0
+FBbt_00053151	metathoracic pleural remotor muscle motor neuron	4	0
+FBbt_00053119	metathoracic femoral reductor muscle motor neuron	4	0
+FBbt_00053121	prothoracic tibial levator muscle motor neuron	4	0
+FBbt_00053115	mesothoracic accessory trochanter levator muscle motor neuron	4	0
+FBbt_00053122	mesothoracic tibial levator muscle motor neuron	4	0
+FBbt_00100383	adult antennal lobe projection neuron VC4 adPN	4	0
+FBbt_00052600	prothoracic femoral pretarsal depressor muscle motor neuron	4	0
+FBbt_00053235	adult prothoracic ventral unpaired median neuron	4	0
+FBbt_00051127	adult prothoracic LUL130 neuron	4	0
+FBbt_00047227	hygrosensory projection neuron	4	0
+FBbt_00051162	adult metathoracic LUL130 neuron	4	0
+FBbt_00051145	adult mesothoracic LUL130 neuron	4	0
 FBbt_00007386	adult olfactory receptor neuron	4	0
-FBbt_00052599	prothoracic tibial pretarsal depressor muscle motor neuron	3	0
 FBbt_00001510	lineage NB6-1 primary interneuron	3	0
-FBbt_00053160	prothoracic intracoxal trochanter levator muscle motor neuron	3	18
-FBbt_00100136	prothoracic leg taste bristle chemosensory neuron	3	1
-FBbt_00047669	descending neuron outside of the brain DNx01	3	0
-FBbt_20008401	adult DNxn143 neuron	3	0
-FBbt_20008228	adult DNit005 neuron	3	0
-FBbt_00051961	descending neuron of the gnathal ganglion DNg74	3	0
-FBbt_00048464	adult dopaminergic neuron of ventral nerve cord	3	0
-FBbt_00047602	descending neuron of the gnathal ganglion DNg10	3	0
-FBbt_00051861	adult bract subesophageal neuron	3	0
-FBbt_20008404	adult DNxn146 neuron	3	0
-FBbt_20008367	adult DNxn108 neuron	3	0
+FBbt_20001991	adult posterior slope neuron 236	3	0
+FBbt_00048904	lineage 7 secondary neuron	3	0
 FBbt_00051455	hemilineage 1A secondary neuron	3	0
-FBbt_00047629	descending neuron of the gnathal ganglion DNg37	3	0
-FBbt_20008200	adult DNfl020 neuron	3	0
-FBbt_00110930	alpha/beta surface Kenyon cell	3	0
-FBbt_20009379	adult IN08A026 neuron	3	0
-FBbt_00067357	adult antennal lobe projection neuron VA1d adPN	3	0
+FBbt_00052599	prothoracic tibial pretarsal depressor muscle motor neuron	3	0
 FBbt_00053159	metathoracic intracoxal trochanter depressor muscle motor neuron	3	0
-FBbt_20008199	adult DNfl019 neuron	2	0
-FBbt_00048466	adult dopaminergic prothoracic neuron	2	0
-FBbt_20008406	adult DNxn148 neuron	2	0
-FBbt_20008211	adult DNfl032 neuron	2	0
-FBbt_00047785	larval abdominal 2 A10l neuron	2	0
-FBbt_20008338	adult DNxl117 neuron	2	0
-FBbt_00050171	adult PBp1 lineage neuron	2	0
-FBbt_20008348	adult DNxl127 neuron	2	0
-FBbt_20008423	adult DNxn165 neuron	2	0
-FBbt_20008322	adult DNxl101 neuron	2	0
-FBbt_00047786	larval abdominal 1 A12m neuron	2	0
-FBbt_20008194	adult DNfl014 neuron	2	0
-FBbt_20008277	adult DNut058 neuron	2	0
-FBbt_00051917	adult mute subesophageal neuron	2	0
+FBbt_00048466	adult dopaminergic prothoracic neuron	3	0
+FBbt_00067357	adult antennal lobe projection neuron VA1d adPN	3	0
+FBbt_00048883	NB5-3 lineage primary neuron	3	2
+FBbt_00001920	larval brain	2	0
+FBbt_00015011	ventrolateral domain of larval T3 neuromere	2	0
+FBbt_00047391	larval abdominal 1 Basin-2 neuron	2	0
 FBbt_00051309	NB1-2 Notch OFF hemilineage primary neuron	2	0
-FBbt_00047780	larval abdominal 1 A08x neuron	2	0
-FBbt_00047788	larval abdominal 1 A19c neuron	2	0
-FBbt_00047599	descending neuron of the gnathal ganglion DNg07	2	0
-FBbt_20008236	adult DNit013 neuron	2	0
-FBbt_20008268	adult DNut047 neuron	2	0
-FBbt_20008287	adult DNxl063 neuron	2	0
-FBbt_20008251	adult DNnt017 neuron	2	0
-FBbt_00001523	lineage NB7-2 primary interneuron	2	0
-FBbt_20008378	adult DNxn119 neuron	2	0
-FBbt_00047686	larval abdominal 3 A10j neuron	2	0
 FBbt_00100296	abdominal sensory neuron	2	0
-FBbt_00110617	adult fruitless pMP-b (male) neuron	2	0
-FBbt_20007772	adult AN05B102 neuron	2	2
-FBbt_00007390	adult antennal lobe local neuron	2	41
-FBbt_20000795	adult clamp neuron 090	2	15
-FBbt_00051240	right asymmetrical body	2	0
-FBbt_00051239	left asymmetrical body	2	0
-FBbt_00100378	adult antennal lobe projection neuron VM4 adPN	2	0
-FBbt_00067371	adult antennal lobe projection neuron VA1v vPN	2	0
-FBbt_00059282	adult antennal lobe projection neuron DP1l	2	0
-FBbt_00100368	adult uniglomerular antennal lobe projection neuron adPN	2	0
-FBbt_00049764	adult antennal lobe projection neuron VL2a vPN	2	0
-FBbt_00053145	mesothoracic tibial pretarsal depressor muscle motor neuron	2	0
-FBbt_00111647	antennal grooming descending neuron 1	2	0
-FBbt_00100134	metathoracic leg taste bristle chemosensory neuron	2	0
+FBbt_00047386	larval abdominal 4 Basin-1 neuron	2	0
 FBbt_00047789	larval abdominal 1 A23g neuron	2	0
-FBbt_00047775	larval abdominal 2 A14g neuron	2	0
-FBbt_00047776	larval abdominal 1 A14g neuron	2	0
-FBbt_00047779	larval abdominal 1 A08m neuron	2	0
-FBbt_00047772	larval abdominal 1 A03o1 neuron	2	0
-FBbt_00047684	larval abdominal 3 Wave neuron	2	0
-FBbt_00047770	larval abdominal 1 A02m neuron	2	0
-FBbt_00047787	larval abdominal 1 A01n neuron	2	0
-FBbt_00047777	larval abdominal 1 A08d neuron	2	0
-FBbt_00047685	larval abdominal 9 TePn04 neuron	2	0
-FBbt_00047791	larval metathoracic T05t neuron	2	0
-FBbt_20008411	adult DNxn153 neuron	2	0
-FBbt_20007546	descending neuron of the posterior brain DNp72	2	0
-FBbt_20001822	adult posterior slope neuron 067	2	0
-FBbt_00047784	larval abdominal 2 A10f neuron	2	0
-FBbt_00047778	larval abdominal 2 A08m neuron	2	0
-FBbt_00047595	descending neuron of the gnathal ganglion DNg03	2	0
-FBbt_20008397	adult DNxn139 neuron	2	0
-FBbt_20011272	adult SNta21 neuron	2	0
-FBbt_20008373	adult DNxn114 neuron	2	0
+FBbt_00050171	adult PBp1 lineage neuron	2	0
+FBbt_00110617	adult fruitless pMP-b (male) neuron	2	0
+FBbt_00047400	larval abdominal 4 Basin-3 neuron	2	0
 FBbt_00047394	larval abdominal 4 Basin-2 neuron	2	0
 FBbt_00047397	larval abdominal 1 Basin-3 neuron	2	0
-FBbt_00047400	larval abdominal 4 Basin-3 neuron	2	0
-FBbt_20008225	adult DNht001 neuron	2	0
-FBbt_20008250	adult DNnt016 neuron	2	0
-FBbt_00001486	lineage NB3-5 primary interneuron	2	0
-FBbt_00048920	lineage 23 secondary neuron	2	0
-FBbt_20008365	adult DNxn106 neuron	2	0
+FBbt_00047383	larval abdominal 1 Basin-1 neuron	2	0
+FBbt_00047775	larval abdominal 2 A14g neuron	2	0
+FBbt_00051239	left asymmetrical body	2	0
+FBbt_00053160	prothoracic intracoxal trochanter levator muscle motor neuron	2	18
+FBbt_00051240	right asymmetrical body	2	0
+FBbt_00001523	lineage NB7-2 primary interneuron	2	0
 FBbt_00100731	BLVp1 lineage neuron	2	0
 FBbt_00048465	adult dopaminergic mesothoracic neuron	2	0
-FBbt_20008227	adult DNit004 neuron	2	0
-FBbt_20008259	adult DNut037 neuron	2	0
-FBbt_20008249	adult DNnt015 neuron	2	0
-FBbt_20008235	adult DNit012 neuron	2	0
-FBbt_20008445	adult DNxn187 neuron	2	0
-FBbt_00047391	larval abdominal 1 Basin-2 neuron	2	0
-FBbt_00047601	descending neuron of the gnathal ganglion DNg09	2	0
-FBbt_00047386	larval abdominal 4 Basin-1 neuron	2	0
-FBbt_00047404	larval abdominal 4 Basin-4 neuron	2	0
-FBbt_20007506	descending neuron of the gnathal ganglion DNg64	2	0
+FBbt_00047778	larval abdominal 2 A08m neuron	2	0
+FBbt_00053145	mesothoracic tibial pretarsal depressor muscle motor neuron	2	0
+FBbt_00047779	larval abdominal 1 A08m neuron	2	0
+FBbt_00047776	larval abdominal 1 A14g neuron	2	0
+FBbt_00015004	ventrolateral domain of larval T2 neuromere	2	0
+FBbt_00111035	larval abdominal 3 neuromere	2	0
+FBbt_00111033	larval abdominal 1 neuromere	2	0
+FBbt_00059282	adult antennal lobe projection neuron DP1l	2	0
+FBbt_00111034	larval abdominal 2 neuromere	2	0
+FBbt_00047787	larval abdominal 1 A01n neuron	2	0
+FBbt_00111036	larval abdominal 4 neuromere	2	0
+FBbt_00100378	adult antennal lobe projection neuron VM4 adPN	2	0
+FBbt_00067371	adult antennal lobe projection neuron VA1v vPN	2	0
+FBbt_00111037	larval abdominal 5 neuromere	2	0
+FBbt_00111038	larval abdominal 6 neuromere	2	0
+FBbt_00047685	larval abdominal 9 TePn04 neuron	2	0
+FBbt_00047772	larval abdominal 1 A03o1 neuron	2	0
+FBbt_00100368	adult uniglomerular antennal lobe projection neuron adPN	2	0
+FBbt_00111039	larval abdominal 7 neuromere	2	0
+FBbt_00049764	adult antennal lobe projection neuron VL2a vPN	2	0
+FBbt_00111040	larval abdominal 8 neuromere	2	0
+FBbt_00047770	larval abdominal 1 A02m neuron	2	0
+FBbt_00048920	lineage 23 secondary neuron	2	0
+FBbt_00047777	larval abdominal 1 A08d neuron	2	0
+FBbt_00047684	larval abdominal 3 Wave neuron	2	0
 FBbt_00047401	larval abdominal 1 Basin-4 neuron	2	0
-FBbt_00047782	larval abdominal 1 A10a neuron	2	0
-FBbt_20003534	adult descending neuron of the posterior brain DNpe002	2	0
-FBbt_00110613	descending neuron of the posterior brain DNp36 (male)	2	0
-FBbt_00110493	descending neuron of the posterior brain DNp36 (female)	2	0
-FBbt_20008244	adult DNnt010 neuron	2	0
-FBbt_00047383	larval abdominal 1 Basin-1 neuron	2	0
-FBbt_20008372	adult DNxn113 neuron	2	0
 FBbt_00051467	hemilineage 1B secondary neuron	2	0
-FBbt_20008230	adult DNit007 neuron	2	0
-FBbt_20007526	descending neuron of the gnathal ganglion DNg89	2	0
-FBbt_20011350	descending neuron of the posterior brain DNp51	1	0
-FBbt_00001469	lineage NB2-2 primary interneuron	1	0
-FBbt_20008326	adult DNxl105 neuron	1	0
-FBbt_00051254	adult doublesex aDN (female) neuron	1	0
-FBbt_20011313	adult SNxx17 neuron	1	0
-FBbt_00052831	adult fan-shaped body layer 5 neuron of DALcl2 lineage	1	0
-FBbt_20008369	adult DNxn110 neuron	1	0
-FBbt_00047773	larval abdominal 2 A05e neuron	1	0
-FBbt_00047774	larval abdominal 1 A05e neuron	1	0
-FBbt_00051253	adult doublesex aDN (male) neuron	1	0
-FBbt_20008370	adult DNxn111 neuron	1	0
-FBbt_00047701	larval abdominal 1 A02n neuron	1	0
-FBbt_00047792	larval prothoracic T08x neuron	1	0
-FBbt_20008252	adult DNnt018 neuron	1	0
-FBbt_00047793	larval mesothoracic T08x neuron	1	0
-FBbt_00049765	adult antennal lobe projection neuron VL2p vPN	1	0
-FBbt_00100132	mesothoracic leg taste bristle chemosensory neuron	1	0
-FBbt_00040000	adult antennal lobe projection neuron DC3 adPN	1	0
-FBbt_00047630	descending neuron of the gnathal ganglion DNg38	1	0
-FBbt_00003719	lamina monopolar neuron L1	1	0
-FBbt_00003720	lamina monopolar neuron L2	1	0
+FBbt_00047786	larval abdominal 1 A12m neuron	2	0
+FBbt_00100138	larval gnathal ganglion	2	0
+FBbt_00047404	larval abdominal 4 Basin-4 neuron	2	0
+FBbt_00047782	larval abdominal 1 A10a neuron	2	0
+FBbt_00047784	larval abdominal 2 A10f neuron	2	0
+FBbt_00015018	ventrolateral domain of larval T1 neuromere	2	0
+FBbt_00111030	larval prothoracic neuromere	2	0
+FBbt_00047785	larval abdominal 2 A10l neuron	2	0
+FBbt_00111031	larval mesothoracic neuromere	2	0
+FBbt_00111032	larval metathoracic neuromere	2	0
+FBbt_00047788	larval abdominal 1 A19c neuron	2	0
+FBbt_00047780	larval abdominal 1 A08x neuron	2	0
+FBbt_00001486	lineage NB3-5 primary interneuron	2	0
+FBbt_00047686	larval abdominal 3 A10j neuron	2	0
+FBbt_00047791	larval metathoracic T05t neuron	2	0
 FBbt_00051202	descending neuron of the anterior dorsal brain DNa12 (female)	1	0
 FBbt_00050215	adult PSp1 lineage neuron	1	0
-FBbt_20011282	adult SNta31 neuron	1	0
-FBbt_00051470	hemilineage 13B secondary neuron	1	0
-FBbt_20011295	adult SNta44 neuron	1	0
-FBbt_00067354	adult antennal lobe projection neuron DC2 adPN	1	0
-FBbt_00100382	adult antennal lobe projection neuron DL4 adPN	1	0
-FBbt_20008390	adult DNxn132 neuron	1	0
-FBbt_20008264	adult DNut043 neuron	1	0
-FBbt_00067372	adult antennal lobe projection neuron DA1 vPN	1	0
-FBbt_20011271	adult SNta20 neuron	1	0
-FBbt_20011236	adult SNch08 neuron	1	0
-FBbt_00111164	adult fruitless pMP1 neuron	1	0
-FBbt_00051471	hemilineage 21B secondary neuron	1	0
-FBbt_20008206	adult DNfl027 neuron	1	0
-FBbt_00007577	adult optic lobe intrinsic neuron	1	0
-FBbt_20008271	adult DNut050 neuron	1	0
-FBbt_00110570	adult uniglomerular antennal lobe projection neuron V	1	0
-FBbt_20008274	adult DNut053 neuron	1	0
-FBbt_00047598	descending neuron of the gnathal ganglion DNg06	1	0
-FBbt_20008297	adult DNxl075 neuron	1	0
-FBbt_20008364	adult DNxn105 neuron	1	0
-FBbt_20008375	adult DNxn116 neuron	1	0
-FBbt_00100706	CP1 lineage neuron	1	0
-FBbt_20009160	adult IN06A064 neuron	1	0
-FBbt_20011168	adult MNad48 neuron	1	0
-FBbt_20007493	descending neuron of the gnathal ganglion DNg49	1	0
-FBbt_20007525	descending neuron of the gnathal ganglion DNg88	1	0
-FBbt_00053056	hemilineage 0B secondary neuron	1	0
-FBbt_00052846	adult fan-shaped body layer 8 neuron of DALcl2 lineage	1	0
-FBbt_20007906	adult AN08B100 neuron	1	3
-FBbt_00047610	descending neuron of the gnathal ganglion DNg18	1	4
-FBbt_00047624	descending neuron of the gnathal ganglion DNg32	1	0
-FBbt_00047643	descending neuron of the posterior brain DNp10	1	0
-FBbt_20008394	adult DNxn136 neuron	1	0
-FBbt_20011189	adult INXXX471 neuron	1	8
-FBbt_20008429	adult DNxn171 neuron	1	0
-FBbt_00001495	lineage NB5-1 interneuron	1	0
-FBbt_00047650	descending neuron of the posterior brain DNp17	1	0
-FBbt_20008391	adult DNxn133 neuron	1	0
-FBbt_20007498	descending neuron of the gnathal ganglion DNg53	1	0
-FBbt_20008447	adult DNxn189 neuron	1	0
-FBbt_20008349	adult DNxl128 neuron	1	0
-FBbt_00053311	hemilineage 4B secondary neuron	1	0
-FBbt_20009861	adult IN13B001 neuron	1	0
-FBbt_20008374	adult DNxn115 neuron	1	0
-FBbt_20008209	adult DNfl030 neuron	1	0
-FBbt_00048879	NB4-3 lineage primary neuron	1	0
-FBbt_00047585	descending neuron of the anterior ventral brain DNb04	1	0
-FBbt_20008428	adult DNxn170 neuron	1	0
-FBbt_20008231	adult DNit008 neuron	1	0
-FBbt_00053079	contralaterally projecting haltere interneuron	1	0
+FBbt_00051254	adult doublesex aDN (female) neuron	1	0
+FBbt_00047701	larval abdominal 1 A02n neuron	1	0
+FBbt_00051253	adult doublesex aDN (male) neuron	1	0
 FBbt_00048898	lineage 2 secondary neuron	1	0
-FBbt_20008207	adult DNfl028 neuron	1	0
-FBbt_20008223	adult DNfl044 neuron	1	0
-FBbt_20008425	adult DNxn167 neuron	1	0
-FBbt_20008386	adult DNxn128 neuron	1	0
-FBbt_20008290	adult DNxl067 neuron	1	0
-FBbt_00053133	prothoracic accessory tibial flexor motor neuron	1	0
-FBbt_20007480	descending neuron of the gnathal ganglion DNg108	1	0
-FBbt_20008269	adult DNut048 neuron	1	0
-FBbt_20008314	adult DNxl093 neuron	1	0
-FBbt_20007854	adult AN07B082 neuron	1	0
-FBbt_20008281	adult DNut062 neuron	1	0
-FBbt_20008328	adult DNxl107 neuron	1	0
-FBbt_20008215	adult DNfl036 neuron	1	0
-FBbt_20008243	adult DNnt009 neuron	1	0
-FBbt_00047628	descending neuron of the gnathal ganglion DNg36	1	1
 FBbt_00048507	larval metathoracic Ladder-a neuron	1	0
-FBbt_20008241	adult DNnt007 neuron	1	0
-FBbt_00049541	Notch ON hemilineage secondary neuron	1	0
+FBbt_00110570	adult uniglomerular antennal lobe projection neuron V	1	0
+FBbt_00049765	adult antennal lobe projection neuron VL2p vPN	1	0
+FBbt_00001469	lineage NB2-2 primary interneuron	1	0
+FBbt_00067372	adult antennal lobe projection neuron DA1 vPN	1	0
+FBbt_00047792	larval prothoracic T08x neuron	1	0
+FBbt_00040000	adult antennal lobe projection neuron DC3 adPN	1	0
+FBbt_00047793	larval mesothoracic T08x neuron	1	0
+FBbt_00100382	adult antennal lobe projection neuron DL4 adPN	1	0
+FBbt_00047774	larval abdominal 1 A05e neuron	1	0
+FBbt_00051470	hemilineage 13B secondary neuron	1	0
+FBbt_00001495	lineage NB5-1 interneuron	1	0
+FBbt_00053311	hemilineage 4B secondary neuron	1	0
+FBbt_00052846	adult fan-shaped body layer 8 neuron of DALcl2 lineage	1	0
 FBbt_00001475	lineage NB2-5 primary interneuron	1	0
-FBbt_00047600	descending neuron of the gnathal ganglion DNg08	1	8
-FBbt_20010110	adult IN16B046 neuron	1	0
-FBbt_20008289	adult DNxl066 neuron	1	0
-FBbt_20008300	adult DNxl078 neuron	1	0
-FBbt_20008201	adult DNfl022 neuron	1	0
-FBbt_20008313	adult DNxl092 neuron	1	0
-FBbt_20008197	adult DNfl017 neuron	1	0
-FBbt_20007996	adult AN12B060 neuron	0	5
-FBbt_20007943	adult AN09B031 neuron	0	4
-FBbt_20007820	adult AN07B005 neuron	0	5
-FBbt_20011229	adult SAch02 neuron	0	3
-FBbt_20008092	adult AN26X004 neuron	0	2
-FBbt_20007864	adult AN08B007 neuron	0	2
-FBbt_20008132	adult ANXXX092 neuron	0	2
-FBbt_20008128	adult ANXXX082 neuron	0	2
-FBbt_20007767	adult AN05B097 neuron	0	8
-FBbt_20008015	adult AN17A015 neuron	0	4
-FBbt_20007918	adult AN09A007 neuron	0	4
-FBbt_20008159	adult ANXXX170 neuron	0	4
-FBbt_20008155	adult ANXXX154 neuron	0	4
-FBbt_20008037	adult AN18B003 neuron	0	4
-FBbt_20008029	adult AN17B008 neuron	0	6
-FBbt_20008116	adult ANXXX041 neuron	0	2
-FBbt_20007723	adult AN05B004 neuron	0	2
-FBbt_20007696	adult AN01B005 neuron	0	6
-FBbt_20008048	adult AN19A038 neuron	0	2
-FBbt_20008007	adult AN17A002 neuron	0	2
-FBbt_20007993	adult AN12B017 neuron	0	6
-FBbt_20007960	adult AN10B020 neuron	0	2
-FBbt_20008034	adult AN17B016 neuron	0	2
-FBbt_20007730	adult AN05B017 neuron	0	2
-FBbt_20007927	adult AN09B012 neuron	0	4
-FBbt_20008153	adult ANXXX151 neuron	0	2
-FBbt_20008112	adult ANXXX027 neuron	0	10
-FBbt_20007711	adult AN03B009 neuron	0	2
-FBbt_20007720	adult AN04B004 neuron	0	3
-FBbt_20007995	adult AN12B055 neuron	0	2
-FBbt_20008137	adult ANXXX102 neuron	0	2
-FBbt_20007876	adult AN08B024 neuron	0	4
-FBbt_20008107	adult ANXXX013 neuron	0	2
-FBbt_20007731	adult AN05B021 neuron	0	2
-FBbt_20008104	adult ANXXX006 neuron	0	2
-FBbt_20008065	adult AN19B042 neuron	0	2
-FBbt_20008017	adult AN17A024 neuron	0	2
-FBbt_20008119	adult ANXXX049 neuron	0	4
-FBbt_20007775	adult AN05B105 neuron	0	2
-FBbt_20007933	adult AN09B019 neuron	0	2
-FBbt_20007920	adult AN09B002 neuron	0	4
-FBbt_20007833	adult AN07B040 neuron	0	2
-FBbt_20008168	adult ANXXX218 neuron	0	2
-FBbt_20008173	adult ANXXX296 neuron	0	2
-FBbt_20007987	adult AN12B001 neuron	0	2
-FBbt_20007721	adult AN04B023 neuron	0	6
-FBbt_20008068	adult AN19B049 neuron	0	2
-FBbt_20007945	adult AN09B033 neuron	0	6
-FBbt_20008036	adult AN18B002 neuron	0	2
-FBbt_20008164	adult ANXXX196 neuron	0	2
-FBbt_20007882	adult AN08B034 neuron	0	2
-FBbt_20008032	adult AN17B012 neuron	0	2
-FBbt_20007766	adult AN05B096 neuron	0	2
-FBbt_20008105	adult ANXXX007 neuron	0	2
-FBbt_20007733	adult AN05B025 neuron	0	2
-FBbt_20007867	adult AN08B012 neuron	0	4
-FBbt_20008099	adult AN27X017 neuron	0	2
-FBbt_20008162	adult ANXXX178 neuron	0	2
-FBbt_20007999	adult AN12B089 neuron	0	6
-FBbt_20007926	adult AN09B011 neuron	0	2
-FBbt_20008051	adult AN19B009 neuron	0	2
-FBbt_20007936	adult AN09B023 neuron	0	4
-FBbt_20007938	adult AN09B026 neuron	0	4
-FBbt_20008060	adult AN19B025 neuron	0	2
-FBbt_20007924	adult AN09B007 neuron	0	2
-FBbt_20007949	adult AN09B037 neuron	0	4
-FBbt_20007922	adult AN09B004 neuron	0	10
-FBbt_20008027	adult AN17B005 neuron	0	2
-FBbt_20001923	adult descending neuron of the posterior brain DNpe013	0	1
-FBbt_20008047	adult AN19A019 neuron	0	2
-FBbt_00053074	tibial levator muscle motor neuron	0	12
-FBbt_20011572	adult saddle neuron 109	0	3
-FBbt_20007532	descending neuron of the gnathal ganglion DNg101	0	1
-FBbt_20003803	adult multiglomerular antennal lobe projection neuron type 12 lPN	0	3
-FBbt_20011528	adult CB4105 neuron	0	10
-FBbt_20011538	adult gnathal ganglion neuron 006	0	3
-FBbt_00058156	sugar-sensing neuron of labellar taste bristle	0	54
-FBbt_00053068	intracoxal trochanter levator muscle motor neuron	0	35
-FBbt_20011527	adult CB4103 neuron	0	12
-FBbt_20011549	adult gnathal ganglion neuron 340	0	1
-FBbt_00053061	tibial pretarsal depressor muscle motor neuron	0	9
-FBbt_20003896	adult CB0039 neuron	0	1
-FBbt_00053075	femoral reductor muscle motor neuron	0	20
-FBbt_00053078	intracoxal trochanter depressor muscle motor neuron	0	11
-FBbt_00053077	accessory trochanter levator muscle motor neuron	0	22
-FBbt_20001030	adult descending neuron of the posterior brain DNpe024	0	2
-FBbt_20007412	descending neuron of the gnathal ganglion DNge101	0	1
-FBbt_20007880	adult AN08B028 neuron	0	2
-FBbt_20011537	adult gnathal ganglion neuron 005	0	3
-FBbt_20007925	adult AN09B009 neuron	0	2
-FBbt_20007345	descending neuron of the gnathal ganglion DNge033	0	2
-FBbt_20011530	adult CB4193 neuron	0	7
-FBbt_20007862	adult AN07B101 neuron	0	1
-FBbt_20011505	adult AN09B059 neuron	0	7
-FBbt_20007439	descending neuron of the gnathal ganglion DNge128	0	1
-FBbt_20011552	adult gnathal ganglion neuron 344	0	3
-FBbt_20011526	adult CB3992 neuron	0	12
-FBbt_20007428	descending neuron of the gnathal ganglion DNge117	0	1
-FBbt_00053070	prothoracic tarsal depressor muscle motor neuron	0	1
-FBbt_20007539	descending neuron of the posterior brain DNpe018	0	1
-FBbt_20002499	adult superior lateral protocerebrum neuron 105	0	3
-FBbt_20007408	descending neuron of the gnathal ganglion DNge097	0	2
-FBbt_20001824	adult descending neuron of the anterior ventral brain DNbe005	0	1
-FBbt_20008184	adult ANXXX433 neuron	0	12
-FBbt_20011577	adult gnathal ganglion neuron 269	0	8
-FBbt_00053062	femoral pretarsal depressor muscle motor neuron	0	12
-FBbt_00051238	adult fan-shaped body 1 column-crepine neuron	0	67
-FBbt_20008062	adult AN19B032 neuron	0	2
-FBbt_20008002	adult AN14B012 neuron	0	2
-FBbt_00051237	adult fan-shaped body 1 column-superior medial protocerebrum neuron	0	187
-FBbt_20008134	adult ANXXX094 neuron	0	2
-FBbt_20008049	adult AN19B001 neuron	0	4
-FBbt_20007992	adult AN12B011 neuron	0	2
-FBbt_20007881	adult AN08B032 neuron	0	2
-FBbt_00053149	pleural remotor motor neuron	0	14
-FBbt_20007866	adult AN08B010 neuron	0	2
-FBbt_20008022	adult AN17A062 neuron	0	4
-FBbt_20007694	adult AN01B002 neuron	0	4
-FBbt_20007725	adult AN05B006 neuron	0	4
-FBbt_20007683	adult AN00A002 neuron	0	2
-FBbt_20008143	adult ANXXX127 neuron	0	2
-FBbt_20007828	adult AN07B025 neuron	0	2
-FBbt_00051200	descending neuron of the anterior dorsal brain DNa12	0	1
-FBbt_20011563	adult gnathal ganglion neuron 644	0	4
-FBbt_20011508	adult anterior ventrolateral protocerebrum neuron 603	0	1
-FBbt_00049556	femoral chordotonal club neuron	0	6
-FBbt_20011509	adult anterior ventrolateral protocerebrum neuron 605	0	1
-FBbt_20011554	adult gnathal ganglion neuron 346	0	1
-FBbt_20011510	adult anterior ventrolateral protocerebrum neuron 606	0	1
-FBbt_20011550	adult gnathal ganglion neuron 342	0	2
-FBbt_20011504	adult AN07B110 neuron	0	12
-FBbt_20011511	adult anterior ventrolateral protocerebrum neuron 607	0	1
-FBbt_20011557	adult gnathal ganglion neuron 349	0	1
-FBbt_20011506	adult AN09B060 neuron	0	8
-FBbt_20011560	adult gnathal ganglion neuron 603	0	2
-FBbt_00052150	adult gut-innervating neuron	0	26
-FBbt_20011556	adult gnathal ganglion neuron 348	0	1
-FBbt_20011559	adult gnathal ganglion neuron 602	0	2
-FBbt_20008063	adult AN19B036 neuron	0	4
-FBbt_20007868	adult AN08B013 neuron	0	2
-FBbt_20007899	adult AN08B089 neuron	0	4
-FBbt_20007796	adult AN06B009 neuron	0	2
-FBbt_20007817	adult AN06B075 neuron	0	2
-FBbt_20008043	adult AN18B025 neuron	0	2
-FBbt_20008109	adult ANXXX023 neuron	0	2
-FBbt_20008054	adult AN19B015 neuron	0	2
-FBbt_20008098	adult AN27X016 neuron	0	2
-FBbt_20007921	adult AN09B003 neuron	0	2
-FBbt_20008121	adult ANXXX055 neuron	0	2
-FBbt_20008113	adult ANXXX030 neuron	0	2
-FBbt_20008052	adult AN19B010 neuron	0	2
-FBbt_20007830	adult AN07B035 neuron	0	4
-FBbt_20007956	adult AN10B015 neuron	0	2
-FBbt_20008041	adult AN18B022 neuron	0	2
-FBbt_20008147	adult ANXXX136 neuron	0	2
-FBbt_20007784	adult AN06A030 neuron	0	2
-FBbt_20007963	adult AN10B024 neuron	0	4
-FBbt_20007874	adult AN08B022 neuron	0	4
-FBbt_20008011	adult AN17A009 neuron	0	2
-FBbt_20007909	adult AN08B103 neuron	0	2
-FBbt_20007688	adult AN01A014 neuron	0	2
-FBbt_20007822	adult AN07B013 neuron	0	4
-FBbt_20008158	adult ANXXX169 neuron	0	8
-FBbt_20007928	adult AN09B013 neuron	0	2
-FBbt_20008095	adult AN27X011 neuron	0	2
-FBbt_20007722	adult AN04B051 neuron	0	2
-FBbt_20007757	adult AN05B068 neuron	0	2
-FBbt_20007831	adult AN07B036 neuron	0	2
-FBbt_20008014	adult AN17A014 neuron	0	2
-FBbt_20007836	adult AN07B043 neuron	0	2
-FBbt_20007875	adult AN08B023 neuron	0	6
-FBbt_20007989	adult AN12B005 neuron	0	2
-FBbt_20007957	adult AN10B017 neuron	0	2
-FBbt_20007808	adult AN06B040 neuron	0	2
-FBbt_20008039	adult AN18B019 neuron	0	2
-FBbt_20008021	adult AN17A050 neuron	0	2
-FBbt_20007985	adult AN12A003 neuron	0	2
-FBbt_20003028	adult superior medial protocerebrum neuron 166	0	4
-FBbt_20008086	adult AN23B001 neuron	0	2
-FBbt_20007783	adult AN06A027 neuron	0	2
-FBbt_20008170	adult ANXXX254 neuron	0	2
-FBbt_20007889	adult AN08B053 neuron	0	2
-FBbt_20002553	adult superior lateral protocerebrum neuron 159	0	2
-FBbt_20000147	adult anterior ventrolateral protocerebrum neuron 038	0	6
-FBbt_20004178	adult CB0406 neuron	0	2
-FBbt_20008181	adult ANXXX380 neuron	0	2
-FBbt_20007533	descending neuron of the gnathal ganglion DNg102	0	4
-FBbt_00052825	adult fan-shaped body layer 2 neuron of CP2 lineage	0	7
-FBbt_20002563	adult superior lateral protocerebrum neuron 169	0	2
-FBbt_20003029	adult superior medial protocerebrum neuron 167	0	10
-FBbt_20002880	adult superior medial protocerebrum neuron 018	0	1
-FBbt_20001072	adult crepine neuron 003	0	2
-FBbt_20008035	adult AN18B001 neuron	0	2
-FBbt_20008090	adult AN23B010 neuron	0	2
-FBbt_20007844	adult AN07B057 neuron	0	2
-FBbt_20007941	adult AN09B029 neuron	0	2
-FBbt_20008146	adult ANXXX132 neuron	0	2
-FBbt_20008144	adult ANXXX130 neuron	0	2
-FBbt_20008025	adult AN17A076 neuron	0	2
-FBbt_20008136	adult ANXXX099 neuron	0	2
-FBbt_20008097	adult AN27X015 neuron	0	2
-FBbt_20007879	adult AN08B027 neuron	0	2
-FBbt_00049915	adult TwoLumps ascending neuron	0	2
-FBbt_20007805	adult AN06B034 neuron	0	2
-FBbt_20007869	adult AN08B014 neuron	0	2
-FBbt_20008174	adult ANXXX308 neuron	0	2
-FBbt_20008012	adult AN17A012 neuron	0	2
-FBbt_20007726	adult AN05B007 neuron	0	2
-FBbt_20002049	adult posterior slope neuron 294	0	2
-FBbt_20007958	adult AN10B018 neuron	0	2
-FBbt_20008114	adult ANXXX033 neuron	0	2
-FBbt_20008141	adult ANXXX116 neuron	0	2
-FBbt_20008169	adult ANXXX250 neuron	0	2
-FBbt_20007724	adult AN05B005 neuron	0	2
-FBbt_20007693	adult AN01A086 neuron	0	2
-FBbt_20007939	adult AN09B027 neuron	0	2
-FBbt_20007932	adult AN09B018 neuron	0	6
-FBbt_20007934	adult AN09B020 neuron	0	2
-FBbt_20007807	adult AN06B039 neuron	0	2
-FBbt_20007718	adult AN04B001 neuron	0	2
-FBbt_20007698	adult AN01B014 neuron	0	2
-FBbt_20007687	adult AN01A006 neuron	0	2
-FBbt_20007942	adult AN09B030 neuron	0	2
-FBbt_20008165	adult ANXXX200 neuron	0	2
-FBbt_20007940	adult AN09B028 neuron	0	2
-FBbt_20008135	adult ANXXX098 neuron	0	6
-FBbt_20008055	adult AN19B017 neuron	0	2
-FBbt_20007990	adult AN12B006 neuron	0	2
-FBbt_20008010	adult AN17A008 neuron	0	2
-FBbt_20008115	adult ANXXX037 neuron	0	2
-FBbt_20008161	adult ANXXX174 neuron	0	2
-FBbt_20007877	adult AN08B025 neuron	0	2
-FBbt_20008145	adult ANXXX131 neuron	0	2
-FBbt_20007988	adult AN12B004 neuron	0	6
-FBbt_20007946	adult AN09B034 neuron	0	2
-FBbt_20007770	adult AN05B100 neuron	0	2
-FBbt_20007931	adult AN09B016 neuron	0	4
-FBbt_20004627	adult AN27X003 neuron	0	2
-FBbt_20007774	adult AN05B104 neuron	0	7
-FBbt_20008149	adult ANXXX144 neuron	0	2
-FBbt_20007699	adult AN01B018 neuron	0	2
-FBbt_20007865	adult AN08B009 neuron	0	4
-FBbt_20011228	adult SAch01 neuron	0	2
-FBbt_20008061	adult AN19B028 neuron	0	2
-FBbt_20007872	adult AN08B018 neuron	0	12
-FBbt_20008142	adult ANXXX120 neuron	0	2
-FBbt_20008122	adult ANXXX057 neuron	0	2
-FBbt_20007806	adult AN06B037 neuron	0	2
-FBbt_20007708	adult AN02A046 neuron	0	2
-FBbt_20008088	adult AN23B003 neuron	0	2
-FBbt_20007991	adult AN12B008 neuron	0	2
-FBbt_20007684	adult AN00A006 neuron	0	4
-FBbt_20007771	adult AN05B101 neuron	0	4
-FBbt_20007700	adult AN02A001 neuron	0	2
-FBbt_20007778	adult AN06A015 neuron	0	2
-FBbt_20008009	adult AN17A004 neuron	0	2
-FBbt_20007903	adult AN08B097 neuron	0	2
-FBbt_20007728	adult AN05B010 neuron	0	2
-FBbt_20008008	adult AN17A003 neuron	0	4
-FBbt_20007701	adult AN02A002 neuron	0	2
-FBbt_20007795	adult AN06B007 neuron	0	4
-FBbt_20008050	adult AN19B004 neuron	0	2
-FBbt_20008001	adult AN14A003 neuron	0	6
-FBbt_20007734	adult AN05B026 neuron	0	2
-FBbt_20008094	adult AN27X009 neuron	0	4
-FBbt_20008139	adult ANXXX108 neuron	0	2
-FBbt_20007890	adult AN08B057 neuron	0	2
-FBbt_20007878	adult AN08B026 neuron	0	6
-FBbt_20007994	adult AN12B019 neuron	0	6
-FBbt_20007768	adult AN05B098 neuron	0	2
-FBbt_20008102	adult ANXXX002 neuron	0	2
-FBbt_20008127	adult ANXXX075 neuron	0	2
-FBbt_20008016	adult AN17A018 neuron	0	2
-FBbt_20007818	adult AN07B003 neuron	0	2
-FBbt_20007691	adult AN01A049 neuron	0	2
-FBbt_20007697	adult AN01B011 neuron	0	2
-FBbt_20008138	adult ANXXX106 neuron	0	2
-FBbt_20008069	adult AN19B051 neuron	0	3
-FBbt_20007769	adult AN05B099 neuron	0	4
-FBbt_20001821	adult descending neuron of the anterior ventral brain DNbe004	0	2
-FBbt_20006524	adult CB4068 neuron	0	23
-FBbt_20007383	descending neuron of the gnathal ganglion DNge072	0	2
-FBbt_00048296	sensory neuron of haltere campaniform sensillum	0	114
-FBbt_00047576	descending neuron of the anterior dorsal brain DNa05	0	2
-FBbt_00048058	mechanosensory neuron of leg campaniform sensillum	0	2
-FBbt_00048152	bitter-sensing neuron of labellar taste bristle	0	117
-FBbt_00048235	adult motor neuron	0	13
-FBbt_00048279	sensory neuron of wing campaniform sensillum	0	26
-FBbt_00048287	visual projection neuron	0	477
-FBbt_00048275	ascending mechanosensory neuron of leg chordotonal organ	0	25
-FBbt_00047594	descending neuron of the gnathal ganglion DNg02	0	3
-FBbt_00048273	wing bristle mechanosensory neuron	0	95
-FBbt_00051232	adult ellipsoid body extrinsic ring neuron ExR8	0	13
-FBbt_20011555	adult gnathal ganglion neuron 347	0	3
-FBbt_00051231	adult ellipsoid body extrinsic ring neuron ExR7	0	15
-FBbt_20011570	adult prow neuron 004	0	3
-FBbt_20011545	adult gnathal ganglion neuron 299	0	3
-FBbt_00047597	descending neuron of the gnathal ganglion DNg05	0	2
-FBbt_00047587	descending neuron of the anterior ventral brain DNb06	0	2
-FBbt_20011241	adult SNch14 neuron	0	1
-FBbt_00005124	sensory neuron	0	479
-FBbt_20011500	adult ALBN1 neuron	0	8
-FBbt_20011568	adult LHCENT10 neuron	0	14
-FBbt_00049737	adult antennal lobe projection neuron VP1l+ lvPN 1	0	30
-FBbt_20011576	adult WEDPN14 neuron	0	16
-FBbt_00052521	larval proprioceptive projection neuron	0	2
-FBbt_00047199	larval Ladder-a neuron	0	1
-FBbt_00052226	adult rounddown subesophageal neuron	0	1
-FBbt_00047354	adult doublesex aDN neuron	0	2
-FBbt_00052561	high salt-sensing neuron of labellar taste bristle	0	55
-FBbt_00052588	tibial depressor motor neuron	0	84
-FBbt_00059240	lateral accessory lobe-posterior slope contralateral ascending neuron	0	2
-FBbt_00047185	neurosecretory cell of pars intercerebralis	0	9
+FBbt_00049541	Notch ON hemilineage secondary neuron	1	0
+FBbt_00051471	hemilineage 21B secondary neuron	1	0
+FBbt_00052831	adult fan-shaped body layer 5 neuron of DALcl2 lineage	1	0
+FBbt_00067354	adult antennal lobe projection neuron DC2 adPN	1	0
+FBbt_00100706	CP1 lineage neuron	1	0
+FBbt_00047773	larval abdominal 2 A05e neuron	1	0
+FBbt_00048879	NB4-3 lineage primary neuron	1	0
 FBbt_00047132	Dh44 neuron of pars intercerebralis	0	6
-FBbt_00047359	adult doublesex pC2l (female) neuron	0	18
-FBbt_20011546	adult gnathal ganglion neuron 323	0	3
-FBbt_20011567	adult gnathal ganglion neuron 671	0	3
-FBbt_20007330	descending neuron of the gnathal ganglion DNge018	0	2
-FBbt_20007804	adult AN06B031 neuron	0	6
-FBbt_20007764	adult AN05B094 neuron	0	4
-FBbt_00052746	haltere axillary muscle I2 motor neuron	0	8
-FBbt_00053722	adult fruitless dPr-b neuron	0	6
-FBbt_20011503	adult AN05B023 neuron	0	28
-FBbt_20007801	adult AN06B023 neuron	0	4
-FBbt_00053218	adult dorsal prothoracic nerve neck motor neuron 5	0	4
-FBbt_20010334	adult IN19A006 neuron	0	4
-FBbt_20007341	descending neuron of the gnathal ganglion DNge029	0	1
-FBbt_00053213	adult cervical nerve neck motor neuron A2	0	6
-FBbt_20011521	adult CB3931 neuron	0	8
-FBbt_20007529	descending neuron of the gnathal ganglion DNg92_a	0	2
-FBbt_20011523	adult CB3953 neuron	0	25
-FBbt_20007545	descending neuron of the posterior brain DNpe054	0	14
-FBbt_20001043	adult descending neuron of the posterior brain DNpe037	0	3
-FBbt_00052750	adult VNC ventral unpaired median neuron	0	15
-FBbt_20009239	adult IN06B015 neuron	0	4
-FBbt_20007800	adult AN06B015 neuron	0	4
-FBbt_00053215	adult dorsal prothoracic nerve neck motor neuron 2	0	4
-FBbt_20010830	adult INXXX007 neuron	0	2
-FBbt_00053212	adult cervical nerve neck motor neuron A1	0	6
-FBbt_00053216	adult dorsal prothoracic nerve neck motor neuron 3	0	8
-FBbt_20007692	adult AN01A055 neuron	0	8
+FBbt_00015005	ventromedial domain of larval T2 neuromere	0	2
+FBbt_00015012	ventromedial domain of larval T3 neuromere	0	2
+FBbt_00047185	neurosecretory cell of pars intercerebralis	0	9
 FBbt_00051097	adult LUL130 neuron of ventral nerve cord	0	12
-FBbt_00053214	adult dorsal prothoracic nerve neck motor neuron 1	0	4
-FBbt_00053217	adult dorsal prothoracic nerve neck motor neuron 4	0	4
-FBbt_20007381	descending neuron of the gnathal ganglion DNge069	0	1
-FBbt_20007355	descending neuron of the gnathal ganglion DNge043	0	2
-FBbt_20007411	descending neuron of the gnathal ganglion DNge100	0	1
-FBbt_20007353	descending neuron of the gnathal ganglion DNge041	0	2
-FBbt_20001047	adult clamp neuron 342	0	2
-FBbt_20007349	descending neuron of the gnathal ganglion DNge037	0	1
+FBbt_00047354	adult doublesex aDN neuron	0	2
+FBbt_00048287	visual projection neuron	0	477
+FBbt_00051232	adult ellipsoid body extrinsic ring neuron ExR8	0	13
+FBbt_00051231	adult ellipsoid body extrinsic ring neuron ExR7	0	15
+FBbt_00015019	ventromedial domain of larval T1 neuromere	0	2
+FBbt_00047654	descending neuron of the posterior brain DNp21	0	3
+FBbt_00052588	tibial depressor motor neuron	0	84
+FBbt_00005124	sensory neuron	0	479
+FBbt_00047199	larval Ladder-a neuron	0	1
+FBbt_00052521	larval proprioceptive projection neuron	0	2
 FBbt_00047724	lateral antennal lobe tract projection neuron 4	0	7
 FBbt_00047646	descending neuron of the posterior brain DNp13	0	7
-FBbt_00110886	gustatory receptor neuron of the adult pharynx	0	97
-FBbt_00111648	antennal grooming descending neuron 2	0	2
-FBbt_00110417	adult fruitless aDT-b (female) neuron	0	79
-FBbt_00052189	adult mediodorsal antennal lobe neuron 3	0	47
-FBbt_00110415	adult fruitless aDT-a neuron	0	6
-FBbt_00067123	adult antennal lobe projection neuron	0	4
-FBbt_00049912	BAlc Notch ON hemilineage neuron	0	766
-FBbt_00050150	adult CREa1 (female) lineage neuron	0	111
-FBbt_00111622	mesothoracic leg taste bristle ascending tarsal chemosensory neuron	0	2
-FBbt_00051504	larval nociceptive projection neuron	0	6
-FBbt_00111620	prothoracic leg taste bristle ascending tarsal chemosensory neuron	0	3
-FBbt_00111624	metathoracic leg taste bristle ascending tarsal chemosensory neuron	0	7
-FBbt_00005927	gustatory receptor neuron	0	11
+FBbt_00048057	sensory neuron of campaniform sensillum	0	1
+FBbt_00051967	neck muscle motor neuron of VNC	0	30
+FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	0	115
+FBbt_00052046	adult interneuron	0	17
+FBbt_00052750	adult VNC ventral unpaired median neuron	0	15
+FBbt_00053644	larval brain hemisphere	0	2
+FBbt_00052874	antennal lobe local neuron	0	1
+FBbt_00053649	larval prothoracic hemineuromere	0	2
+FBbt_00053661	larval abdominal 7 hemineuromere	0	2
+FBbt_00053660	larval abdominal 6 hemineuromere	0	2
+FBbt_00053659	larval abdominal 5 hemineuromere	0	2
+FBbt_00053658	larval abdominal 4 hemineuromere	0	2
+FBbt_00053657	larval abdominal 3 hemineuromere	0	2
+FBbt_00053656	larval abdominal 2 hemineuromere	0	2
+FBbt_00053655	larval abdominal 1 hemineuromere	0	2
+FBbt_00053651	larval metathoracic hemineuromere	0	2
+FBbt_00053650	larval mesothoracic hemineuromere	0	2
+FBbt_00053645	side of larval subesophageal zone	0	2
+FBbt_00053074	tibial levator muscle motor neuron	0	12
+FBbt_00100247	gamma Kenyon cell	0	1043
+FBbt_00051200	descending neuron of the anterior dorsal brain DNa12	0	1
+FBbt_00053149	pleural remotor motor neuron	0	14
+FBbt_00053062	femoral pretarsal depressor muscle motor neuron	0	12
+FBbt_00053077	accessory trochanter levator muscle motor neuron	0	22
+FBbt_00053078	intracoxal trochanter depressor muscle motor neuron	0	11
+FBbt_00053075	femoral reductor muscle motor neuron	0	20
+FBbt_00053061	tibial pretarsal depressor muscle motor neuron	0	9
+FBbt_00053068	intracoxal trochanter levator muscle motor neuron	0	35
+FBbt_00100249	alpha'/beta' Kenyon cell	0	737
+FBbt_00111260	larval A10j neuron	0	2
+FBbt_00100248	alpha/beta Kenyon cell	0	1
+FBbt_00047096	secondary neuron	0	12732
 FBbt_00005926	olfactory receptor neuron	0	4
-FBbt_00111304	adult sex peptide abdominal ganglion neuron	0	2
-FBbt_00111303	adult sex peptide sensory neuron	0	1
-FBbt_00050248	adult CREa1 (male) lineage neuron	0	59
-FBbt_00110443	adult fruitless aIP-g (female) neuron	0	14
+FBbt_00005927	gustatory receptor neuron	0	11
+FBbt_00049912	BAlc Notch ON hemilineage neuron	0	766
+FBbt_00007390	adult antennal lobe local neuron	0	41
+FBbt_00067123	adult antennal lobe projection neuron	0	4
+FBbt_00110415	adult fruitless aDT-a neuron	0	6
 FBbt_00007384	multiglomerular antennal lobe projection neuron	0	412
 FBbt_00100656	BAmas2 lineage neuron	0	5
-FBbt_00049539	Notch ON hemilineage neuron	0	20115
-FBbt_00047096	secondary neuron	0	12728
+FBbt_00049539	Notch ON hemilineage neuron	0	20032
 FBbt_00007383	uniglomerular antennal lobe projection neuron	0	397
-FBbt_00049911	BAlc Notch OFF hemilineage neuron	0	481
+FBbt_00111228	larval Basin-3 neuron	0	4
+FBbt_00049911	BAlc Notch OFF hemilineage neuron	0	496
 FBbt_00003655	adult ellipsoid body extrinsic ring neuron ExR1	0	13
 FBbt_00100719	BLD2 lineage neuron	0	1
 FBbt_00003686	Kenyon cell	0	185
 FBbt_00110172	asymmetrical body	0	4
-FBbt_00047097	primary neuron	0	3754
-FBbt_00003725	lamina monopolar neuron L5	0	2
-FBbt_00049540	Notch OFF hemilineage neuron	0	21255
+FBbt_00049540	Notch OFF hemilineage neuron	0	21260
+FBbt_00047097	primary neuron	0	3762
 FBbt_00005106	neuron	0	68913
 FBbt_00007683	neuroblast lineage clone	0	188
-FBbt_00111338	adult antennal lobe projection neuron VP3 t10ALT	0	20
+FBbt_00051504	larval nociceptive projection neuron	0	6
 FBbt_00111232	larval A23g neuron	0	2
-FBbt_00110521	adult fruitless pSG-e neuron	0	2
-FBbt_00004037	adult subesophageal sensory interneuron	0	6
-FBbt_00111253	larval A10a neuron	0	2
-FBbt_00111230	larval Basin-4 neuron	0	4
-FBbt_00111227	larval Basin-1 neuron	0	4
-FBbt_00111229	larval Basin-2 neuron	0	4
-FBbt_00111228	larval Basin-3 neuron	0	4
-FBbt_00100042	water-sensing neuron of labellar taste bristle	0	41
-FBbt_00004100	Pdf neuron of abdominal neuromere	0	1
 FBbt_00111231	larval A14g neuron	0	4
-FBbt_00100247	gamma Kenyon cell	0	1040
-FBbt_00100249	alpha'/beta' Kenyon cell	0	737
-FBbt_00100253	alpha'/beta' middle Kenyon cell	0	5
-FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	0	115
-FBbt_00110593	adult fruitless aIP-g (male) neuron	0	5
-FBbt_00110519	adult fruitless pSG-d neuron	0	19
+FBbt_00111252	larval A08m neuron	0	4
+FBbt_00111229	larval Basin-2 neuron	0	4
+FBbt_00111227	larval Basin-1 neuron	0	4
+FBbt_00111230	larval Basin-4 neuron	0	4
+FBbt_00111253	larval A10a neuron	0	2
 FBbt_00111254	larval A10f neuron	0	2
 FBbt_00111255	larval A10l neuron	0	2
 FBbt_00111256	larval A12m neuron	0	2
 FBbt_00111257	larval A19c neuron	0	2
 FBbt_00111258	larval A08x neuron	0	2
-FBbt_00111260	larval A10j neuron	0	2
 FBbt_00111261	larval T05t neuron	0	2
 FBbt_00111262	larval T08x neuron	0	2
 FBbt_00111263	larval TePn04 neuron	0	2
@@ -1012,146 +505,4 @@ FBbt_00111248	larval A02m neuron	0	2
 FBbt_00111249	larval Wave neuron	0	2
 FBbt_00111250	larval A03o1 neuron	0	2
 FBbt_00111251	larval A05e neuron	0	2
-FBbt_00111252	larval A08m neuron	0	4
-FBbt_20011515	adult CB3895 neuron	0	15
-FBbt_20007407	descending neuron of the gnathal ganglion DNge096	0	2
-FBbt_20007457	descending neuron of the gnathal ganglion DNge146	0	3
-FBbt_00049921	oviposition descending neuron oviDNb	0	2
-FBbt_20007357	descending neuron of the gnathal ganglion DNge045	0	2
-FBbt_20007329	descending neuron of the gnathal ganglion DNge017	0	2
-FBbt_20007895	adult AN08B079 neuron	0	1
-FBbt_20001497	adult descending neuron of the posterior brain DNpe023	0	2
-FBbt_20011501	adult antennal mechanosensory and motor center neuron 027	0	7
-FBbt_20007420	descending neuron of the gnathal ganglion DNge109	0	1
-FBbt_00053380	adult prothoracic brake neuron	0	2
-FBbt_20001967	adult descending neuron of the posterior brain DNp102	0	1
-FBbt_00049572	bilateral campaniform sensillum neuron of leg	0	4
-FBbt_20003804	adult multiglomerular antennal lobe projection neuron type 13 lPN	0	12
-FBbt_20011518	adult CB3907 neuron	0	5
-FBbt_20011507	adult anterior ventrolateral protocerebrum neuron 597	0	6
-FBbt_20007369	descending neuron of the gnathal ganglion DNge057	0	2
-FBbt_20001903	adult posterior slope neuron 148	0	5
-FBbt_20007321	descending neuron of the gnathal ganglion DNge009	0	1
-FBbt_20002051	adult posterior slope neuron 296	0	2
-FBbt_00049920	oviposition descending neuron oviDNa	0	4
-FBbt_20011551	adult gnathal ganglion neuron 343	0	6
-FBbt_20007328	descending neuron of the gnathal ganglion DNge016	0	2
-FBbt_20011524	adult CB3959 neuron	0	15
-FBbt_20002030	adult descending neuron of the posterior brain DNpe010	0	1
-FBbt_20011536	adult gnathal ganglion neuron 004	0	3
-FBbt_20011571	adult saddle neuron 101	0	7
-FBbt_20001039	adult descending neuron of the posterior brain DNp101	0	1
-FBbt_20011558	adult gnathal ganglion neuron 601	0	8
-FBbt_00053080	wing contralaterally projecting haltere interneuron	0	1
-FBbt_20011564	adult gnathal ganglion neuron 654	0	6
-FBbt_20007399	descending neuron of the gnathal ganglion DNge088	0	1
-FBbt_20007540	descending neuron of the posterior brain DNpe029	0	3
-FBbt_20011541	adult gnathal ganglion neuron 009	0	5
-FBbt_20010093	adult IN16B018 neuron	0	1
-FBbt_20007427	descending neuron of the gnathal ganglion DNge116	0	3
-FBbt_20011531	adult CB4241 neuron	0	5
-FBbt_20011543	adult gnathal ganglion neuron 297	0	3
-FBbt_20011535	adult gnathal ganglion neuron 002	0	3
-FBbt_20011517	adult CB3906 neuron	0	6
-FBbt_20008003	adult AN16B078 neuron	0	1
-FBbt_20011544	adult gnathal ganglion neuron 298	0	3
-FBbt_20007347	descending neuron of the gnathal ganglion DNge035	0	1
-FBbt_20007375	descending neuron of the gnathal ganglion DNge063	0	1
-FBbt_20003495	adult descending neuron of the outside anterior cluster DNde002	0	2
-FBbt_20001622	adult posterior lateral protocerebrum neuron 122	0	3
-FBbt_20007339	descending neuron of the gnathal ganglion DNge027	0	1
-FBbt_20007319	descending neuron of the gnathal ganglion DNge007	0	1
-FBbt_20007313	descending neuron of the gnathal ganglion DNge001	0	2
-FBbt_20007676	descending neuron of the gnathal ganglion DNg74_b	0	2
-FBbt_20011539	adult gnathal ganglion neuron 007	0	3
-FBbt_20007675	descending neuron of the gnathal ganglion DNg74_a	0	2
-FBbt_20007401	descending neuron of the gnathal ganglion DNge090	0	1
-FBbt_20007336	descending neuron of the gnathal ganglion DNge024	0	1
-FBbt_20001921	adult descending neuron of the posterior brain DNpe027	0	1
-FBbt_20003341	oviposition descending neuron oviDNd	0	2
-FBbt_20011547	adult gnathal ganglion neuron 327	0	5
-FBbt_20003348	adult superior medial protocerebrum neuron 486	0	1
-FBbt_20011532	adult CB4245 neuron	0	9
-FBbt_20007332	descending neuron of the gnathal ganglion DNge020	0	3
-FBbt_20011514	adult CB3879 neuron	0	5
-FBbt_20007317	descending neuron of the gnathal ganglion DNge005	0	2
-FBbt_20011540	adult gnathal ganglion neuron 008	0	3
-FBbt_20000420	adult anterior ventrolateral protocerebrum neuron 311	0	5
-FBbt_20007403	descending neuron of the gnathal ganglion DNge092	0	1
-FBbt_00052015	adult octopaminergic doublesex neuron of abdominal ganglion (female)	0	1
-FBbt_20007397	descending neuron of the gnathal ganglion DNge086	0	2
-FBbt_00052874	antennal lobe local neuron	0	1
-FBbt_20011569	adult LN60 neuron	0	12
-FBbt_20008473	adult ENXXX012 neuron	0	2
-FBbt_20007537	descending neuron of the posterior brain DNpe015	0	1
-FBbt_20011529	adult CB4159 neuron	0	6
-FBbt_20011512	adult CB3870 neuron	0	13
-FBbt_20000673	adult descending neuron of the posterior brain DNpe052	0	1
-FBbt_20003126	adult CB4243 neuron	0	16
-FBbt_20007323	descending neuron of the gnathal ganglion DNge011	0	2
-FBbt_20003121	adult CB4242 neuron	0	23
-FBbt_20007429	descending neuron of the gnathal ganglion DNge118	0	2
-FBbt_00058084	mechanosensory neuron of prothoracic coxal hair plate CoHP8	0	24
-FBbt_20007406	descending neuron of the gnathal ganglion DNge095	0	3
-FBbt_20001402	adult descending neuron of the outside anterior cluster DNde003	0	4
-FBbt_20011566	adult gnathal ganglion neuron 658	0	4
-FBbt_20007382	descending neuron of the gnathal ganglion DNge071	0	4
-FBbt_20003475	adult vest neuron 009	0	3
-FBbt_20001831	adult posterior slope neuron 076	0	6
-FBbt_20007456	descending neuron of the gnathal ganglion DNge145	0	2
-FBbt_00049837	alpha'/beta' anterior-posterior type 2 Kenyon cell	0	4
-FBbt_20011542	adult gnathal ganglion neuron 267	0	5
-FBbt_00051778	adult lateral horn PV11a1 neuron	0	2
-FBbt_20011562	adult gnathal ganglion neuron 643	0	39
-FBbt_20007398	descending neuron of the gnathal ganglion DNge087	0	4
-FBbt_20002174	adult descending neuron of the posterior brain DNpe031	0	2
-FBbt_20011525	adult CB3977 neuron	0	12
-FBbt_20002026	adult posterior slope neuron 271	0	1
-FBbt_20007535	descending neuron of the posterior brain DNpe004	0	4
-FBbt_20011575	adult wedge neuron 202	0	6
-FBbt_00058082	mechanosensory neuron of prothoracic coxal hair plate CoHP3	0	6
-FBbt_20003463	adult descending neuron of the posterior brain DNpe035	0	2
-FBbt_20007331	descending neuron of the gnathal ganglion DNge019	0	5
-FBbt_20011565	adult gnathal ganglion neuron 655	0	6
-FBbt_20003151	adult descending neuron of the posterior brain DNpe033	0	2
-FBbt_20011561	adult gnathal ganglion neuron 642	0	4
-FBbt_20001554	adult posterior lateral protocerebrum neuron 054	0	15
-FBbt_20002695	adult CB4130 neuron	0	24
-FBbt_20011519	adult CB3908 neuron	0	17
-FBbt_00053721	mechanosensory neuron of the adult pharynx	0	137
-FBbt_20011548	adult gnathal ganglion neuron 337	0	5
-FBbt_20011513	adult CB3873 neuron	0	21
-FBbt_20003340	adult superior medial protocerebrum neuron 478	0	2
-FBbt_20011534	adult gnathal ganglion neuron 001	0	4
-FBbt_20007372	descending neuron of the gnathal ganglion DNge060	0	2
-FBbt_20011573	adult saddle neuron 116	0	8
-FBbt_20007422	descending neuron of the gnathal ganglion DNge111	0	5
-FBbt_20007338	descending neuron of the gnathal ganglion DNge026	0	2
-FBbt_20006557	adult CB4141 neuron	0	18
-FBbt_20007400	descending neuron of the gnathal ganglion DNge089	0	3
-FBbt_00053382	adult metathoracic brake neuron	0	2
-FBbt_20007530	descending neuron of the gnathal ganglion DNg92_b	0	5
-FBbt_20011522	adult CB3932 neuron	0	15
-FBbt_20001552	adult posterior lateral protocerebrum neuron 052	0	3
-FBbt_20011516	adult CB3900 neuron	0	14
-FBbt_20007386	descending neuron of the gnathal ganglion DNge075	0	2
-FBbt_20007413	descending neuron of the gnathal ganglion DNge102	0	3
-FBbt_20007425	descending neuron of the gnathal ganglion DNge114	0	1
-FBbt_00053381	adult mesothoracic brake neuron	0	2
-FBbt_20007438	descending neuron of the gnathal ganglion DNge127	0	1
-FBbt_20011574	adult wedge neuron 185	0	3
-FBbt_20011533	adult CB4246 neuron	0	7
-FBbt_20003547	adult descending neuron of the posterior brain DNpe003	0	2
-FBbt_20011553	adult gnathal ganglion neuron 345	0	14
-FBbt_20007324	descending neuron of the gnathal ganglion DNge012	0	1
-FBbt_20007424	descending neuron of the gnathal ganglion DNge113	0	3
-FBbt_20007402	descending neuron of the gnathal ganglion DNge091	0	11
-FBbt_20001223	adult descending neuron of the posterior brain DNpe028	0	1
-FBbt_20007405	descending neuron of the gnathal ganglion DNge094	0	4
-FBbt_20007426	descending neuron of the gnathal ganglion DNge115	0	1
-FBbt_20007396	descending neuron of the gnathal ganglion DNge085	0	5
-FBbt_20007337	descending neuron of the gnathal ganglion DNge025	0	7
-FBbt_20011520	adult CB3930 neuron	0	9
-FBbt_20011502	adult antennal mechanosensory and motor center neuron 037	0	6
-FBbt_20007454	descending neuron of the gnathal ganglion DNge143	0	2
-FBbt_00049838	alpha/beta surface/core Kenyon cell	0	3
+FBbt_00053662	larval abdominal 8 hemineuromere	0	2

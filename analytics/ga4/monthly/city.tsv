@@ -16204,28 +16204,80 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Vietnam	Tuyen Quang	(not set)	14	14	14	14	19	5	57
 2026-11	Vietnam	Vinh Long	(not set)	93	89	93	93	99	39	336
 2026-11	Vietnam	Vinh Long	Tra Vinh	9	9	9	9	9	5	32
-2026-12	Brazil	State of Sao Paulo	Sao Paulo	6	5	7	6	37	159	94
-2026-12	Chile	Santiago Metropolitan Region	Santiago	5	5	5	5	13	61	43
-2026-12	China			45	7	45	36	31	222	143
-2026-12	China	Beijing	Beijing	7824	7427	7655	7515	9226	8407	31780
-2026-12	China	Guangdong Province	Dongguan	65	0	65	52	35	327	192
-2026-12	China	Hainan	Haikou	23	0	23	15	9	99	52
-2026-12	China	Hainan	Sanya	7	0	7	6	2	25	8
-2026-12	China	Heilongjiang	Harbin	348	2	348	282	158	1824	964
-2026-12	China	Henan	Luoyang	5	5	5	5	5	0	15
-2026-12	China	Jiangsu	Nanjing	24	0	24	18	11	114	58
-2026-12	China	Shanghai	Shanghai	7	6	7	7	8	61	49
-2026-12	China	Xinjiang		76	1	76	64	27	347	198
-2026-12	China	Xinjiang	Kashgar Prefecture	14	0	14	14	4	56	33
-2026-12	China	Zhejiang	Hangzhou	155	3	154	129	72	810	445
-2026-12	Colombia	Bogota	Bogota	9	9	9	9	17	34	55
-2026-12	Finland			6	6	6	6	6	0	42
-2026-12	Hong Kong		Hong Kong	9910	6915	9944	7041	22987	16798	86817
-2026-12	Israel	Jerusalem District	Jerusalem	5	5	5	5	11	8	45
-2026-12	Singapore			233	208	233	233	290	477	796
-2026-12	Singapore		Singapore	7769	7666	7650	7650	9556	1831	28905
-2026-12	United Kingdom	England	London	6	4	7	6	241	707	479
-2026-12	United States	California	Los Angeles	6	4	6	6	61	529	134
-2026-12	United States	New York	New York	10	8	10	10	42	462	118
-2026-12	United States	Virginia	Ashburn	9	10	9	9	10	16	37
+2026-12	Bangladesh	Chittagong Division	Chattogram	5	5	5	5	15	45	49
+2026-12	Bangladesh	Dhaka Division	Dhaka	9	9	9	9	14	44	49
+2026-12	Brazil	State of Rio de Janeiro	Rio de Janeiro	8	8	8	8	23	21	69
+2026-12	Brazil	State of Sao Paulo	Sao Paulo	17	15	18	17	63	274	152
+2026-12	Canada	Ontario	Toronto	5	5	5	5	36	531	80
+2026-12	Chile	Santiago Metropolitan Region	Santiago	8	8	8	8	40	217	108
+2026-12	China			43	14	44	39	45	239	161
+2026-12	China	(not set)	(not set)	50	8	50	41	32	243	152
+2026-12	China	Beijing	Beijing	17533	16649	17453	17192	20804	19616	73442
+2026-12	China	Guangdong Province	Dongguan	138	0	138	115	69	703	385
+2026-12	China	Guangdong Province	Shenzhen	8	6	8	8	150	1645	262
+2026-12	China	Hainan	Haikou	26	0	26	17	9	120	63
+2026-12	China	Hainan	Sanya	17	0	17	15	8	66	34
+2026-12	China	Heilongjiang	Harbin	748	6	749	629	281	3729	1913
+2026-12	China	Henan	Luoyang	9	9	9	9	9	0	27
+2026-12	China	Jiangsu	Nanjing	41	1	41	34	17	183	105
+2026-12	China	Shanghai	Shanghai	10	7	10	10	9	535	57
+2026-12	China	Xinjiang		100	1	100	87	37	454	240
+2026-12	China	Xinjiang	(not set)	100	1	100	88	31	455	258
+2026-12	China	Xinjiang	Kashgar Prefecture	15	0	15	15	5	63	35
+2026-12	China	Zhejiang	Hangzhou	359	9	358	313	186	1821	1067
+2026-12	Colombia	Antioquia	Medellin	5	5	5	5	10	1	28
+2026-12	Colombia	Bogota	Bogota	24	23	24	24	50	96	156
+2026-12	Colombia	Valle del Cauca	Cali	10	10	10	10	10	17	34
+2026-12	Finland			7	6	7	7	14	30	62
+2026-12	Finland	(not set)	(not set)	8	8	8	8	11	1	62
+2026-12	Germany	Bavaria	Munich	5	5	7	7	56	177	138
+2026-12	Germany	Hessen	Frankfurt am Main	29	26	29	29	43	32	139
+2026-12	Hong Kong		Hong Kong	8741	6545	8797	6475	23901	14450	84159
+2026-12	Hong Kong	(not set)	Hong Kong	12822	9667	12910	9606	30565	23612	117972
+2026-12	India	Karnataka	Bengaluru	7	6	7	7	32	100	108
+2026-12	Indonesia	East Java	Surabaya	5	5	5	5	15	14	45
+2026-12	Indonesia	Jakarta	Jakarta	5	4	7	7	15	50	54
+2026-12	Iraq	Baghdad Governorate	Baghdad	6	6	6	6	30	29	81
+2026-12	Israel	Jerusalem District	Jerusalem	10	10	10	10	22	16	90
+2026-12	Kazakhstan	Almaty Region	Almaty	5	4	5	5	9	39	39
+2026-12	Malaysia	Federal Territory of Kuala Lumpur	Kuala Lumpur	7	7	7	7	76	120	125
+2026-12	Mexico	Mexico City	Mexico City	8	8	8	8	27	33	81
+2026-12	Morocco	Casablanca-Settat	Casablanca	5	4	5	5	41	73	92
+2026-12	Pakistan	Punjab	Faisalabad	5	5	5	5	14	17	46
+2026-12	Pakistan	Punjab	Lahore	6	6	6	6	26	28	77
+2026-12	Pakistan	Sindh	Karachi	6	6	6	6	25	33	71
+2026-12	Poland	Masovian Voivodeship	Warsaw	5	5	5	5	17	44	51
+2026-12	Singapore			162	155	164	164	247	780	697
+2026-12	Singapore		Singapore	5462	5456	5442	5442	6312	619	18930
+2026-12	Singapore	(not set)	(not set)	254	229	254	254	311	477	859
+2026-12	Singapore	(not set)	Singapore	8439	8366	8348	8348	10301	1876	31191
+2026-12	Tunisia	Tunis Governorate	Tunis	6	5	6	6	15	48	54
+2026-12	Türkiye	Ankara	Ankara	5	5	5	5	119	259	287
+2026-12	Türkiye	Istanbul	Istanbul	12	12	13	12	45	342	153
+2026-12	Ukraine	Kyiv city	Kyiv	5	5	5	5	9	17	26
+2026-12	United Kingdom	England	London	15	12	16	15	291	1291	606
+2026-12	United Kingdom	England	Slough	34	34	34	34	34	0	102
+2026-12	United States			6	6	6	6	16	18	46
+2026-12	United States	California	Los Angeles	9	7	13	13	115	594	231
+2026-12	United States	California	San Diego	7	5	13	12	33	270	89
+2026-12	United States	California	San Jose	9	7	10	9	44	182	113
+2026-12	United States	California	Santa Clara	15	15	15	15	15	0	45
+2026-12	United States	Colorado	(not set)	6	6	6	6	6	5	20
+2026-12	United States	Florida		5	4	6	6	30	66	73
+2026-12	United States	Illinois	Chicago	19	18	22	22	71	226	203
+2026-12	United States	Maryland	Baltimore	5	4	6	6	19	176	53
+2026-12	United States	Michigan	Ann Arbor	5	4	5	5	43	97	100
+2026-12	United States	Nevada	Las Vegas Valley	6	6	6	6	23	156	70
+2026-12	United States	New Jersey	North Bergen	67	67	67	67	67	281	204
+2026-12	United States	New York	New York	25	25	28	27	110	750	288
+2026-12	United States	Oregon	The Dalles	7	7	7	7	20	21	68
+2026-12	United States	Pennsylvania	Philadelphia	5	4	6	6	18	43	191
+2026-12	United States	Rhode Island	Providence	5	4	7	4	294	2162	513
+2026-12	United States	Texas	(not set)	6	6	6	6	6	55	24
+2026-12	United States	Virginia	Ashburn	17	18	17	17	21	26	78
 2026-12	United States	Virginia	Boydton	136	136	136	136	1014	941	2557
+2026-12	United States	Washington	Moses Lake	171	171	171	171	1183	1623	3019
+2026-12	United States	Washington	Seattle	6	6	7	7	21	306	61
+2026-12	Venezuela	Capital District	Caracas	5	5	5	5	24	23	65
+2026-12	Vietnam	Ha Noi	Hanoi	7	7	7	7	44	86	100
+2026-12	Vietnam	Ho Chi Minh	Ho Chi Minh City	18	18	18	18	72	72	190

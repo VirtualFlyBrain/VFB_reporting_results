@@ -1,9 +1,9 @@
 
-VFB Content Report 2026-12-02
+VFB Content Report 2026-12-03
 =============================
 
 
-Report of content found at ``http://pdb.virtualflybrain.org`` on ``Wed, 02 Dec 2026 00:17:48``
+Report of content found at ``http://pdb.virtualflybrain.org`` on ``Thu, 03 Dec 2026 00:20:47``
 
 ***``Ontology Content``***
 
@@ -29,14 +29,14 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Wed, 02 Dec 2
 *``(excludes hemibrain v1.0.1)``*
 
 **1051916** total images from **191** datasets
-**616687** single neuron images of **14166** cell types
+**616687** single neuron images of **14254** cell types
 **200159** images of expression patterns of **55218** drivers
 **159210** images of expression patterns of **38921** split combinations
 **233015** images of expression pattern fragments of **14134** drivers
 
 ***``Expression Annotations``***
 
-**120296** annotations recording **4197** types of anatomical structure that **18089** specific driver lines are expressed in.
+**120262** annotations recording **4197** types of anatomical structure that **18082** specific driver lines are expressed in.
 **103280** annotations recording **3074** parts of the nervous system that **15357** specific driver lines are expressed in.
 **19446** annotations recording **2114** types of neuron that **5559** specific driver lines are expressed in.
 **6745** annotations recording **788** types of neuron that **1921** specific split combinations are expressed in.
