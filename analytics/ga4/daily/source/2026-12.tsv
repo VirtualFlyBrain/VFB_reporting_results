@@ -19,25 +19,73 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-01	usc-word-edit.officeapps.live.com	referral	1	0	0
 2026-12-01	v3-virtualflybrain-org.translate.goog	referral	2	2	9
 2026-12-01	webmail.cnrs.fr	referral	1	1	1509
-2026-12-02	(direct)	(none)	20909	20909	28749
-2026-12-02	(not set)	(not set)	3048	12	6342
-2026-12-02	bing	organic	32	31	2208
-2026-12-02	chatgpt.com	(none)	1	1	0
-2026-12-02	chatgpt.com	ai-assistant	9	9	788
-2026-12-02	chatgpt.com\		1	1	0
+2026-12-02	(direct)	(none)	24074	24073	35063
+2026-12-02	(not set)	(not set)	2454	0	5360
+2026-12-02	bing	organic	37	35	2333
+2026-12-02	br.search.yahoo.com	referral	1	1	8
+2026-12-02	chatgpt.com	ai-assistant	9	9	791
+2026-12-02	chatgpt.com\	(not set)	1	1	0
 2026-12-02	classroom.google.com	referral	1	1	22
 2026-12-02	cn.bing.com	referral	4	4	47
-2026-12-02	codex.flywire.ai	referral	1	1	0
+2026-12-02	codex.flywire.ai	referral	2	2	14
 2026-12-02	daiyijia02.github.io	referral	1	1	1
 2026-12-02	duckduckgo	organic	3	2	26
 2026-12-02	ecosia.org	organic	5	5	267
-2026-12-02	en.wikipedia.org	referral	2	2	24
+2026-12-02	en.wikipedia.org	referral	3	3	230
 2026-12-02	flylight-raw.janelia.org	referral	2	1	41
 2026-12-02	gemini.google.com	ai-assistant	1	1	214
-2026-12-02	github.com	referral	1	1	21
-2026-12-02	google	organic	351	341	19301
+2026-12-02	github.com	referral	2	2	21
+2026-12-02	google	organic	412	399	22609
 2026-12-02	janelia.org	referral	2	1	103
 2026-12-02	perplexity.ai	ai-assistant	2	1	0
+2026-12-02	pueblo-brain-science.github.io	referral	1	1	0
 2026-12-02	science.org	referral	1	1	239
 2026-12-02	teams.public.onecdn.static.microsoft	referral	1	1	0
-2026-12-02	yahoo	organic	2	2	73
+2026-12-02	www-virtualflybrain-org.translate.goog	referral	1	1	118
+2026-12-02	yahoo	organic	3	3	663
+2026-12-03	(direct)	(none)	25578	25578	34050
+2026-12-03	(not set)	(not set)	2565	0	5949
+2026-12-03	bing	organic	41	38	2725
+2026-12-03	chatgpt.com	ai-assistant	10	9	3100
+2026-12-03	classroom.google.com	referral	2	2	19
+2026-12-03	cn.bing.com	referral	1	1	74
+2026-12-03	codex.flywire.ai	referral	3	1	177
+2026-12-03	duckduckgo	organic	5	5	259
+2026-12-03	ecosia.org	organic	1	1	20
+2026-12-03	facebook.com	referral	3	3	21
+2026-12-03	flybase.org	referral	4	4	169
+2026-12-03	github.com	referral	8	8	1176
+2026-12-03	google	organic	379	358	21575
+2026-12-03	splitgal4.janelia.org	referral	1	1	98
+2026-12-03	thetransmitter.org	referral	1	1	0
+2026-12-03	uk.search.yahoo.com	referral	1	1	2
+2026-12-03	wenxin.baidu.com	referral	1	1	225
+2026-12-03	yahoo	organic	1	1	15
+2026-12-03	yvbdun.aitianhu2.top	(not set)	1	1	0
+2026-12-04	(direct)	(none)	26756	26756	41207
+2026-12-04	(not set)	(not set)	4600	5	10677
+2026-12-04	(other)	(other)	1	0	1
+2026-12-04	aocr.org	referral	153	153	925
+2026-12-04	bing	organic	38	34	1657
+2026-12-04	chatgpt.com	(none)	2	2	308
+2026-12-04	chatgpt.com	ai-assistant	7	7	617
+2026-12-04	coccoc.com	referral	1	1	29
+2026-12-04	duckduckgo	organic	3	2	13
+2026-12-04	flybase.org	referral	4	4	38
+2026-12-04	gemini.google.com	ai-assistant	4	4	86
+2026-12-04	github.com	referral	3	3	158
+2026-12-04	google	organic	314	294	24711
+2026-12-04	link.zhihu.com	referral	1	1	13
+2026-12-04	localhost:8080	referral	1	1	9
+2026-12-04	nature.com	referral	1	1	0
+2026-12-04	qianwen.com	referral	1	1	527
+2026-12-04	registry.identifiers.org	referral	1	0	0
+2026-12-04	search.brave.com	referral	1	1	5
+2026-12-04	splitgal4.janelia.org	referral	1	0	0
+2026-12-04	thetransmitter.org	referral	2	2	25
+2026-12-04	wenxin.baidu.com	referral	1	0	0
+2026-12-04	word-edit.officeapps.live.com	referral	1	1	0
+2026-12-04	www-virtualflybrain-org.translate.goog	referral	1	1	0
+2026-12-04	yandex.ru	referral	1	1	58
+2026-12-04	yao-lab.com	referral	1	1	30
+2026-12-04	youtube.com	referral	2	2	25

@@ -24,28 +24,70 @@ date	deviceCategory	operatingSystem	browser	activeUsers	sessions	userEngagementD
 2026-12-01	mobile	iOS	Safari (in-app)	7	7	0
 2026-12-01	tablet	iOS	Chrome	2	2	1759
 2026-12-01	tablet	iOS	Safari	5	6	83
-2026-12-02	desktop			1	0	0
-2026-12-02	desktop		(not set)	2	2	2
-2026-12-02	desktop	Chrome OS	Chrome	52	65	7417
-2026-12-02	desktop	Linux	Chrome	205	205	1301
-2026-12-02	desktop	Linux	Firefox	10	12	338
-2026-12-02	desktop	Linux	Opera	2	2	0
-2026-12-02	desktop	Macintosh	Chrome	236	245	3381
-2026-12-02	desktop	Macintosh	Firefox	3	4	104
+2026-12-02	desktop	(not set)	(not set)	3	2	2
+2026-12-02	desktop	Chrome OS	Chrome	55	74	8698
+2026-12-02	desktop	Linux	Chrome	234	236	1699
+2026-12-02	desktop	Linux	Firefox	11	13	338
+2026-12-02	desktop	Linux	Opera	4	7	28
+2026-12-02	desktop	Macintosh	Chrome	263	276	3838
+2026-12-02	desktop	Macintosh	Firefox	4	6	900
 2026-12-02	desktop	Macintosh	Mozilla Compatible Agent	1	1	0
-2026-12-02	desktop	Macintosh	Opera	3	3	545
-2026-12-02	desktop	Macintosh	Safari	38	45	1890
-2026-12-02	desktop	Windows	Chrome	22629	23061	35452
-2026-12-02	desktop	Windows	Edge	43	51	2860
-2026-12-02	desktop	Windows	Firefox	6	9	648
-2026-12-02	desktop	Windows	Opera	9	9	998
+2026-12-02	desktop	Macintosh	Opera	4	4	591
+2026-12-02	desktop	Macintosh	Safari	34	49	1997
+2026-12-02	desktop	Windows	Chrome	25568	26300	41136
+2026-12-02	desktop	Windows	Edge	43	58	3000
+2026-12-02	desktop	Windows	Firefox	8	12	719
+2026-12-02	desktop	Windows	Opera	10	11	1170
 2026-12-02	desktop	Windows	YaBrowser	1	1	419
 2026-12-02	mobile	Android	Android Webview	9	9	69
-2026-12-02	mobile	Android	Chrome	56	66	1562
-2026-12-02	mobile	Android	Firefox	3	3	127
+2026-12-02	mobile	Android	Chrome	61	73	1674
+2026-12-02	mobile	Android	Firefox	5	5	331
 2026-12-02	mobile	Android	Samsung Internet	2	3	78
-2026-12-02	mobile	iOS	Chrome	10	14	280
-2026-12-02	mobile	iOS	Safari	50	52	521
-2026-12-02	mobile	iOS	Safari (in-app)	2	2	0
-2026-12-02	tablet	Android	Chrome	3	3	465
-2026-12-02	tablet	iOS	Safari	1	1	9
+2026-12-02	mobile	iOS	Chrome	9	16	280
+2026-12-02	mobile	iOS	Safari	50	61	675
+2026-12-02	mobile	iOS	Safari (in-app)	4	4	0
+2026-12-02	tablet	Android	Chrome	4	4	489
+2026-12-02	tablet	iOS	Safari	2	2	39
+2026-12-03	desktop	(not set)	(not set)	3	2	1
+2026-12-03	desktop	Chrome OS	Chrome	43	51	3426
+2026-12-03	desktop	Linux	Chrome	251	254	3101
+2026-12-03	desktop	Linux	Firefox	4	4	89
+2026-12-03	desktop	Linux	Opera	1	2	0
+2026-12-03	desktop	Macintosh	Chrome	176	197	7158
+2026-12-03	desktop	Macintosh	Firefox	4	6	353
+2026-12-03	desktop	Macintosh	Mozilla Compatible Agent	3	3	0
+2026-12-03	desktop	Macintosh	Opera	1	1	25
+2026-12-03	desktop	Macintosh	Safari	35	40	3553
+2026-12-03	desktop	Windows	Chrome	27898	27783	38903
+2026-12-03	desktop	Windows	Edge	57	74	7974
+2026-12-03	desktop	Windows	Firefox	10	10	979
+2026-12-03	desktop	Windows	Opera	13	24	1187
+2026-12-03	mobile	Android	Android Webview	4	4	4
+2026-12-03	mobile	Android	Chrome	75	86	2474
+2026-12-03	mobile	iOS	Chrome	4	9	10
+2026-12-03	mobile	iOS	Safari	40	49	417
+2026-12-03	tablet	iOS	Safari (in-app)	2	2	0
+2026-12-04	desktop			1	0	0
+2026-12-04	desktop		(not set)	2	2	0
+2026-12-04	desktop	Chrome OS	Chrome	40	44	6090
+2026-12-04	desktop	Linux	Chrome	181	182	1492
+2026-12-04	desktop	Linux	Firefox	5	6	2678
+2026-12-04	desktop	Linux	Opera	2	3	0
+2026-12-04	desktop	Macintosh	Chrome	227	233	2731
+2026-12-04	desktop	Macintosh	Firefox	1	1	48
+2026-12-04	desktop	Macintosh	Opera	1	1	47
+2026-12-04	desktop	Macintosh	Safari	21	27	1630
+2026-12-04	desktop	Windows	Chrome	30394	30813	57284
+2026-12-04	desktop	Windows	Edge	49	64	5136
+2026-12-04	desktop	Windows	Firefox	14	14	622
+2026-12-04	desktop	Windows	Opera	15	18	470
+2026-12-04	desktop	Windows	YaBrowser	1	1	825
+2026-12-04	mobile	Android	Android Webview	3	3	34
+2026-12-04	mobile	Android	Chrome	50	54	968
+2026-12-04	mobile	Android	Edge	1	1	0
+2026-12-04	mobile	Android	Firefox	2	2	346
+2026-12-04	mobile	Android	Samsung Internet	3	3	50
+2026-12-04	mobile	iOS	Chrome	11	14	40
+2026-12-04	mobile	iOS	Safari	35	38	517
+2026-12-04	mobile	iOS	Safari (in-app)	3	3	0
+2026-12-04	tablet	iOS	Chrome	4	4	111

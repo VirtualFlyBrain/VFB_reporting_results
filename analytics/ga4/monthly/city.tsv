@@ -16204,80 +16204,195 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Vietnam	Tuyen Quang	(not set)	14	14	14	14	19	5	57
 2026-11	Vietnam	Vinh Long	(not set)	93	89	93	93	99	39	336
 2026-11	Vietnam	Vinh Long	Tra Vinh	9	9	9	9	9	5	32
-2026-12	Bangladesh	Chittagong Division	Chattogram	5	5	5	5	15	45	49
-2026-12	Bangladesh	Dhaka Division	Dhaka	9	9	9	9	14	44	49
-2026-12	Brazil	State of Rio de Janeiro	Rio de Janeiro	8	8	8	8	23	21	69
-2026-12	Brazil	State of Sao Paulo	Sao Paulo	17	15	18	17	63	274	152
-2026-12	Canada	Ontario	Toronto	5	5	5	5	36	531	80
-2026-12	Chile	Santiago Metropolitan Region	Santiago	8	8	8	8	40	217	108
-2026-12	China			43	14	44	39	45	239	161
-2026-12	China	(not set)	(not set)	50	8	50	41	32	243	152
-2026-12	China	Beijing	Beijing	17533	16649	17453	17192	20804	19616	73442
-2026-12	China	Guangdong Province	Dongguan	138	0	138	115	69	703	385
-2026-12	China	Guangdong Province	Shenzhen	8	6	8	8	150	1645	262
+2026-12	(not set)	(not set)	(not set)	6	5	5	5	5	3	2130
+2026-12	Argentina	Buenos Aires	Buenos Aires	11	10	20	20	36	18	96
+2026-12	Australia	New South Wales	Sydney	11	11	16	16	132	750	369
+2026-12	Australia	Queensland	Brisbane	9	7	21	18	77	319	211
+2026-12	Azerbaijan	Baku	Baku	5	5	5	5	10	20	42
+2026-12	Bangladesh	Chittagong Division	Chattogram	7	7	7	7	27	57	83
+2026-12	Bangladesh	Dhaka Division	(not set)	5	4	5	5	14	19	43
+2026-12	Bangladesh	Dhaka Division	Dhaka	19	19	19	19	50	144	160
+2026-12	Bangladesh	Mymensingh Division	(not set)	5	5	5	5	20	19	58
+2026-12	Belgium	Flanders	Antwerp	5	4	7	6	89	373	167
+2026-12	Bolivia	La Paz Department	La Paz	5	6	6	6	9	69	33
+2026-12	Brazil	Ceara	Fortaleza	5	4	5	5	4	5	14
+2026-12	Brazil	State of Amazonas	Manaus	5	5	5	5	15	7	41
+2026-12	Brazil	State of Bahia	Salvador	5	3	5	5	12	53	38
+2026-12	Brazil	State of Para	Belem	9	9	9	9	18	12	61
+2026-12	Brazil	State of Parana	Curitiba	9	7	9	9	16	30	58
+2026-12	Brazil	State of Rio Grande do Sul	Porto Alegre	5	5	5	5	5	6	23
+2026-12	Brazil	State of Rio de Janeiro	Rio de Janeiro	14	14	14	14	46	66	140
+2026-12	Brazil	State of Sao Paulo	Sao Bernardo do Campo	5	4	5	5	24	25	65
+2026-12	Brazil	State of Sao Paulo	Sao Paulo	49	45	50	49	160	528	434
+2026-12	Brazil	State of Sao Paulo	Sorocaba	5	5	5	5	5	0	15
+2026-12	Cambodia	Phnom Penh	Phnom Penh	5	5	5	5	14	36	42
+2026-12	Canada	Alberta	Calgary	7	6	8	8	59	298	128
+2026-12	Canada	Ontario	Toronto	6	6	7	7	40	562	92
+2026-12	Chile	Santiago Metropolitan Region	Santiago	16	16	16	16	70	477	196
+2026-12	China			15111	10840	14911	10888	30613	29943	132530
+2026-12	China	(not set)	(not set)	8408	5462	8360	6266	15668	14190	68890
+2026-12	China	Beijing	Beijing	20117	17700	20484	19852	22721	28348	81842
+2026-12	China	Guangdong Province	Dongguan	151	1	151	126	77	765	417
+2026-12	China	Guangdong Province	Guangzhou	5	4	6	5	6	58	28
+2026-12	China	Guangdong Province	Shenzhen	16	13	16	16	158	1652	292
 2026-12	China	Hainan	Haikou	26	0	26	17	9	120	63
-2026-12	China	Hainan	Sanya	17	0	17	15	8	66	34
-2026-12	China	Heilongjiang	Harbin	748	6	749	629	281	3729	1913
+2026-12	China	Hainan	Sanya	20	0	20	18	8	80	37
+2026-12	China	Heilongjiang	Harbin	1627	14	1631	1352	669	8395	4384
 2026-12	China	Henan	Luoyang	9	9	9	9	9	0	27
-2026-12	China	Jiangsu	Nanjing	41	1	41	34	17	183	105
-2026-12	China	Shanghai	Shanghai	10	7	10	10	9	535	57
-2026-12	China	Xinjiang		100	1	100	87	37	454	240
-2026-12	China	Xinjiang	(not set)	100	1	100	88	31	455	258
+2026-12	China	Hunan	Changsha	19	1	19	13	7	108	50
+2026-12	China	Jiangsu	Nanjing	48	1	48	40	18	215	120
+2026-12	China	Jiangsu	Suzhou	47	1	47	38	24	256	151
+2026-12	China	Shandong	Weihai	15706	15439	15904	15609	18868	12228	68532
+2026-12	China	Shanghai	Shanghai	24	20	24	24	96	1811	258
+2026-12	China	Sichuan	Chengdu	6	6	6	6	6	12	28
+2026-12	China	Xinjiang		169	2	168	137	52	1020	444
+2026-12	China	Xinjiang	(not set)	334	4	334	279	112	1693	838
 2026-12	China	Xinjiang	Kashgar Prefecture	15	0	15	15	5	63	35
-2026-12	China	Zhejiang	Hangzhou	359	9	358	313	186	1821	1067
-2026-12	Colombia	Antioquia	Medellin	5	5	5	5	10	1	28
-2026-12	Colombia	Bogota	Bogota	24	23	24	24	50	96	156
-2026-12	Colombia	Valle del Cauca	Cali	10	10	10	10	10	17	34
-2026-12	Finland			7	6	7	7	14	30	62
-2026-12	Finland	(not set)	(not set)	8	8	8	8	11	1	62
-2026-12	Germany	Bavaria	Munich	5	5	7	7	56	177	138
-2026-12	Germany	Hessen	Frankfurt am Main	29	26	29	29	43	32	139
-2026-12	Hong Kong		Hong Kong	8741	6545	8797	6475	23901	14450	84159
-2026-12	Hong Kong	(not set)	Hong Kong	12822	9667	12910	9606	30565	23612	117972
-2026-12	India	Karnataka	Bengaluru	7	6	7	7	32	100	108
-2026-12	Indonesia	East Java	Surabaya	5	5	5	5	15	14	45
-2026-12	Indonesia	Jakarta	Jakarta	5	4	7	7	15	50	54
-2026-12	Iraq	Baghdad Governorate	Baghdad	6	6	6	6	30	29	81
-2026-12	Israel	Jerusalem District	Jerusalem	10	10	10	10	22	16	90
-2026-12	Kazakhstan	Almaty Region	Almaty	5	4	5	5	9	39	39
-2026-12	Malaysia	Federal Territory of Kuala Lumpur	Kuala Lumpur	7	7	7	7	76	120	125
-2026-12	Mexico	Mexico City	Mexico City	8	8	8	8	27	33	81
-2026-12	Morocco	Casablanca-Settat	Casablanca	5	4	5	5	41	73	92
-2026-12	Pakistan	Punjab	Faisalabad	5	5	5	5	14	17	46
-2026-12	Pakistan	Punjab	Lahore	6	6	6	6	26	28	77
-2026-12	Pakistan	Sindh	Karachi	6	6	6	6	25	33	71
-2026-12	Poland	Masovian Voivodeship	Warsaw	5	5	5	5	17	44	51
-2026-12	Singapore			162	155	164	164	247	780	697
-2026-12	Singapore		Singapore	5462	5456	5442	5442	6312	619	18930
-2026-12	Singapore	(not set)	(not set)	254	229	254	254	311	477	859
-2026-12	Singapore	(not set)	Singapore	8439	8366	8348	8348	10301	1876	31191
-2026-12	Tunisia	Tunis Governorate	Tunis	6	5	6	6	15	48	54
-2026-12	Türkiye	Ankara	Ankara	5	5	5	5	119	259	287
-2026-12	Türkiye	Istanbul	Istanbul	12	12	13	12	45	342	153
-2026-12	Ukraine	Kyiv city	Kyiv	5	5	5	5	9	17	26
-2026-12	United Kingdom	England	London	15	12	16	15	291	1291	606
-2026-12	United Kingdom	England	Slough	34	34	34	34	34	0	102
-2026-12	United States			6	6	6	6	16	18	46
-2026-12	United States	California	Los Angeles	9	7	13	13	115	594	231
-2026-12	United States	California	San Diego	7	5	13	12	33	270	89
-2026-12	United States	California	San Jose	9	7	10	9	44	182	113
-2026-12	United States	California	Santa Clara	15	15	15	15	15	0	45
-2026-12	United States	Colorado	(not set)	6	6	6	6	6	5	20
-2026-12	United States	Florida		5	4	6	6	30	66	73
-2026-12	United States	Illinois	Chicago	19	18	22	22	71	226	203
-2026-12	United States	Maryland	Baltimore	5	4	6	6	19	176	53
-2026-12	United States	Michigan	Ann Arbor	5	4	5	5	43	97	100
-2026-12	United States	Nevada	Las Vegas Valley	6	6	6	6	23	156	70
-2026-12	United States	New Jersey	North Bergen	67	67	67	67	67	281	204
-2026-12	United States	New York	New York	25	25	28	27	110	750	288
-2026-12	United States	Oregon	The Dalles	7	7	7	7	20	21	68
-2026-12	United States	Pennsylvania	Philadelphia	5	4	6	6	18	43	191
-2026-12	United States	Rhode Island	Providence	5	4	7	4	294	2162	513
-2026-12	United States	Texas	(not set)	6	6	6	6	6	55	24
-2026-12	United States	Virginia	Ashburn	17	18	17	17	21	26	78
-2026-12	United States	Virginia	Boydton	136	136	136	136	1014	941	2557
-2026-12	United States	Washington	Moses Lake	171	171	171	171	1183	1623	3019
-2026-12	United States	Washington	Seattle	6	6	7	7	21	306	61
-2026-12	Venezuela	Capital District	Caracas	5	5	5	5	24	23	65
-2026-12	Vietnam	Ha Noi	Hanoi	7	7	7	7	44	86	100
-2026-12	Vietnam	Ho Chi Minh	Ho Chi Minh City	18	18	18	18	72	72	190
+2026-12	China	Zhejiang	Hangzhou	405	10	405	357	207	2036	1189
+2026-12	China	Zhejiang	Ningbo	390	1	391	319	191	2047	1150
+2026-12	Colombia	Antioquia	Medellin	13	13	13	13	38	38	109
+2026-12	Colombia	Atlantico	Barranquilla	8	8	8	8	18	16	58
+2026-12	Colombia	Bogota	Bogota	55	52	56	56	146	185	427
+2026-12	Colombia	Cundinamarca	Soacha	7	7	7	7	26	24	78
+2026-12	Colombia	Valle del Cauca	Cali	20	20	20	20	33	37	105
+2026-12	Ecuador	El Oro	Machala	5	5	5	5	14	10	39
+2026-12	Ecuador	Guayas	Guayaquil	19	19	19	19	74	112	232
+2026-12	Ecuador	Manabi	Portoviejo	5	5	5	5	14	10	44
+2026-12	Ecuador	Pichincha	Quito	21	19	21	20	125	125	249
+2026-12	Estonia	Harju County	Tallinn	5	5	5	5	13	87	49
+2026-12	Finland			6	6	6	6	6	0	48
+2026-12	Finland	(not set)	(not set)	22	21	22	22	32	32	179
+2026-12	France	(not set)	(not set)	5	5	7	5	139	367	235
+2026-12	France	Ile-de-France	Paris	7	4	15	12	189	634	344
+2026-12	Germany	(not set)	(not set)	5	5	8	8	58	173	140
+2026-12	Germany	Bavaria	Munich	6	6	9	8	58	211	146
+2026-12	Germany	Berlin	Berlin	6	6	7	6	31	95	92
+2026-12	Germany	Hessen	Frankfurt am Main	40	38	41	41	77	110	220
+2026-12	Hong Kong			5	5	5	5	9	6	28
+2026-12	Hong Kong		Hong Kong	10	10	10	10	10	3	31
+2026-12	Hong Kong	(not set)	Hong Kong	24620	17984	24313	18465	60237	42606	225307
+2026-12	Hungary	Budapest	Budapest	5	4	5	5	8	115	23
+2026-12	India	Karnataka	Bengaluru	11	10	11	11	57	270	171
+2026-12	India	Maharashtra	Mumbai	5	5	6	6	14	117	49
+2026-12	India	Telangana	Hyderabad	5	3	5	5	14	62	42
+2026-12	India	West Bengal	Kolkata	5	5	7	7	12	362	46
+2026-12	Indonesia	Banten	Tangerang	6	6	6	6	73	166	150
+2026-12	Indonesia	East Java	Surabaya	10	9	10	10	29	36	86
+2026-12	Indonesia	Jakarta	Jakarta	28	26	30	30	70	182	224
+2026-12	Indonesia	Special Region of Yogyakarta	Banguntapan	6	6	6	6	6	0	18
+2026-12	Indonesia	West Java	Bandung	6	5	7	7	49	64	99
+2026-12	Iraq	Baghdad Governorate	Baghdad	13	13	13	13	60	88	181
+2026-12	Israel	Jerusalem District	Jerusalem	11	11	11	11	23	16	94
+2026-12	Israel	Tel Aviv District	Tel Aviv-Yafo	10	10	10	10	67	211	244
+2026-12	Japan	Tokyo	Suginami City	5	4	5	5	9	3	25
+2026-12	Jordan	Amman Governorate	Amman	5	5	5	5	20	51	60
+2026-12	Kazakhstan	Almaty Region	Almaty	11	9	13	13	69	76	160
+2026-12	Kenya	Nairobi County	Nairobi	8	6	9	9	61	319	157
+2026-12	Lithuania	Vilnius County	Vilnius	5	4	5	5	14	8	39
+2026-12	Malaysia	Federal Territory of Kuala Lumpur	Kuala Lumpur	21	21	21	21	137	286	301
+2026-12	Malaysia	Selangor	Shah Alam	6	6	6	6	16	16	46
+2026-12	Mexico	Guanajuato	Leon	8	8	8	8	28	26	77
+2026-12	Mexico	Mexico City	Mexico City	13	13	14	14	38	87	123
+2026-12	Morocco	Casablanca-Settat	Casablanca	11	9	11	10	66	102	169
+2026-12	Morocco	Marrakesh-Safi	Marrakesh	5	3	5	5	21	36	65
+2026-12	Netherlands	North Holland	Amsterdam	5	5	6	6	6	18	20
+2026-12	Nigeria	Lagos	Lagos	10	9	10	10	25	97	100
+2026-12	Oman	Muscat Governorate	Muscat	6	4	6	6	9	9	34
+2026-12	Pakistan	Punjab	Faisalabad	10	10	11	10	29	42	93
+2026-12	Pakistan	Punjab	Lahore	14	14	14	14	50	171	158
+2026-12	Pakistan	Sindh	Karachi	9	9	9	9	43	49	121
+2026-12	Peru	Lima Province	(not set)	10	9	10	10	122	294	241
+2026-12	Philippines	Metro Manila	Paranaque	5	5	5	5	5	0	15
+2026-12	Poland	Masovian Voivodeship	Warsaw	8	8	9	8	45	247	114
+2026-12	Portugal	Lisbon	Lisbon	7	6	8	7	201	332	600
+2026-12	Romania	(not set)	(not set)	5	5	5	5	5	24	20
+2026-12	Romania	Bucharest	Bucharest	5	5	5	5	337	1085	561
+2026-12	Russia	Moscow	Moscow	9	8	20	18	338	1238	646
+2026-12	Saudi Arabia	Makkah Province	Jeddah	5	5	5	5	20	24	55
+2026-12	Saudi Arabia	Riyadh Province	Riyadh	6	6	6	6	33	66	89
+2026-12	Singapore			7	7	7	7	13	14	44
+2026-12	Singapore		Singapore	6314	6240	6294	6294	6748	570	20334
+2026-12	Singapore	(not set)	(not set)	485	454	489	489	710	1681	1948
+2026-12	Singapore	(not set)	Singapore	26204	25975	25669	25669	29196	3059	88064
+2026-12	South Africa	Gauteng	Pretoria	6	6	6	6	20	21	60
+2026-12	South Africa	Western Cape	Cape Town	7	7	7	7	27	39	89
+2026-12	South Korea	(not set)	(not set)	5	5	5	5	5	2	31
+2026-12	Thailand	Bangkok	Bangkok	15	15	17	17	61	598	201
+2026-12	Tunisia	Tunis Governorate	Tunis	7	6	7	7	21	55	71
+2026-12	Türkiye	Ankara	Ankara	7	7	7	7	145	677	341
+2026-12	Türkiye	Istanbul	Istanbul	25	24	27	26	182	660	470
+2026-12	Ukraine	Kyiv city	Kyiv	12	11	12	12	20	53	62
+2026-12	United Arab Emirates	Abu Dhabi	Abu Dhabi	10	10	10	10	57	53	146
+2026-12	United Arab Emirates	Dubai	Dubai	9	8	10	10	43	71	113
+2026-12	United Kingdom			9	7	9	9	27	21	76
+2026-12	United Kingdom	England	(not set)	10	10	10	10	58	371	284
+2026-12	United Kingdom	England	Cambridge	5	1	10	9	27	7	182
+2026-12	United Kingdom	England	London	33	27	34	33	407	1647	888
+2026-12	United Kingdom	England	Slough	49	49	48	48	49	0	147
+2026-12	United Kingdom	Scotland	(not set)	7	1	14	11	192	1541	479
+2026-12	United Kingdom	Scotland	Edinburgh	5	2	7	6	23	138	68
+2026-12	United States			18	18	18	18	53	51	148
+2026-12	United States	(not set)	(not set)	21	20	24	24	57	64	172
+2026-12	United States	Arizona	Phoenix	6	6	6	6	7	124	25
+2026-12	United States	California		5	4	5	5	10	17	29
+2026-12	United States	California	(not set)	7	7	10	8	29	103	95
+2026-12	United States	California	Los Angeles	28	25	38	36	534	2183	1027
+2026-12	United States	California	San Diego	10	7	26	24	57	286	152
+2026-12	United States	California	San Francisco	6	5	9	9	95	802	216
+2026-12	United States	California	San Jose	15	12	19	17	56	241	160
+2026-12	United States	California	Santa Clara	42	42	42	42	90	180	288
+2026-12	United States	Colorado		184	183	184	183	1222	1672	3197
+2026-12	United States	Colorado	(not set)	14	14	14	14	19	6	59
+2026-12	United States	District of Columbia	Washington	6	6	7	6	15	14	49
+2026-12	United States	Florida		9	7	10	10	56	456	152
+2026-12	United States	Florida	(not set)	8	6	9	9	44	118	116
+2026-12	United States	Florida	Miami	9	8	10	10	38	170	105
+2026-12	United States	Florida	Orlando	7	7	8	7	37	148	98
+2026-12	United States	Georgia	Atlanta	18	17	20	20	182	644	404
+2026-12	United States	Illinois	Chicago	40	40	46	45	228	528	576
+2026-12	United States	Indiana	Indianapolis	6	6	7	6	29	127	88
+2026-12	United States	Kansas	Wichita	8	8	8	8	13	8	43
+2026-12	United States	Maryland	Baltimore	8	7	10	10	65	277	145
+2026-12	United States	Massachusetts	Boston	10	10	11	10	45	1243	125
+2026-12	United States	Michigan	Ann Arbor	8	8	16	13	285	3757	652
+2026-12	United States	Michigan	Detroit	5	5	5	5	18	73	61
+2026-12	United States	Missouri	Kansas City	7	6	9	8	53	268	142
+2026-12	United States	Nevada	Las Vegas Valley	10	9	11	10	69	332	177
+2026-12	United States	New Jersey	Newark	6	5	6	6	21	63	55
+2026-12	United States	New Jersey	North Bergen	103	103	103	103	103	324	321
+2026-12	United States	New Mexico	Albuquerque	5	5	8	8	26	118	84
+2026-12	United States	New York	New York	67	63	70	69	244	1036	656
+2026-12	United States	North Carolina	Charlotte	11	10	11	11	54	274	146
+2026-12	United States	Ohio	Hamilton	5	5	5	5	11	8	34
+2026-12	United States	Oregon	Boardman	5	5	5	5	5	14	34
+2026-12	United States	Oregon	The Dalles	24	24	24	24	63	117	224
+2026-12	United States	Pennsylvania	(not set)	5	5	5	5	10	1	28
+2026-12	United States	Pennsylvania	Philadelphia	12	11	13	13	34	75	240
+2026-12	United States	Pennsylvania	Pittsburgh	5	5	5	5	19	13	52
+2026-12	United States	Rhode Island	Providence	7	6	9	6	297	2218	531
+2026-12	United States	Tennessee	Nashville	6	3	9	7	88	117	172
+2026-12	United States	Texas		5	4	5	5	10	27	32
+2026-12	United States	Texas	(not set)	11	10	11	11	44	133	118
+2026-12	United States	Texas	Austin	10	10	10	10	62	283	160
+2026-12	United States	Texas	Dallas	12	12	13	12	34	166	114
+2026-12	United States	Texas	El Paso	8	8	8	8	24	71	68
+2026-12	United States	Texas	Houston	19	18	21	20	66	97	190
+2026-12	United States	Texas	San Antonio	11	11	11	11	45	74	130
+2026-12	United States	Virginia	(not set)	5	5	6	5	45	36	94
+2026-12	United States	Virginia	Ashburn	40	43	41	41	50	107	175
+2026-12	United States	Virginia	Boydton	272	272	271	271	2058	2078	5286
+2026-12	United States	Washington	Moses Lake	172	172	172	172	1184	1623	3022
+2026-12	United States	Washington	Seattle	9	9	10	10	25	352	75
+2026-12	United States	Wisconsin	Milwaukee	5	5	5	5	17	24	51
+2026-12	Uzbekistan	(not set)	Samarkand	6	6	6	6	21	22	67
+2026-12	Venezuela	Capital District	Caracas	10	10	10	10	34	40	105
+2026-12	Venezuela	Lara	Barquisimeto	8	8	8	8	13	5	37
+2026-12	Venezuela	Zulia	Maracaibo	5	5	5	5	15	19	43
+2026-12	Vietnam	Da Nang	Da Nang	7	7	7	7	28	37	85
+2026-12	Vietnam	Dong Nai City	(not set)	7	7	7	7	26	21	74
+2026-12	Vietnam	Ha Noi	Hanoi	34	34	35	35	115	162	312
+2026-12	Vietnam	Hai Phong	Haiphong	8	8	8	8	11	29	37
+2026-12	Vietnam	Ho Chi Minh	Ho Chi Minh City	37	37	37	37	116	98	318
+2026-12	Vietnam	Hung Yen	(not set)	5	5	5	5	25	27	68
+2026-12	Vietnam	Lam Dong	(not set)	6	6	6	6	21	11	57
+2026-12	Vietnam	Ninh Binh	(not set)	6	6	6	6	25	32	74
