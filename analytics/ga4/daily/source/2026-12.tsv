@@ -62,21 +62,21 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-03	wenxin.baidu.com	referral	1	1	225
 2026-12-03	yahoo	organic	1	1	15
 2026-12-03	yvbdun.aitianhu2.top	(not set)	1	1	0
-2026-12-04	(direct)	(none)	26756	26756	41207
-2026-12-04	(not set)	(not set)	4600	5	10677
-2026-12-04	(other)	(other)	1	0	1
-2026-12-04	aocr.org	referral	153	153	925
-2026-12-04	bing	organic	38	34	1657
-2026-12-04	chatgpt.com	(none)	2	2	308
-2026-12-04	chatgpt.com	ai-assistant	7	7	617
+2026-12-04	(direct)	(none)	29464	29464	47997
+2026-12-04	(not set)	(not set)	4333	0	10384
+2026-12-04	aocr.org	referral	155	155	932
+2026-12-04	bing	organic	42	38	1721
+2026-12-04	chatgpt.com	(none)	1	1	90
+2026-12-04	chatgpt.com	ai-assistant	7	7	1013
 2026-12-04	coccoc.com	referral	1	1	29
 2026-12-04	duckduckgo	organic	3	2	13
 2026-12-04	flybase.org	referral	4	4	38
 2026-12-04	gemini.google.com	ai-assistant	4	4	86
 2026-12-04	github.com	referral	3	3	158
-2026-12-04	google	organic	314	294	24711
+2026-12-04	google	organic	343	322	25946
 2026-12-04	link.zhihu.com	referral	1	1	13
 2026-12-04	localhost:8080	referral	1	1	9
+2026-12-04	m.facebook.com	referral	1	1	3
 2026-12-04	nature.com	referral	1	1	0
 2026-12-04	qianwen.com	referral	1	1	527
 2026-12-04	registry.identifiers.org	referral	1	0	0
@@ -85,7 +85,26 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-04	thetransmitter.org	referral	2	2	25
 2026-12-04	wenxin.baidu.com	referral	1	0	0
 2026-12-04	word-edit.officeapps.live.com	referral	1	1	0
-2026-12-04	www-virtualflybrain-org.translate.goog	referral	1	1	0
+2026-12-04	www-virtualflybrain-org.translate.goog	referral	1	1	16
+2026-12-04	yahoo	organic	1	1	107
 2026-12-04	yandex.ru	referral	1	1	58
 2026-12-04	yao-lab.com	referral	1	1	30
 2026-12-04	youtube.com	referral	2	2	25
+2026-12-05	(direct)	(none)	27347	27347	46331
+2026-12-05	(not set)	(not set)	3527	1	8075
+2026-12-05	(other)	(other)	1	0	0
+2026-12-05	academic.oup.com	referral	1	1	303
+2026-12-05	aocr.org	referral	187	187	822
+2026-12-05	bing	organic	29	27	1342
+2026-12-05	chatgpt.com	(none)	3	3	1031
+2026-12-05	chatgpt.com	ai-assistant	11	10	383
+2026-12-05	chatgpt.com\		2	2	118
+2026-12-05	chatgpt.com\	(none)	1	1	1574
+2026-12-05	codex.flywire.ai	referral	1	1	0
+2026-12-05	ecosia.org	organic	2	2	0
+2026-12-05	google	organic	245	237	11428
+2026-12-05	m.facebook.com	referral	1	1	0
+2026-12-05	splitgal4.janelia.org	referral	1	1	0
+2026-12-05	ya.ru	referral	1	1	0
+2026-12-05	yahoo	organic	1	1	2
+2026-12-05	yandex.ru	referral	1	1	22
