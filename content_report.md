@@ -1,9 +1,9 @@
 
-VFB Content Report 2026-12-06
+VFB Content Report 2026-12-07
 =============================
 
 
-Report of content found at ``http://pdb.virtualflybrain.org`` on ``Sun, 06 Dec 2026 00:20:49``
+Report of content found at ``http://pdb.virtualflybrain.org`` on ``Mon, 07 Dec 2026 00:20:11``
 
 ***``Ontology Content``***
 
@@ -28,7 +28,7 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Sun, 06 Dec 2
 ***``Image Content``***
 *``(excludes hemibrain v1.0.1)``*
 
-**1071005** total images from **192** datasets
+**1071047** total images from **193** datasets
 **633776** single neuron images of **14262** cell types
 **200159** images of expression patterns of **55218** drivers
 **159210** images of expression patterns of **38921** split combinations
@@ -36,17 +36,17 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Sun, 06 Dec 2
 
 ***``Expression Annotations``***
 
-**120278** annotations recording **4197** types of anatomical structure that **18081** specific driver lines are expressed in.
-**103280** annotations recording **3074** parts of the nervous system that **15357** specific driver lines are expressed in.
-**19446** annotations recording **2114** types of neuron that **5559** specific driver lines are expressed in.
-**6745** annotations recording **788** types of neuron that **1921** specific split combinations are expressed in.
+**120282** annotations recording **4197** types of anatomical structure that **18085** specific driver lines are expressed in.
+**103290** annotations recording **3074** parts of the nervous system that **15357** specific driver lines are expressed in.
+**19456** annotations recording **2114** types of neuron that **5559** specific driver lines are expressed in.
+**6755** annotations recording **789** types of neuron that **1921** specific split combinations are expressed in.
 
 ***``Connectivity``***
 
 |Neuron|Number of Neurons|Input/Output Entity|Number of Entities|Connections|
 | :--- | :--- | :--- | :--- | :--- |
 |Any neuron (individuals)|574286|Any neuron (individuals)|574286|38150765|
-|Any neuron (individuals)|550136|Region (individuals)|938|6048022|
+|Any neuron (individuals)|567478|Region (individuals)|980|6232299|
 |Any neuron (classes)|325|Muscle (classes)|228|249|
 |Any neuron (classes)|824|Sense organ (classes)|434|535|
 
@@ -72,7 +72,7 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Sun, 06 Dec 2
 |Template Name|Datasets|Images|Single Neurons|EM Neurons|Full Expression Patterns|Split Expression Patterns|Partial Expression Patterns|Painted domains|
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 |JRC2018Unisex|144|819897|532947|359277|117608|87585|168368|780|
-|JRC2018UnisexVNC|104|236818|95011|72829|78454|70765|61102|291|
+|JRC2018UnisexVNC|105|236860|95011|72829|78454|70765|61102|333|
 |L1 larval CNS ssTEM - Cardona/Janelia|28|5458|5430|5019|0|0|0|27|
 |adult brain template JFRC2|21|41939|16419|0|25271|600|0|58|
 |adult VNS template - Court2018|9|3194|1|0|3171|480|0|21|
