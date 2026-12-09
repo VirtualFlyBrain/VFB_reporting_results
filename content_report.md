@@ -1,9 +1,9 @@
 
-VFB Content Report 2026-12-08
+VFB Content Report 2026-12-09
 =============================
 
 
-Report of content found at ``http://pdb.virtualflybrain.org`` on ``Tue, 08 Dec 2026 00:23:19``
+Report of content found at ``http://pdb.virtualflybrain.org`` on ``Wed, 09 Dec 2026 00:20:39``
 
 ***``Ontology Content``***
 

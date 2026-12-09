@@ -119,19 +119,18 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-06	search.brave.com	referral	1	1	4
 2026-12-06	splitgal4.janelia.org	referral	2	2	104
 2026-12-06	temca2data.org	referral	1	1	58
-2026-12-07	(direct)	(none)	21500	21495	42599
-2026-12-07	(not set)	(not set)	6828	2	14257
-2026-12-07	bing	organic	42	38	3014
-2026-12-07	chatgpt.com	(none)	2	2	159
-2026-12-07	chatgpt.com	ai-assistant	20	20	1095
+2026-12-07	(direct)	(none)	23263	23263	48435
+2026-12-07	(not set)	(not set)	6262	0	12878
+2026-12-07	bing	organic	44	40	3156
+2026-12-07	chatgpt.com	ai-assistant	21	21	1266
 2026-12-07	cn.bing.com	referral	1	0	0
 2026-12-07	codex.flywire.ai	referral	2	2	265
 2026-12-07	duckduckgo	organic	1	1	83
 2026-12-07	ecosia.org	organic	6	4	303
 2026-12-07	flybase.org	referral	3	3	0
 2026-12-07	github.com	referral	1	1	89
-2026-12-07	google	organic	361	343	20413
-2026-12-07	linkedin.com	referral	1	1	0
+2026-12-07	google	organic	382	363	21094
+2026-12-07	linkedin.com	referral	2	2	6
 2026-12-07	qwantjunior.com	referral	1	1	20
 2026-12-07	search.brave.com	referral	2	2	13
 2026-12-07	splitgal4.janelia.org	referral	2	2	12
@@ -139,4 +138,24 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-07	thetransmitter.org	referral	1	1	0
 2026-12-07	ukc-word-edit.officeapps.live.com	referral	1	1	0
 2026-12-07	vn.search.yahoo.com	referral	2	2	69
-2026-12-07	yahoo	organic	2	2	83
+2026-12-07	yahoo	organic	3	3	111
+2026-12-08	(direct)	(none)	14133	14133	28838
+2026-12-08	(not set)	(not set)	3278	7	6622
+2026-12-08	aocr.org	referral	27	27	157
+2026-12-08	bing	organic	31	30	2506
+2026-12-08	cats.iku.edu.tr	referral	1	1	0
+2026-12-08	chatgpt.com	ai-assistant	7	4	9
+2026-12-08	classroom.google.com	referral	1	1	6
+2026-12-08	claude.ai	ai-assistant	1	1	20
+2026-12-08	de.search.yahoo.com	referral	1	1	44
+2026-12-08	duckduckgo	organic	2	2	75
+2026-12-08	en.wikipedia.org	referral	1	0	3
+2026-12-08	google	organic	312	299	12755
+2026-12-08	linkedin.com	referral	1	1	16
+2026-12-08	m.youtube.com	referral	1	1	25
+2026-12-08	nature.com	referral	1	1	34
+2026-12-08	splitgal4.janelia.org	referral	2	2	39
+2026-12-08	statics.gov.teams.microsoft.us	referral	1	1	11
+2026-12-08	ukc-word-edit.officeapps.live.com	referral	1	1	0
+2026-12-08	yahoo	organic	2	2	53
+2026-12-08	yandex.kz	referral	1	1	3
