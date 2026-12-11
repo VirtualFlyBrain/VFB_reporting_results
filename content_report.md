@@ -1,9 +1,9 @@
 
-VFB Content Report 2026-12-10
+VFB Content Report 2026-12-11
 =============================
 
 
-Report of content found at ``http://pdb.virtualflybrain.org`` on ``Thu, 10 Dec 2026 00:21:26``
+Report of content found at ``http://pdb.virtualflybrain.org`` on ``Fri, 11 Dec 2026 00:22:05``
 
 ***``Ontology Content``***
 
@@ -28,18 +28,18 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Thu, 10 Dec 2
 ***``Image Content``***
 *``(excludes hemibrain v1.0.1)``*
 
-**1071047** total images from **193** datasets
+**1071997** total images from **193** datasets
 **633776** single neuron images of **14262** cell types
-**200159** images of expression patterns of **55218** drivers
-**159210** images of expression patterns of **38921** split combinations
-**233015** images of expression pattern fragments of **14134** drivers
+**201056** images of expression patterns of **55218** drivers
+**160107** images of expression patterns of **38921** split combinations
+**233068** images of expression pattern fragments of **14137** drivers
 
 ***``Expression Annotations``***
 
-**120282** annotations recording **4197** types of anatomical structure that **18085** specific driver lines are expressed in.
-**103290** annotations recording **3074** parts of the nervous system that **15357** specific driver lines are expressed in.
-**19456** annotations recording **2114** types of neuron that **5559** specific driver lines are expressed in.
-**6755** annotations recording **789** types of neuron that **1921** specific split combinations are expressed in.
+**120279** annotations recording **4197** types of anatomical structure that **18085** specific driver lines are expressed in.
+**103280** annotations recording **3074** parts of the nervous system that **15357** specific driver lines are expressed in.
+**19446** annotations recording **2114** types of neuron that **5559** specific driver lines are expressed in.
+**6745** annotations recording **788** types of neuron that **1921** specific split combinations are expressed in.
 
 ***``Connectivity``***
 
@@ -71,8 +71,8 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Thu, 10 Dec 2
 
 |Template Name|Datasets|Images|Single Neurons|EM Neurons|Full Expression Patterns|Split Expression Patterns|Partial Expression Patterns|Painted domains|
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-|JRC2018Unisex|144|819897|532947|359277|117608|87585|168368|780|
-|JRC2018UnisexVNC|105|236860|95011|72829|78454|70765|61102|333|
+|JRC2018Unisex|144|820282|532947|359277|117943|87920|168418|780|
+|JRC2018UnisexVNC|105|237425|95011|72829|79016|71327|61105|333|
 |L1 larval CNS ssTEM - Cardona/Janelia|28|5458|5430|5019|0|0|0|27|
 |adult brain template JFRC2|21|41939|16419|0|25271|600|0|58|
 |adult VNS template - Court2018|9|3194|1|0|3171|480|0|21|
@@ -86,8 +86,8 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Thu, 10 Dec 2
 
 ***``scRNAseq Data``***
 
-**2210** clusters from **18** datasets
-**477** distinct anatomy (FBbt) annotations on clusters
-**15521** distinct genes expressed across all clusters
+**2799** clusters from **21** datasets
+**509** distinct anatomy (FBbt) annotations on clusters
+**15549** distinct genes expressed across all clusters
 
 See the [scRNAseq dataset report](scRNAseq_DataSets.tsv) for per-dataset cluster and gene counts.

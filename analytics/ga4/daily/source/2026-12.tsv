@@ -160,10 +160,10 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-08	ukc-word-edit.officeapps.live.com	referral	1	1	0
 2026-12-08	yahoo	organic	3	3	57
 2026-12-08	yandex.kz	referral	1	1	3
-2026-12-09	(direct)	(none)	14479	14462	40978
-2026-12-09	(not set)	(not set)	3480	19	7283
+2026-12-09	(direct)	(none)	15887	15887	45744
+2026-12-09	(not set)	(not set)	3029	0	6341
 2026-12-09	aocr.org	referral	3	3	18
-2026-12-09	bing	organic	39	37	3800
+2026-12-09	bing	organic	46	44	4235
 2026-12-09	chatgpt.com	ai-assistant	15	12	2106
 2026-12-09	cn.bing.com	referral	1	1	0
 2026-12-09	duckduckgo	organic	8	8	403
@@ -172,15 +172,35 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-09	flylight-raw.janelia.org	referral	2	2	2
 2026-12-09	gemini.google.com	ai-assistant	2	1	380
 2026-12-09	github.com	referral	3	3	117
-2026-12-09	google	organic	603	582	26253
+2026-12-09	google	organic	700	680	30537
 2026-12-09	ingowald.blog	referral	1	1	0
-2026-12-09	l.instagram.com	referral	3	3	0
-2026-12-09	m.facebook.com	referral	1	1	0
+2026-12-09	l.instagram.com	referral	4	4	0
+2026-12-09	m.facebook.com	referral	2	2	0
 2026-12-09	noai.duckduckgo.com	referral	2	2	17
-2026-12-09	perplexity		1	1	6
+2026-12-09	perplexity	(not set)	1	1	6
 2026-12-09	ph.search.yahoo.com	referral	1	1	110
 2026-12-09	search.brave.com	referral	2	2	28
 2026-12-09	serbenfiquista.com	referral	4	4	147
 2026-12-09	splitgal4.janelia.org	referral	3	2	293
 2026-12-09	uk.search.yahoo.com	referral	1	1	88
-2026-12-09	yahoo	organic	1	1	8
+2026-12-09	yahoo	organic	2	2	102
+2026-12-10	(direct)	(none)	17087	17065	40911
+2026-12-10	(not set)	(not set)	3937	7	7884
+2026-12-10	bing	organic	61	59	3861
+2026-12-10	chatgpt.com	(none)	1	1	320
+2026-12-10	chatgpt.com	ai-assistant	5	5	261
+2026-12-10	cl.search.yahoo.com	referral	1	1	99
+2026-12-10	cn.bing.com	referral	6	6	455
+2026-12-10	codex.flywire.ai	referral	1	1	13
+2026-12-10	duckduckgo	organic	7	7	274
+2026-12-10	flybase.org	referral	1	1	1910
+2026-12-10	flylight-raw.janelia.org	referral	1	1	1
+2026-12-10	gemini.google.com	ai-assistant	4	3	114
+2026-12-10	github.com	referral	1	1	15
+2026-12-10	google	organic	761	735	35050
+2026-12-10	m.facebook.com	referral	3	3	0
+2026-12-10	sciencedirect.com	referral	2	2	502
+2026-12-10	serbenfiquista.com	referral	1	1	21
+2026-12-10	ukc-word-edit.officeapps.live.com	referral	2	1	5
+2026-12-10	yahoo	organic	2	2	211
+2026-12-10	yandex.ru	referral	1	1	46
