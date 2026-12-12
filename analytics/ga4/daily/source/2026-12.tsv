@@ -184,11 +184,10 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-09	splitgal4.janelia.org	referral	3	2	293
 2026-12-09	uk.search.yahoo.com	referral	1	1	88
 2026-12-09	yahoo	organic	2	2	102
-2026-12-10	(direct)	(none)	17087	17065	40911
-2026-12-10	(not set)	(not set)	3937	7	7884
-2026-12-10	bing	organic	61	59	3861
-2026-12-10	chatgpt.com	(none)	1	1	320
-2026-12-10	chatgpt.com	ai-assistant	5	5	261
+2026-12-10	(direct)	(none)	18934	18934	45161
+2026-12-10	(not set)	(not set)	3580	0	7320
+2026-12-10	bing	organic	67	65	4568
+2026-12-10	chatgpt.com	ai-assistant	6	5	666
 2026-12-10	cl.search.yahoo.com	referral	1	1	99
 2026-12-10	cn.bing.com	referral	6	6	455
 2026-12-10	codex.flywire.ai	referral	1	1	13
@@ -197,10 +196,31 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-10	flylight-raw.janelia.org	referral	1	1	1
 2026-12-10	gemini.google.com	ai-assistant	4	3	114
 2026-12-10	github.com	referral	1	1	15
-2026-12-10	google	organic	761	735	35050
+2026-12-10	google	organic	819	790	37241
 2026-12-10	m.facebook.com	referral	3	3	0
 2026-12-10	sciencedirect.com	referral	2	2	502
 2026-12-10	serbenfiquista.com	referral	1	1	21
 2026-12-10	ukc-word-edit.officeapps.live.com	referral	2	1	5
-2026-12-10	yahoo	organic	2	2	211
+2026-12-10	yahoo	organic	3	3	260
 2026-12-10	yandex.ru	referral	1	1	46
+2026-12-11	(direct)	(none)	15148	15146	29643
+2026-12-11	(not set)	(not set)	3057	18	8221
+2026-12-11	at.search.yahoo.com	referral	1	1	0
+2026-12-11	bing	organic	43	42	4394
+2026-12-11	cell.com	referral	1	1	42
+2026-12-11	chatgpt.com	ai-assistant	12	11	632
+2026-12-11	cn.bing.com	referral	1	0	0
+2026-12-11	codex.flywire.ai	referral	1	1	5
+2026-12-11	duckduckgo	organic	4	4	109
+2026-12-11	ecosia.org	organic	4	3	510
+2026-12-11	flylight-raw.janelia.org	referral	2	1	10
+2026-12-11	google	organic	549	525	29179
+2026-12-11	habr.com	referral	1	1	0
+2026-12-11	science.org	referral	1	1	134
+2026-12-11	sciencedirect.com	referral	1	1	4
+2026-12-11	search.brave.com	referral	1	1	37
+2026-12-11	splitgal4.janelia.org	referral	1	1	17
+2026-12-11	uk.search.yahoo.com	referral	1	0	0
+2026-12-11	ukc-word-edit.officeapps.live.com	referral	1	1	66
+2026-12-11	vgclaude-fly-brain-sim.static.hf.space	referral	1	1	599
+2026-12-11	yahoo	organic	1	1	133
