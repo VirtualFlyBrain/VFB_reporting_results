@@ -203,10 +203,10 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-10	ukc-word-edit.officeapps.live.com	referral	2	1	5
 2026-12-10	yahoo	organic	3	3	260
 2026-12-10	yandex.ru	referral	1	1	46
-2026-12-11	(direct)	(none)	15148	15146	29643
-2026-12-11	(not set)	(not set)	3057	18	8221
+2026-12-11	(direct)	(none)	16162	16146	32290
+2026-12-11	(not set)	(not set)	2847	0	7644
 2026-12-11	at.search.yahoo.com	referral	1	1	0
-2026-12-11	bing	organic	43	42	4394
+2026-12-11	bing	organic	48	46	4715
 2026-12-11	cell.com	referral	1	1	42
 2026-12-11	chatgpt.com	ai-assistant	12	11	632
 2026-12-11	cn.bing.com	referral	1	0	0
@@ -214,13 +214,31 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-11	duckduckgo	organic	4	4	109
 2026-12-11	ecosia.org	organic	4	3	510
 2026-12-11	flylight-raw.janelia.org	referral	2	1	10
-2026-12-11	google	organic	549	525	29179
+2026-12-11	google	organic	614	588	30156
 2026-12-11	habr.com	referral	1	1	0
+2026-12-11	hk.search.yahoo.com	referral	1	1	6
 2026-12-11	science.org	referral	1	1	134
 2026-12-11	sciencedirect.com	referral	1	1	4
-2026-12-11	search.brave.com	referral	1	1	37
+2026-12-11	search.brave.com	referral	2	2	37
 2026-12-11	splitgal4.janelia.org	referral	1	1	17
 2026-12-11	uk.search.yahoo.com	referral	1	0	0
 2026-12-11	ukc-word-edit.officeapps.live.com	referral	1	1	66
 2026-12-11	vgclaude-fly-brain-sim.static.hf.space	referral	1	1	599
 2026-12-11	yahoo	organic	1	1	133
+2026-12-12	(direct)	(none)	13717	13717	26526
+2026-12-12	(not set)	(not set)	2395	6	5439
+2026-12-12	bing	organic	26	25	1905
+2026-12-12	ca.search.yahoo.com	referral	1	1	1
+2026-12-12	chatgpt.com	(none)	1	1	7
+2026-12-12	chatgpt.com	ai-assistant	7	7	179
+2026-12-12	cn.bing.com	referral	2	2	646
+2026-12-12	duckduckgo	organic	9	9	214
+2026-12-12	ecosia.org	organic	1	1	10
+2026-12-12	en.wikipedia.org	referral	1	1	74
+2026-12-12	facebook.com	referral	1	1	2
+2026-12-12	flylight-raw.janelia.org	referral	1	1	92
+2026-12-12	frontiersin.org	referral	1	1	51
+2026-12-12	google	organic	380	368	15522
+2026-12-12	pl.search.yahoo.com	referral	1	1	108
+2026-12-12	uk.search.yahoo.com	referral	1	1	8
+2026-12-12	yahoo	organic	4	4	203
