@@ -16204,674 +16204,835 @@ month	country	region	city	activeUsers	newUsers	sessions	engagedSessions	screenPa
 2026-11	Vietnam	Tuyen Quang	(not set)	14	14	14	14	19	5	57
 2026-11	Vietnam	Vinh Long	(not set)	93	89	93	93	99	39	336
 2026-11	Vietnam	Vinh Long	Tra Vinh	9	9	9	9	9	5	32
-2026-12	(not set)	(not set)	(not set)	25	24	24	24	24	23	3073
+2026-12	(not set)	(not set)	(not set)	27	26	26	26	26	23	3162
 2026-12	Albania	(not set)	Tirana	15	14	15	15	98	215	228
 2026-12	Albania	Durres County	Durres	5	5	5	5	15	47	43
+2026-12	Albania	Elbasan County	(not set)	5	5	5	5	10	16	34
+2026-12	Albania	Shkoder County	Shkoder	5	5	5	5	5	15	27
 2026-12	Albania	Tirana County	(not set)	5	5	5	5	37	52	88
 2026-12	Algeria	Algiers Province	Algiers	7	7	7	7	13	54	48
-2026-12	Argentina	Buenos Aires	Buenos Aires	29	28	48	48	91	227	271
+2026-12	Argentina	Buenos Aires	Buenos Aires	33	31	52	52	94	232	283
 2026-12	Argentina	Buenos Aires Province	Bahia Blanca	5	4	6	6	8	161	25
 2026-12	Argentina	Buenos Aires Province	Grand Bourg	5	5	5	5	11	85	39
-2026-12	Argentina	Cordoba Province	Cordoba	10	9	10	10	18	39	65
-2026-12	Argentina	Santa Fe Province	Rosario	7	7	7	7	47	202	125
-2026-12	Argentina	Tucuman Province	San Miguel de Tucuman	6	5	8	8	14	24	46
-2026-12	Armenia	(not set)	Yerevan	6	6	6	6	16	20	48
-2026-12	Australia	New South Wales	Sydney	38	37	49	48	294	1432	748
+2026-12	Argentina	Buenos Aires Province	Mar del Plata	5	4	5	5	9	20	31
+2026-12	Argentina	Cordoba Province	Cordoba	12	10	12	12	19	39	69
+2026-12	Argentina	Entre Rios Province	Concordia	7	7	7	7	7	73	30
+2026-12	Argentina	Misiones Province	Posadas	5	3	5	5	7	5	23
+2026-12	Argentina	Santa Cruz Province	Rio Gallegos	5	5	5	5	9	6	26
+2026-12	Argentina	Santa Fe Province	Rosario	8	8	8	8	48	202	128
+2026-12	Argentina	Tucuman Province	San Miguel de Tucuman	7	5	9	9	14	24	47
+2026-12	Armenia	(not set)	Yerevan	9	9	9	9	48	58	115
+2026-12	Australia	New South Wales	Sydney	42	40	53	52	310	1629	800
 2026-12	Australia	Queensland	Brisbane	25	21	46	43	237	904	607
-2026-12	Australia	South Australia	Adelaide	5	5	5	5	9	71	39
-2026-12	Australia	Victoria	Melbourne	13	13	14	14	58	318	167
-2026-12	Australia	Western Australia	Perth	9	9	9	9	24	252	94
+2026-12	Australia	South Australia	Adelaide	7	7	7	7	11	71	45
+2026-12	Australia	Victoria	Melbourne	18	18	19	19	67	358	198
+2026-12	Australia	Western Australia	Perth	12	12	12	12	31	374	126
 2026-12	Austria	Lower Austria	Klosterneuburg	6	3	9	9	128	656	404
-2026-12	Austria	Vienna	Vienna	7	7	8	8	16	9	57
-2026-12	Azerbaijan	Baku	Baku	17	16	17	17	64	262	205
-2026-12	Bahrain	Capital Governorate	Manama	11	11	12	12	64	66	170
+2026-12	Austria	Vienna	Vienna	8	8	9	9	17	9	60
+2026-12	Azerbaijan	Baku	Baku	21	19	21	21	67	262	215
+2026-12	Bahamas		Nassau	5	5	5	5	5	0	15
+2026-12	Bahrain	Capital Governorate	Manama	13	13	14	14	66	66	176
 2026-12	Bangladesh	(not set)	Rajshahi	7	7	7	7	22	55	73
 2026-12	Bangladesh	Barisal Division	(not set)	6	6	6	6	11	23	43
-2026-12	Bangladesh	Chittagong Division	(not set)	23	22	23	23	57	146	211
-2026-12	Bangladesh	Chittagong Division	Chattogram	23	23	23	23	58	195	199
-2026-12	Bangladesh	Chittagong Division	Cumilla	7	7	7	7	22	34	69
-2026-12	Bangladesh	Dhaka Division	(not set)	18	17	18	18	32	58	130
-2026-12	Bangladesh	Dhaka Division	Dhaka	52	52	52	52	156	382	511
+2026-12	Bangladesh	Chittagong Division	(not set)	25	23	25	25	58	146	215
+2026-12	Bangladesh	Chittagong Division	Chattogram	28	28	28	28	63	213	218
+2026-12	Bangladesh	Chittagong Division	Cumilla	8	8	8	8	23	34	72
+2026-12	Bangladesh	Dhaka Division	(not set)	20	19	20	20	34	58	136
+2026-12	Bangladesh	Dhaka Division	Dhaka	66	62	66	65	166	422	552
 2026-12	Bangladesh	Dhaka Division	Gazipur	8	8	8	8	13	32	51
-2026-12	Bangladesh	Dhaka Division	Narayanganj	6	6	6	6	21	30	60
-2026-12	Bangladesh	Dhaka Division	Savar	5	5	5	5	15	18	46
-2026-12	Bangladesh	Dhaka Division	Tongi	6	6	6	6	21	29	69
-2026-12	Bangladesh	Khulna Division	(not set)	13	13	13	13	33	48	111
+2026-12	Bangladesh	Dhaka Division	Narayanganj	10	10	10	10	25	50	73
+2026-12	Bangladesh	Dhaka Division	Savar	6	5	6	6	15	18	47
+2026-12	Bangladesh	Dhaka Division	Tongi	7	7	7	7	22	32	74
+2026-12	Bangladesh	Khulna Division	(not set)	17	16	17	17	36	58	123
 2026-12	Bangladesh	Khulna Division	Khulna	8	8	8	8	23	27	79
-2026-12	Bangladesh	Mymensingh Division	(not set)	11	11	11	11	28	81	115
+2026-12	Bangladesh	Mymensingh Division	(not set)	14	14	14	14	31	81	124
 2026-12	Bangladesh	Mymensingh Division	Mymensingh	5	5	5	5	15	40	52
-2026-12	Bangladesh	Rajshahi Division	(not set)	11	11	11	11	30	66	93
-2026-12	Bangladesh	Rangpur Division	(not set)	14	14	14	14	24	35	87
+2026-12	Bangladesh	Rajshahi Division		6	6	6	6	6	0	18
+2026-12	Bangladesh	Rajshahi Division	(not set)	13	13	13	13	32	66	99
+2026-12	Bangladesh	Rangpur Division	(not set)	16	16	16	16	26	35	93
 2026-12	Bangladesh	Sylhet Division	(not set)	5	4	5	5	10	23	37
 2026-12	Bangladesh	Sylhet Division	Sylhet	5	5	5	5	12	102	49
-2026-12	Belarus	Vitebsk Region	Vitebsk	5	4	5	5	9	15	31
+2026-12	Barbados		Saint Michael	11	11	11	11	11	0	33
+2026-12	Belarus	Hrodna Region	Hrodna	5	4	5	5	9	10	28
+2026-12	Belarus	Minsk Region	Minsk	6	6	6	6	11	44	44
+2026-12	Belarus	Vitebsk Region	Vitebsk	6	5	6	6	10	15	34
 2026-12	Belgium	Brussels	Brussels	7	6	9	8	36	155	90
 2026-12	Belgium	Flanders	Antwerp	11	9	13	11	103	443	241
+2026-12	Bolivia	Cochabamba Department	Cochabamba	8	7	8	8	12	25	45
 2026-12	Bolivia	La Paz Department	El Alto	8	8	8	8	18	39	75
 2026-12	Bolivia	La Paz Department	La Paz	14	15	15	15	38	110	124
 2026-12	Bolivia	Santa Cruz Department	Santa Cruz De La Sierra	11	11	13	12	49	139	146
 2026-12	Brazil	Ceara	(not set)	5	4	5	5	36	263	95
-2026-12	Brazil	Ceara	Fortaleza	9	8	9	9	8	5	27
-2026-12	Brazil	Federal District	Brasilia	11	10	11	11	19	62	73
-2026-12	Brazil	State of Amazonas	Manaus	9	9	9	9	24	58	69
-2026-12	Brazil	State of Bahia	(not set)	7	6	7	7	11	13	37
-2026-12	Brazil	State of Bahia	Salvador	10	8	11	11	44	185	127
-2026-12	Brazil	State of Goias	Goiania	8	8	8	8	19	56	64
+2026-12	Brazil	Ceara	Fortaleza	10	9	10	10	9	5	30
+2026-12	Brazil	Federal District	Brasilia	12	11	12	12	20	62	76
+2026-12	Brazil	State of Amazonas	Manaus	10	10	10	10	25	58	72
+2026-12	Brazil	State of Bahia	(not set)	8	7	8	8	12	16	42
+2026-12	Brazil	State of Bahia	Salvador	14	13	15	15	49	185	142
+2026-12	Brazil	State of Goias	Goiania	14	13	14	13	24	66	82
 2026-12	Brazil	State of Maranhao	(not set)	8	8	8	8	21	46	65
-2026-12	Brazil	State of Mato Grosso do Sul	Campo Grande	9	9	9	9	23	27	74
-2026-12	Brazil	State of Minas Gerais	(not set)	10	10	10	10	26	51	90
-2026-12	Brazil	State of Minas Gerais	Belo Horizonte	17	15	17	16	25	87	99
-2026-12	Brazil	State of Minas Gerais	Betim	6	5	6	6	12	37	41
+2026-12	Brazil	State of Mato Grosso do Sul	Campo Grande	11	11	11	11	25	27	80
+2026-12	Brazil	State of Minas Gerais	(not set)	11	11	11	11	27	51	93
+2026-12	Brazil	State of Minas Gerais	Belo Horizonte	26	21	26	25	31	87	120
+2026-12	Brazil	State of Minas Gerais	Betim	7	6	7	7	13	59	46
 2026-12	Brazil	State of Minas Gerais	Juiz de Fora	5	4	5	5	6	35	28
-2026-12	Brazil	State of Minas Gerais	Montes Claros	5	5	5	5	9	10	30
+2026-12	Brazil	State of Minas Gerais	Montes Claros	7	7	7	7	11	10	36
 2026-12	Brazil	State of Minas Gerais	Uberaba	7	7	7	7	12	13	42
-2026-12	Brazil	State of Minas Gerais	Uberlandia	6	6	6	6	11	27	49
-2026-12	Brazil	State of Para	(not set)	17	16	17	17	25	15	85
+2026-12	Brazil	State of Minas Gerais	Uberlandia	7	7	7	7	12	27	52
+2026-12	Brazil	State of Para	(not set)	21	20	21	21	29	15	97
 2026-12	Brazil	State of Para	Ananindeua	6	6	6	6	15	14	47
-2026-12	Brazil	State of Para	Belem	18	18	18	18	36	62	129
-2026-12	Brazil	State of Paraiba	Campina Grande	6	5	6	6	11	24	35
-2026-12	Brazil	State of Paraiba	Joao Pessoa	5	5	5	5	10	26	37
-2026-12	Brazil	State of Parana	(not set)	6	5	6	6	19	104	66
-2026-12	Brazil	State of Parana	Curitiba	16	14	16	16	71	122	178
-2026-12	Brazil	State of Parana	Londrina	6	6	6	6	7	10	28
+2026-12	Brazil	State of Para	Belem	19	19	19	19	37	62	132
+2026-12	Brazil	State of Paraiba	Campina Grande	7	6	7	7	12	24	38
+2026-12	Brazil	State of Paraiba	Joao Pessoa	6	6	6	6	11	26	40
+2026-12	Brazil	State of Parana	(not set)	7	6	7	7	20	109	71
+2026-12	Brazil	State of Parana	Curitiba	24	21	24	24	87	584	238
+2026-12	Brazil	State of Parana	Londrina	8	7	8	8	8	10	32
+2026-12	Brazil	State of Parana	Maringa	5	4	5	5	8	79	27
 2026-12	Brazil	State of Parana	Ponta Grossa	5	5	5	5	10	37	31
-2026-12	Brazil	State of Parana	Sao Jose dos Pinhais	6	6	6	6	19	42	55
-2026-12	Brazil	State of Pernambuco	(not set)	6	6	6	6	11	54	37
+2026-12	Brazil	State of Parana	Sao Jose dos Pinhais	7	7	7	7	20	42	58
+2026-12	Brazil	State of Pernambuco	(not set)	7	7	7	7	12	54	40
 2026-12	Brazil	State of Pernambuco	Petrolina	5	4	5	5	36	100	88
-2026-12	Brazil	State of Pernambuco	Recife	7	6	8	8	35	123	94
-2026-12	Brazil	State of Rio Grande do Sul	Canoas	5	5	5	5	9	19	34
-2026-12	Brazil	State of Rio Grande do Sul	Pelotas	6	6	6	6	15	27	51
-2026-12	Brazil	State of Rio Grande do Sul	Porto Alegre	9	9	10	10	16	27	55
+2026-12	Brazil	State of Pernambuco	Recife	9	6	10	10	35	123	96
+2026-12	Brazil	State of Piaui	(not set)	5	5	5	5	5	7	20
+2026-12	Brazil	State of Piaui	Teresina	7	5	7	7	10	11	33
+2026-12	Brazil	State of Rio Grande do Norte	Natal	5	4	6	6	5	5	19
+2026-12	Brazil	State of Rio Grande do Sul	Canoas	6	6	6	6	10	19	37
+2026-12	Brazil	State of Rio Grande do Sul	Caxias do Sul	6	5	6	6	5	0	16
+2026-12	Brazil	State of Rio Grande do Sul	Pelotas	7	7	7	7	16	27	54
+2026-12	Brazil	State of Rio Grande do Sul	Porto Alegre	13	11	14	14	18	30	63
 2026-12	Brazil	State of Rio de Janeiro	Cabo Frio	5	5	5	5	5	8	17
-2026-12	Brazil	State of Rio de Janeiro	Campos dos Goytacazes	7	7	7	7	12	14	40
-2026-12	Brazil	State of Rio de Janeiro	Nova Iguacu	7	6	7	7	21	38	60
-2026-12	Brazil	State of Rio de Janeiro	Rio de Janeiro	45	44	46	46	115	368	358
+2026-12	Brazil	State of Rio de Janeiro	Campos dos Goytacazes	8	7	8	8	12	14	41
+2026-12	Brazil	State of Rio de Janeiro	Duque de Caxias	5	4	5	5	4	12	18
+2026-12	Brazil	State of Rio de Janeiro	Macae	5	5	5	5	10	36	35
+2026-12	Brazil	State of Rio de Janeiro	Nova Iguacu	10	9	10	10	24	43	71
+2026-12	Brazil	State of Rio de Janeiro	Rio de Janeiro	53	51	54	54	122	369	380
+2026-12	Brazil	State of Rio de Janeiro	Sao Goncalo	6	5	6	6	10	13	30
+2026-12	Brazil	State of Rio de Janeiro	Volta Redonda	5	4	5	5	4	1	15
 2026-12	Brazil	State of Rondonia	Porto Velho	6	6	6	6	11	38	41
-2026-12	Brazil	State of Santa Catarina	Blumenau	5	5	5	5	17	30	48
-2026-12	Brazil	State of Santa Catarina	Joinville	12	11	21	21	52	31	123
-2026-12	Brazil	State of Sao Paulo	Bauru	5	5	5	5	9	9	31
-2026-12	Brazil	State of Sao Paulo	Campinas	10	10	10	10	23	88	75
+2026-12	Brazil	State of Santa Catarina	Blumenau	6	6	6	6	18	30	51
+2026-12	Brazil	State of Santa Catarina	Joinville	15	12	25	25	56	32	134
+2026-12	Brazil	State of Sao Paulo	Bauru	6	5	6	6	9	9	32
+2026-12	Brazil	State of Sao Paulo	Bebedouro	5	5	5	5	15	14	43
+2026-12	Brazil	State of Sao Paulo	Campinas	14	12	14	14	25	88	83
 2026-12	Brazil	State of Sao Paulo	Carapicuiba	6	6	6	6	11	12	36
-2026-12	Brazil	State of Sao Paulo	Cotia	7	7	7	7	7	3	26
-2026-12	Brazil	State of Sao Paulo	Guarulhos	11	11	11	11	26	56	98
-2026-12	Brazil	State of Sao Paulo	Osasco	5	5	5	5	10	3	28
-2026-12	Brazil	State of Sao Paulo	Praia Grande	7	7	7	7	17	35	61
-2026-12	Brazil	State of Sao Paulo	Ribeirao Preto	6	5	6	6	42	1053	92
-2026-12	Brazil	State of Sao Paulo	Santo Andre	7	7	7	7	27	27	76
-2026-12	Brazil	State of Sao Paulo	Sao Bernardo do Campo	10	9	10	10	36	85	105
-2026-12	Brazil	State of Sao Paulo	Sao Jose dos Campos	6	6	6	6	13	42	37
-2026-12	Brazil	State of Sao Paulo	Sao Paulo	117	112	120	119	296	924	883
-2026-12	Brazil	State of Sao Paulo	Sorocaba	13	13	13	13	18	27	68
-2026-12	Brazil	State of Sao Paulo	Sumare	6	6	6	6	7	36	31
-2026-12	Bulgaria	Sofia	Sofia	10	9	10	10	42	95	132
-2026-12	Cambodia	Phnom Penh	Phnom Penh	23	23	24	24	34	104	147
+2026-12	Brazil	State of Sao Paulo	Cotia	10	8	10	10	8	3	31
+2026-12	Brazil	State of Sao Paulo	Franca	5	5	5	5	5	5	19
+2026-12	Brazil	State of Sao Paulo	Guarulhos	13	13	13	13	28	56	104
+2026-12	Brazil	State of Sao Paulo	Indaiatuba	5	3	5	5	8	6	25
+2026-12	Brazil	State of Sao Paulo	Itapevi	8	8	8	8	13	8	40
+2026-12	Brazil	State of Sao Paulo	Jundiai	5	5	5	5	5	53	18
+2026-12	Brazil	State of Sao Paulo	Osasco	9	8	9	9	13	4	38
+2026-12	Brazil	State of Sao Paulo	Piracicaba	5	3	5	5	8	6	25
+2026-12	Brazil	State of Sao Paulo	Praia Grande	8	8	8	8	18	35	64
+2026-12	Brazil	State of Sao Paulo	Ribeirao Preto	8	7	8	8	44	1053	98
+2026-12	Brazil	State of Sao Paulo	Santo Andre	10	10	10	10	30	27	85
+2026-12	Brazil	State of Sao Paulo	Sao Bernardo do Campo	15	13	15	15	40	85	118
+2026-12	Brazil	State of Sao Paulo	Sao Jose dos Campos	7	7	7	7	14	42	40
+2026-12	Brazil	State of Sao Paulo	Sao Paulo	151	136	154	153	347	1122	1034
+2026-12	Brazil	State of Sao Paulo	Sao Vicente	7	5	7	7	6	5	19
+2026-12	Brazil	State of Sao Paulo	Sorocaba	18	17	18	18	22	27	81
+2026-12	Brazil	State of Sao Paulo	Sumare	10	9	10	10	10	37	41
+2026-12	Brazil	State of Sergipe	Aracaju	5	4	5	5	9	13	30
+2026-12	Bulgaria	Sofia	Sofia	11	10	11	11	43	95	135
+2026-12	Cambodia	Phnom Penh	Phnom Penh	25	25	26	26	37	167	157
 2026-12	Canada	(not set)	(not set)	6	6	6	6	23	59	63
-2026-12	Canada	Alberta	Calgary	32	29	35	35	211	1062	525
+2026-12	Canada	Alberta	Calgary	34	31	37	37	213	1062	531
 2026-12	Canada	Alberta	Edmonton	6	6	9	9	17	73	48
 2026-12	Canada	British Columbia	(not set)	5	5	7	6	580	3229	927
+2026-12	Canada	British Columbia	Burnaby	5	5	5	5	23	75	63
 2026-12	Canada	British Columbia	Vancouver	11	11	11	11	81	331	200
-2026-12	Canada	Manitoba	Winnipeg	12	10	16	15	139	854	269
-2026-12	Canada	Ontario	Brampton	9	8	9	9	13	94	61
+2026-12	Canada	Manitoba	Winnipeg	16	13	20	19	161	919	325
+2026-12	Canada	Newfoundland and Labrador	St. John's	6	6	6	6	107	140	188
+2026-12	Canada	Nova Scotia	Halifax	5	5	7	6	47	79	117
+2026-12	Canada	Ontario	Brampton	10	9	10	10	14	94	64
 2026-12	Canada	Ontario	Hamilton	6	5	8	7	63	168	150
-2026-12	Canada	Ontario	London	7	7	7	7	11	26	40
+2026-12	Canada	Ontario	Kitchener	7	7	7	7	15	57	50
+2026-12	Canada	Ontario	London	10	10	10	10	52	56	115
 2026-12	Canada	Ontario	Markham	8	8	8	8	46	197	137
-2026-12	Canada	Ontario	Mississauga	9	8	11	11	200	484	383
-2026-12	Canada	Ontario	Toronto	46	44	47	47	152	1062	451
-2026-12	Canada	Quebec	Laval	5	5	5	5	8	54	36
-2026-12	Canada	Quebec	Montreal	17	15	19	19	58	505	182
+2026-12	Canada	Ontario	Mississauga	10	10	13	13	202	484	389
+2026-12	Canada	Ontario	Niagara Falls	7	7	7	7	11	20	37
+2026-12	Canada	Ontario	Ottawa	6	5	7	6	10	205	41
+2026-12	Canada	Ontario	Toronto	57	54	59	59	166	1255	500
+2026-12	Canada	Quebec	Laval	6	6	6	6	9	54	39
+2026-12	Canada	Quebec	Montreal	22	19	24	23	62	506	195
 2026-12	Canada	Quebec	Quebec City	139	138	140	140	1117	1387	2863
-2026-12	Chile	Santiago Metropolitan Region	Santiago	45	41	46	45	256	1396	654
-2026-12	China			48	17	48	44	28	265	128
-2026-12	China	(not set)	(not set)	91334	64903	94265	66505	204240	167087	877031
-2026-12	China	Beijing	Beijing	47969	41307	47858	46416	55903	84941	215963
-2026-12	China	Gansu	Lanzhou	26326	17712	26288	17710	57023	47996	241252
-2026-12	China	Guangdong Province	Dongguan	349	1	349	295	165	1970	967
+2026-12	Chile	Santiago Metropolitan Region	Santiago	53	48	54	53	277	1440	707
+2026-12	China			46	12	46	37	14	244	116
+2026-12	China	(not set)	(not set)	91465	64921	94288	66556	204269	167352	877162
+2026-12	China	Beijing	Beijing	54903	48041	54456	52974	65512	96262	255864
+2026-12	China	Fujian	Xiamen	6	5	6	5	17	30	41
+2026-12	China	Gansu	Lanzhou	34348	22770	34975	23200	73396	61515	309509
+2026-12	China	Guangdong Province	Dongguan	414	3	414	347	202	2393	1165
 2026-12	China	Guangdong Province	Foshan	5	5	5	5	5	3	27
-2026-12	China	Guangdong Province	Guangzhou	23	21	26	24	37	171	159
-2026-12	China	Guangdong Province	Shenzhen	37	33	40	40	255	2324	551
-2026-12	China	Guangdong Province	Zhuhai	6	6	6	6	11	26	45
-2026-12	China	Hainan	Haikou	564	3	562	456	265	3147	1808
-2026-12	China	Hainan	Sanya	44	0	44	38	11	203	89
+2026-12	China	Guangdong Province	Guangzhou	25	23	28	26	39	191	166
+2026-12	China	Guangdong Province	Shenzhen	40	36	43	43	258	2356	562
+2026-12	China	Guangdong Province	Zhuhai	7	7	7	7	12	26	48
+2026-12	China	Hainan	Haikou	706	4	705	568	349	4013	2308
+2026-12	China	Hainan	Sanya	51	0	51	45	13	247	101
 2026-12	China	Heilongjiang	Harbin	4086	33	4090	3386	1946	21707	12424
 2026-12	China	Henan	Luoyang	9	9	9	9	9	0	27
-2026-12	China	Hubei	Wuhan	1089	16	1093	892	541	6246	3324
+2026-12	China	Hubei	Wuhan	1429	20	1434	1161	707	8433	4387
 2026-12	China	Hunan	Changsha	75	1	75	58	23	437	194
 2026-12	China	Hunan	Zhangjiajie	8	7	8	8	8	63	39
-2026-12	China	Inner Mongolia	Xilingol League	813	12	815	671	460	4790	2653
+2026-12	China	Inner Mongolia	Xilingol League	1058	14	1060	859	594	6318	3447
 2026-12	China	Jiangsu	Nanjing	54	5	54	44	22	398	146
 2026-12	China	Jiangsu	Nantong	5	4	5	4	4	11	14
-2026-12	China	Jiangsu	Suzhou	198	27	199	169	175	1745	758
-2026-12	China	Jiangsu	Wuxi	62	2	62	47	30	383	189
-2026-12	China	Liaoning	Dalian	7	7	9	8	142	758	258
+2026-12	China	Jiangsu	Suzhou	201	30	203	172	178	1904	782
+2026-12	China	Jiangsu	Wuxi	83	2	83	64	41	521	259
+2026-12	China	Liaoning	Dalian	9	9	11	10	144	758	264
 2026-12	China	Shandong	Qingdao	7	7	9	9	28	1523	93
 2026-12	China	Shandong	Weihai	61649	60525	62205	61874	76760	58184	285830
-2026-12	China	Shanghai	Shanghai	100	95	100	100	183	1830	530
+2026-12	China	Shanghai	Shanghai	104	99	104	104	187	1830	543
 2026-12	China	Sichuan	Chengdu	17	17	17	17	17	67	76
-2026-12	China	Xinjiang		77	0	77	63	29	482	189
-2026-12	China	Xinjiang	(not set)	1572	17	1574	1323	591	8883	4221
+2026-12	China	Xinjiang		116	0	116	97	41	694	278
+2026-12	China	Xinjiang	(not set)	1651	17	1654	1389	620	9372	4418
 2026-12	China	Xinjiang	Kashgar Prefecture	15	0	15	15	5	63	35
 2026-12	China	Zhejiang	Hangzhou	409	13	409	361	227	2118	1249
 2026-12	China	Zhejiang	Ningbo	1546	17	1545	1273	856	8174	5031
 2026-12	Colombia	Antioquia	Bello	6	6	6	6	11	25	30
-2026-12	Colombia	Antioquia	Medellin	43	43	43	43	92	109	303
-2026-12	Colombia	Atlantico	Barranquilla	16	16	16	16	40	88	138
-2026-12	Colombia	Bogota	Bogota	120	116	121	121	253	438	796
-2026-12	Colombia	Bolivar	Cartagena	5	4	5	5	20	125	56
+2026-12	Colombia	Antioquia	Medellin	50	48	50	49	97	111	320
+2026-12	Colombia	Antioquia	Rionegro	5	4	5	5	4	0	13
+2026-12	Colombia	Atlantico	Barranquilla	20	19	20	20	43	92	150
+2026-12	Colombia	Bogota	Bogota	135	130	136	136	267	443	841
+2026-12	Colombia	Bolivar	Cartagena	6	5	6	6	21	125	59
+2026-12	Colombia	Caqueta	Florencia	5	5	5	5	10	29	32
 2026-12	Colombia	Cauca	Popayan	7	7	7	7	16	16	52
 2026-12	Colombia	Cundinamarca	Facatativa	6	6	6	6	11	6	33
 2026-12	Colombia	Cundinamarca	Soacha	15	15	15	15	39	39	125
 2026-12	Colombia	Cundinamarca	Zipaquira	5	5	5	5	10	12	31
-2026-12	Colombia	North Santander	Cucuta	6	6	6	6	10	33	29
+2026-12	Colombia	North Santander	Cucuta	8	7	8	8	11	33	33
 2026-12	Colombia	Santander	Bucaramanga	5	5	5	5	9	8	32
 2026-12	Colombia	Sucre	Sincelejo	5	5	5	5	5	0	16
-2026-12	Colombia	Valle del Cauca	Cali	35	34	36	35	62	70	204
+2026-12	Colombia	Tolima	Ibague	6	6	6	6	6	4	30
+2026-12	Colombia	Valle del Cauca	Cali	38	37	39	38	65	75	215
 2026-12	Colombia	Valle del Cauca	Jamundi	8	8	8	8	17	20	56
+2026-12	Colombia	Valle del Cauca	Palmira	5	4	5	5	4	5	18
 2026-12	Colombia	Valle del Cauca	Tulua	5	5	5	5	5	4	21
-2026-12	Costa Rica	San Jose Province	San Jose	8	7	8	8	35	47	100
-2026-12	Croatia	City of Zagreb	Zagreb	8	8	9	9	38	143	106
-2026-12	Czechia	Prague	Prague	9	7	11	10	50	243	122
-2026-12	Denmark	Capital Region of Denmark	Copenhagen	8	8	10	10	149	1677	270
+2026-12	Costa Rica	Cartago Province	Cartago	5	5	5	5	10	9	31
+2026-12	Costa Rica	San Jose Province	San Jose	9	8	9	9	36	47	103
+2026-12	Croatia	City of Zagreb	Zagreb	9	9	10	10	39	152	110
+2026-12	Czechia	Prague	Prague	10	8	12	11	51	250	126
+2026-12	Czechia	South Moravian Region	Brno	5	5	5	5	74	354	147
+2026-12	Denmark	Capital Region of Denmark	Copenhagen	9	9	11	11	150	1677	273
 2026-12	Dominican Republic	(not set)	Santiago De Los Caballeros	7	7	7	7	12	29	47
-2026-12	Dominican Republic	(not set)	Santo Domingo	11	10	11	11	87	356	196
-2026-12	Dominican Republic	Santo Domingo Province	Santo Domingo Este	6	6	6	6	15	18	54
-2026-12	Ecuador	Azuay	Cuenca	8	8	9	8	8	65	40
+2026-12	Dominican Republic	(not set)	Santo Domingo	14	13	14	14	90	356	205
+2026-12	Dominican Republic	Santo Domingo Province	Santo Domingo Este	8	8	8	8	20	30	72
+2026-12	Ecuador	Azuay	Cuenca	9	9	10	9	9	65	43
 2026-12	Ecuador	El Oro	Machala	9	9	9	9	18	21	52
+2026-12	Ecuador	Esmeraldas	(not set)	5	5	5	5	10	8	32
 2026-12	Ecuador	Guayas	(not set)	9	9	9	9	15	22	60
 2026-12	Ecuador	Guayas	Duran	5	5	5	5	5	8	23
-2026-12	Ecuador	Guayas	Guayaquil	66	66	66	66	154	181	503
+2026-12	Ecuador	Guayas	Guayaquil	72	72	72	72	160	181	521
 2026-12	Ecuador	Guayas	Milagro	9	9	9	9	28	28	86
 2026-12	Ecuador	Imbabura	(not set)	5	5	5	5	20	24	62
-2026-12	Ecuador	Los Rios	(not set)	9	9	9	9	33	19	90
+2026-12	Ecuador	Los Rios	(not set)	10	10	10	10	34	19	93
+2026-12	Ecuador	Manabi	Manta	6	6	6	6	10	5	33
 2026-12	Ecuador	Manabi	Portoviejo	11	11	11	11	25	25	84
-2026-12	Ecuador	Pichincha	Quito	62	60	62	61	207	311	525
-2026-12	Egypt	Cairo Governorate	Cairo	5	5	6	6	28	171	91
-2026-12	Egypt	Cairo Governorate	New Cairo City	5	5	5	5	16	46	57
-2026-12	El Salvador	San Salvador Department	San Salvador	6	6	6	6	40	83	110
-2026-12	Estonia	Harju County	Tallinn	9	9	11	11	30	131	103
-2026-12	Ethiopia	Addis Ababa	Addis Ababa	10	10	11	11	26	45	96
-2026-12	Finland	(not set)	(not set)	67	66	67	67	81	32	549
+2026-12	Ecuador	Pichincha	Quito	72	69	72	71	216	331	554
+2026-12	Ecuador	Tungurahua	Ambato	5	5	5	5	5	5	19
+2026-12	Egypt	Cairo Governorate	Cairo	7	6	8	8	29	171	95
+2026-12	Egypt	Cairo Governorate	New Cairo City	6	6	6	6	17	46	60
+2026-12	El Salvador	San Salvador Department	San Salvador	7	7	7	7	41	85	115
+2026-12	Estonia	Harju County	Tallinn	10	10	12	12	31	131	106
+2026-12	Ethiopia	Addis Ababa	Addis Ababa	14	12	15	15	28	46	104
+2026-12	Ethiopia	Oromia	(not set)	5	5	5	5	5	30	19
+2026-12	Finland	(not set)	(not set)	70	69	70	70	84	32	573
 2026-12	Finland	Uusimaa	Helsinki	13	12	14	14	66	290	161
-2026-12	France	(not set)	(not set)	28	27	33	31	307	1584	630
-2026-12	France	Auvergne-Rhone-Alpes	Lyon	5	5	5	5	53	102	120
-2026-12	France	Ile-de-France	Paris	28	24	38	35	494	1017	846
-2026-12	France	Ile-de-France	Puteaux	10	10	10	10	10	17	34
-2026-12	France	Provence-Alpes-Cote d'Azur	Marseille	10	10	10	10	26	128	103
-2026-12	Georgia	Tbilisi	Tbilisi	9	9	9	9	80	916	202
+2026-12	France			10	11	10	10	11	0	33
+2026-12	France	(not set)	(not set)	32	33	37	35	320	1669	682
+2026-12	France	Auvergne-Rhone-Alpes	Lyon	6	6	6	6	54	102	123
+2026-12	France	Ile-de-France	Paris	32	27	42	39	497	1017	856
+2026-12	France	Ile-de-France	Puteaux	13	13	13	13	13	22	45
+2026-12	France	Nouvelle-Aquitaine		5	3	5	5	3	0	11
+2026-12	France	Occitanie	Toulouse	5	4	6	6	400	2518	654
+2026-12	France	Provence-Alpes-Cote d'Azur	Marseille	12	12	12	12	28	128	109
+2026-12	Gabon	Estuaire	Libreville	6	6	6	6	6	20	25
+2026-12	Georgia	Tbilisi	Tbilisi	13	12	13	13	83	916	212
 2026-12	Germany	(not set)	(not set)	22	21	27	27	95	423	272
 2026-12	Germany	Baden-Wurttemberg	Heidelberg	7	7	8	8	101	251	206
 2026-12	Germany	Baden-Wurttemberg	Stuttgart	5	5	5	5	62	94	124
-2026-12	Germany	Bavaria	Munich	13	12	17	15	99	404	253
+2026-12	Germany	Bavaria	Munich	14	13	19	17	116	411	298
 2026-12	Germany	Bavaria	Nuremberg	5	5	5	5	18	175	60
-2026-12	Germany	Berlin	Berlin	28	28	33	30	287	1238	679
+2026-12	Germany	Berlin	Berlin	29	29	34	31	288	1250	683
 2026-12	Germany	Hamburg	Hamburg	9	8	10	10	37	168	145
-2026-12	Germany	Hessen	Frankfurt am Main	168	163	172	172	243	1161	740
+2026-12	Germany	Hessen	Frankfurt am Main	543	510	547	528	590	1222	1873
 2026-12	Germany	North Rhine-Westphalia	(not set)	5	3	6	6	25	111	51
-2026-12	Germany	North Rhine-Westphalia	Dusseldorf	7	6	12	10	29	265	140
+2026-12	Germany	North Rhine-Westphalia	Dusseldorf	8	7	13	11	30	265	143
 2026-12	Germany	North Rhine-Westphalia	Essen	7	5	7	7	24	116	79
 2026-12	Germany	Saxony	Leipzig	5	4	6	5	61	354	149
+2026-12	Germany	Schleswig-Holstein	Lubeck	5	5	5	5	13	39	34
 2026-12	Greece	Attica	Athens	8	7	8	8	40	182	103
-2026-12	Hong Kong		Hong Kong	42	38	42	39	38	7	124
-2026-12	Hong Kong	(not set)	(not set)	26	25	26	25	44	63	144
-2026-12	Hong Kong	(not set)	Hong Kong	24712	18086	24420	18544	60376	42737	225783
-2026-12	Hungary	Budapest	Budapest	16	15	18	18	134	278	316
-2026-12	India	Bihar	Patna	8	8	8	8	49	389	116
-2026-12	India	Delhi	Delhi	13	12	16	15	92	383	242
-2026-12	India	Delhi	New Delhi	9	9	10	10	159	1132	309
-2026-12	India	Gujarat	Ahmedabad	7	6	7	7	32	159	84
-2026-12	India	Karnataka	Bengaluru	28	25	30	28	191	728	532
+2026-12	Hong Kong			24	21	24	22	21	1	71
+2026-12	Hong Kong		Hong Kong	574	509	573	531	509	65	1691
+2026-12	Hong Kong	(not set)	(not set)	30	28	31	29	51	63	159
+2026-12	Hong Kong	(not set)	Hong Kong	24783	18138	24481	18595	60428	42744	225951
+2026-12	Hungary	Budapest	Budapest	17	16	19	19	298	546	593
+2026-12	India	(not set)	(not set)	5	5	5	5	5	58	20
+2026-12	India	Bihar	Patna	11	11	11	11	55	422	138
+2026-12	India	Delhi	Delhi	21	17	24	23	97	384	262
+2026-12	India	Delhi	New Delhi	10	10	11	11	160	1157	313
+2026-12	India	Gujarat	Ahmedabad	9	8	9	9	34	174	91
+2026-12	India	Karnataka	Bengaluru	32	29	34	32	201	818	565
 2026-12	India	Kerala	Kochi	9	8	9	9	21	333	78
-2026-12	India	Madhya Pradesh	Indore	6	6	6	6	45	151	117
-2026-12	India	Maharashtra	(not set)	16	16	17	17	40	313	127
-2026-12	India	Maharashtra	Mumbai	19	19	27	24	214	555	490
-2026-12	India	Tamil Nadu	Chennai	13	11	16	16	73	491	188
+2026-12	India	Madhya Pradesh	Indore	7	7	7	7	46	151	120
+2026-12	India	Maharashtra	(not set)	17	17	18	18	41	319	132
+2026-12	India	Maharashtra	Mumbai	20	20	28	25	215	555	493
+2026-12	India	Maharashtra	Pimpri-Chinchwad	5	4	7	6	164	426	321
+2026-12	India	Maharashtra	Pune	5	4	8	7	66	609	173
+2026-12	India	Punjab	Ludhiana	5	5	5	5	10	55	37
+2026-12	India	Tamil Nadu	Chennai	14	12	17	17	74	504	192
 2026-12	India	Telangana	Hyderabad	10	10	15	14	72	157	183
 2026-12	India	Uttar Pradesh	(not set)	7	5	8	7	92	681	211
-2026-12	India	Uttar Pradesh	Lucknow	5	5	5	5	34	169	81
-2026-12	India	West Bengal	Kolkata	11	11	15	14	63	655	169
-2026-12	Indonesia	Bali	Denpasar	13	13	14	13	45	107	128
-2026-12	Indonesia	Banten	Tangerang	16	16	16	16	91	246	244
-2026-12	Indonesia	Central Java	(not set)	7	7	7	7	12	25	50
-2026-12	Indonesia	Central Java	Semarang	14	14	14	14	23	92	101
+2026-12	India	Uttar Pradesh	Lucknow	7	6	7	7	40	188	98
+2026-12	India	West Bengal	Kolkata	12	12	16	15	64	655	172
+2026-12	Indonesia	Bali	Denpasar	14	14	15	14	46	107	131
+2026-12	Indonesia	Banten	Tangerang	17	17	17	17	108	320	302
+2026-12	Indonesia	Central Java	(not set)	8	8	8	8	13	25	53
+2026-12	Indonesia	Central Java	Semarang	16	16	16	16	25	92	107
 2026-12	Indonesia	Central Java	Surakarta	5	5	5	5	25	42	65
-2026-12	Indonesia	East Java	(not set)	9	9	10	9	14	49	55
-2026-12	Indonesia	East Java	Malang	12	12	14	14	41	268	150
-2026-12	Indonesia	East Java	Surabaya	33	32	33	33	62	137	240
+2026-12	Indonesia	East Java	(not set)	11	11	12	11	17	152	66
+2026-12	Indonesia	East Java	Malang	14	14	17	17	46	276	170
+2026-12	Indonesia	East Java	Surabaya	36	35	36	36	68	143	267
 2026-12	Indonesia	East Kalimantan	Samarinda	5	5	5	5	5	31	32
-2026-12	Indonesia	Jakarta	Jakarta	71	68	74	74	149	621	514
-2026-12	Indonesia	Lampung	(not set)	5	5	5	5	7	139	43
-2026-12	Indonesia	North Sumatra	Medan	21	21	21	21	32	142	129
-2026-12	Indonesia	South Sulawesi	Makassar	12	12	12	12	41	129	127
+2026-12	Indonesia	Jakarta	Jakarta	78	75	81	81	156	640	539
+2026-12	Indonesia	Lampung	(not set)	6	6	6	6	8	139	46
+2026-12	Indonesia	North Sumatra	Medan	24	24	24	24	35	142	138
+2026-12	Indonesia	Riau	(not set)	6	6	6	6	6	0	20
+2026-12	Indonesia	South Sulawesi	Makassar	14	12	14	14	41	131	129
 2026-12	Indonesia	South Sumatra	Palembang	14	14	15	15	62	82	173
-2026-12	Indonesia	Special Region of Yogyakarta	Banguntapan	56	53	56	53	149	132	328
+2026-12	Indonesia	Special Region of Yogyakarta	Banguntapan	336	307	336	318	403	146	1174
 2026-12	Indonesia	Special Region of Yogyakarta	Depok	11	11	11	11	24	58	89
+2026-12	Indonesia	Special Region of Yogyakarta	Wonosari	16	16	16	16	16	0	53
 2026-12	Indonesia	West Java	(not set)	5	5	5	5	5	16	27
-2026-12	Indonesia	West Java	Bandung	16	15	17	17	60	122	145
-2026-12	Indonesia	West Java	Bekasi	8	8	8	8	10	29	42
+2026-12	Indonesia	West Java	Bandung	17	16	18	18	61	122	148
+2026-12	Indonesia	West Java	Bekasi	9	8	9	9	37	203	107
 2026-12	Indonesia	West Java	Bekasi Regency	8	8	8	8	71	388	176
-2026-12	Indonesia	West Java	Depok	7	6	7	7	44	208	110
+2026-12	Indonesia	West Java	Depok	8	7	8	8	45	208	113
 2026-12	Indonesia	West Sumatra	Padang	5	5	5	5	10	10	36
-2026-12	Iran	(not set)	Tehran	8	8	11	11	45	371	134
-2026-12	Iraq	Baghdad Governorate	Baghdad	29	29	29	29	93	191	316
-2026-12	Iraq	Basra Governorate	Basrah	5	5	5	5	16	23	54
-2026-12	Iraq	Erbil Governorate	Erbil	6	6	6	6	13	49	46
-2026-12	Iraq	Nineveh Governorate	(not set)	12	12	12	12	47	88	152
-2026-12	Ireland	County Dublin	Dublin	32	29	46	44	300	864	929
+2026-12	Iran	(not set)	Tehran	9	9	12	12	46	371	137
+2026-12	Iraq	Baghdad Governorate	Baghdad	41	36	41	41	100	241	350
+2026-12	Iraq	Basra Governorate	Basrah	7	7	7	7	18	28	62
+2026-12	Iraq	Erbil Governorate	Erbil	9	8	9	9	15	55	55
+2026-12	Iraq	Najaf Governorate	Najaf	5	4	5	5	14	25	44
+2026-12	Iraq	Nineveh Governorate	(not set)	13	13	13	13	48	95	157
+2026-12	Ireland	County Dublin	Dublin	43	41	58	56	312	864	965
 2026-12	Israel	Center District	Holon	6	6	6	6	32	92	89
-2026-12	Israel	Jerusalem District	Jerusalem	11	11	11	11	23	16	94
-2026-12	Israel	Tel Aviv District	Tel Aviv-Yafo	16	16	20	19	112	411	360
-2026-12	Italy	Lazio	Rome	11	10	12	12	30	158	110
-2026-12	Italy	Lombardy	Milan	17	17	25	24	144	373	366
-2026-12	Italy	Piedmont	Turin	6	4	6	6	172	956	340
-2026-12	Jamaica	St. Andrew Parish	Kingston	6	4	6	6	7	74	37
-2026-12	Japan	Aichi	Nagoya	5	5	8	7	59	371	168
-2026-12	Japan	Nagano	(not set)	18	15	18	15	15	25	61
-2026-12	Japan	Osaka	Osaka	6	5	6	6	9	76	25
-2026-12	Japan	Tokyo	(not set)	9	8	10	10	46	184	125
-2026-12	Japan	Tokyo	Minato City	9	9	10	10	78	584	207
-2026-12	Japan	Tokyo	Shinjuku City	6	6	6	6	18	61	47
-2026-12	Japan	Tokyo	Suginami City	29	28	29	29	33	12	102
+2026-12	Israel	Jerusalem District	Jerusalem	12	12	12	12	25	36	100
+2026-12	Israel	Tel Aviv District	Tel Aviv-Yafo	19	19	24	23	121	502	392
+2026-12	Italy	Lazio	Rome	14	12	15	15	32	158	117
+2026-12	Italy	Lombardy	Milan	20	19	28	27	202	454	471
+2026-12	Italy	Piedmont	Turin	6	5	7	7	173	956	343
+2026-12	Jamaica	St. Andrew Parish	Kingston	10	7	10	10	10	74	47
+2026-12	Japan			13	13	13	13	13	0	41
+2026-12	Japan	(not set)	(not set)	7	6	7	7	30	29	54
+2026-12	Japan	Aichi	Nagoya	8	8	11	10	87	429	243
+2026-12	Japan	Nagano		31	26	31	27	26	2	91
+2026-12	Japan	Nagano	(not set)	22	19	22	19	19	25	73
+2026-12	Japan	Osaka	Osaka	8	7	8	8	11	99	33
+2026-12	Japan	Tokyo		7	6	7	7	37	56	69
+2026-12	Japan	Tokyo	(not set)	10	9	11	11	47	184	128
+2026-12	Japan	Tokyo	Minato City	13	13	14	14	82	584	219
+2026-12	Japan	Tokyo	Shibuya	47	42	47	42	43	51	142
+2026-12	Japan	Tokyo	Shinjuku City	56	54	56	54	66	62	197
+2026-12	Japan	Tokyo	Suginami City	202	185	201	189	190	17	623
 2026-12	Jordan	Amman Governorate	Amman	15	15	15	15	77	145	200
-2026-12	Kazakhstan	Almaty Region	Almaty	17	15	20	20	104	167	258
-2026-12	Kazakhstan	Astana	Astana	13	11	15	15	196	391	416
-2026-12	Kazakhstan	Karaganda Region	Karaganda	6	6	6	6	6	28	33
+2026-12	Kazakhstan	Almaty Region	Almaty	20	17	23	23	106	204	269
+2026-12	Kazakhstan	Astana	Astana	16	13	18	18	198	396	425
+2026-12	Kazakhstan	Karaganda Region	Karaganda	7	6	7	7	6	28	34
 2026-12	Kazakhstan	Shymkent	Shymkent	5	4	5	5	23	79	77
-2026-12	Kenya	Nairobi County	Nairobi	28	25	29	29	95	741	289
+2026-12	Kenya	Nairobi County	Nairobi	39	36	40	40	106	742	324
 2026-12	Kuwait	Al Jahra Governorate	Al Jahra	5	4	6	6	11	29	30
-2026-12	Kuwait	Hawalli Governorate	Salmiya	14	14	14	14	28	96	99
-2026-12	Kyrgyzstan	Bishkek City	Bishkek	9	9	9	9	50	123	130
-2026-12	Lebanon	Beirut Governorate	Beirut	10	10	10	10	25	53	90
+2026-12	Kuwait	Hawalli Governorate	Salmiya	20	19	20	20	33	96	115
+2026-12	Kyrgyzstan	Bishkek City	Bishkek	13	12	13	13	58	282	155
+2026-12	Laos	Vientiane Prefecture	Vientiane	5	5	5	5	5	48	32
+2026-12	Latvia	Riga	Riga	5	5	5	5	10	54	54
+2026-12	Lebanon	Beirut Governorate	Beirut	14	13	14	14	28	54	100
+2026-12	Lithuania	Kaunas County	Kaunas	5	4	5	5	10	55	41
 2026-12	Lithuania	Vilnius County	Vilnius	9	7	9	9	96	227	190
-2026-12	Malaysia	Federal Territory of Kuala Lumpur	Kuala Lumpur	72	71	80	79	353	969	970
+2026-12	Malaysia	Federal Territory of Kuala Lumpur	Kuala Lumpur	239	213	247	229	495	976	1432
 2026-12	Malaysia	Johor	Johor Bahru	14	12	14	14	20	108	85
-2026-12	Malaysia	Sabah	Kota Kinabalu	9	9	9	9	43	108	107
-2026-12	Malaysia	Sarawak	Kuching	7	7	7	7	11	34	43
-2026-12	Malaysia	Selangor	Ampang Jaya	5	5	5	5	10	9	36
+2026-12	Malaysia	Sabah	Kota Kinabalu	12	11	12	12	45	124	115
+2026-12	Malaysia	Sarawak	Kuching	8	7	8	8	11	34	44
+2026-12	Malaysia	Selangor	Ampang Jaya	6	6	6	6	11	18	41
 2026-12	Malaysia	Selangor	Batu Caves	6	5	6	6	30	71	72
 2026-12	Malaysia	Selangor	Kajang	6	6	6	6	11	26	38
 2026-12	Malaysia	Selangor	Petaling Jaya	10	10	10	10	65	125	161
 2026-12	Malaysia	Selangor	Puchong	6	6	6	6	15	36	51
-2026-12	Malaysia	Selangor	Shah Alam	14	13	14	14	24	56	91
+2026-12	Malaysia	Selangor	Shah Alam	16	15	16	16	26	56	97
 2026-12	Mali	Koulikoro Region	Kalabancoro	6	6	6	6	26	25	75
-2026-12	Mexico	Baja California	Tijuana	5	4	5	5	10	13	33
-2026-12	Mexico	Guanajuato	Leon	17	17	17	17	42	51	127
+2026-12	Mexico	Baja California	Tijuana	9	8	9	9	24	98	72
+2026-12	Mexico	Guanajuato	Leon	20	20	20	20	45	51	136
 2026-12	Mexico	Hidalgo	Pachuca	7	7	7	7	14	36	46
-2026-12	Mexico	Mexico City	Mexico City	43	42	45	44	87	181	308
-2026-12	Mexico	Michoacan	(not set)	7	7	7	7	12	16	46
+2026-12	Mexico	Mexico City	Mexico City	51	49	53	52	96	196	335
+2026-12	Mexico	Michoacan	(not set)	9	9	9	9	14	20	54
+2026-12	Mexico	Nuevo Leon	Ciudad Apodaca	6	5	6	6	10	7	33
 2026-12	Mexico	State of Mexico	Ecatepec de Morelos	8	8	8	8	28	35	85
+2026-12	Moldova	Chisinau	Chisinau	5	4	5	4	17	40	48
 2026-12	Mongolia	Ulaanbaatar	Ulaanbaatar	17	17	21	21	186	900	445
-2026-12	Morocco	Casablanca-Settat	Casablanca	30	25	32	30	114	306	347
-2026-12	Morocco	Fez-Meknes	Fes	6	5	6	6	19	49	59
+2026-12	Morocco	Casablanca-Settat	Casablanca	42	34	43	41	123	318	379
+2026-12	Morocco	Fez-Meknes	Fes	8	6	8	8	20	50	65
 2026-12	Morocco	Fez-Meknes	Meknes	7	7	7	7	23	31	74
-2026-12	Morocco	Marrakesh-Safi	Marrakesh	15	13	16	16	44	83	154
-2026-12	Morocco	Oriental	Oujda	6	6	6	6	11	24	50
-2026-12	Morocco	Rabat-Sale-Kenitra	Kenitra	5	5	5	5	13	473	40
-2026-12	Morocco	Rabat-Sale-Kenitra	Rabat	5	5	5	5	5	15	19
-2026-12	Morocco	Rabat-Sale-Kenitra	Sale	8	7	8	8	32	39	98
-2026-12	Morocco	Rabat-Sale-Kenitra	Temara	5	5	5	5	10	23	42
-2026-12	Morocco	Souss-Massa	Agadir	6	6	6	6	24	31	68
-2026-12	Morocco	Tangier-Tetouan-Al Hoceima	Tangier	7	7	7	7	11	84	55
-2026-12	Myanmar (Burma)	Yangon Region	Yangon	5	5	5	5	21	49	61
-2026-12	Nepal	Bagmati Province	Kathmandu	16	16	16	16	35	130	131
-2026-12	Nepal	Gandaki Province	(not set)	10	10	10	10	11	42	56
-2026-12	Nepal	Koshi Province	(not set)	10	10	10	10	15	20	50
-2026-12	Nepal	Koshi Province	Biratnagar	5	6	5	5	11	18	42
-2026-12	Nepal	Lumbini Province	(not set)	5	5	5	5	15	14	46
-2026-12	Netherlands	(not set)	(not set)	13	13	13	13	67	116	160
+2026-12	Morocco	Marrakesh-Safi	Marrakesh	17	15	18	18	46	83	160
+2026-12	Morocco	Oriental	Oujda	7	6	7	7	11	24	51
+2026-12	Morocco	Rabat-Sale-Kenitra	Kenitra	7	7	7	7	15	473	46
+2026-12	Morocco	Rabat-Sale-Kenitra	Rabat	8	7	8	8	7	43	30
+2026-12	Morocco	Rabat-Sale-Kenitra	Sale	9	8	9	9	33	39	101
+2026-12	Morocco	Rabat-Sale-Kenitra	Temara	8	8	8	8	13	23	51
+2026-12	Morocco	Souss-Massa	Agadir	9	8	9	9	26	31	75
+2026-12	Morocco	Tangier-Tetouan-Al Hoceima	Tangier	13	11	13	13	15	85	71
+2026-12	Myanmar (Burma)	Yangon Region	Yangon	8	7	8	8	23	50	68
+2026-12	Nepal	Bagmati Province	Kathmandu	19	18	19	19	37	130	138
+2026-12	Nepal	Bagmati Province	Lalitpur	5	5	5	5	10	21	34
+2026-12	Nepal	Gandaki Province	(not set)	11	11	11	11	13	58	67
+2026-12	Nepal	Koshi Province	(not set)	12	12	12	12	17	20	56
+2026-12	Nepal	Koshi Province	Biratnagar	6	7	6	6	12	18	45
+2026-12	Nepal	Lumbini Province	(not set)	8	8	8	8	18	14	55
+2026-12	Netherlands	(not set)	(not set)	14	14	14	14	68	116	163
+2026-12	Netherlands	Groningen	Groningen	5	5	5	5	9	48	42
 2026-12	Netherlands	North Brabant	Eindhoven	5	5	5	5	20	292	64
-2026-12	Netherlands	North Holland	Amsterdam	21	21	23	23	125	256	256
+2026-12	Netherlands	North Holland	Amsterdam	27	27	29	29	131	256	274
+2026-12	Netherlands	South Holland	Naaldwijk	6	6	6	6	18	53	59
 2026-12	Netherlands	South Holland	The Hague	5	4	5	5	16	50	45
-2026-12	New Zealand	Auckland	Auckland	7	7	10	8	19	293	79
-2026-12	New Zealand	Canterbury Region	Christchurch	5	5	5	5	40	167	109
-2026-12	Nicaragua	Managua	Managua	5	5	5	5	15	70	52
+2026-12	New Zealand	Auckland	Auckland	10	10	13	11	49	473	150
+2026-12	New Zealand	Canterbury Region	Christchurch	9	8	11	10	66	900	189
+2026-12	Nicaragua	Managua	Managua	6	6	6	6	16	70	55
 2026-12	Nigeria	Federal Capital Territory	Abuja	10	10	10	10	24	39	91
-2026-12	Nigeria	Lagos	Lagos	32	28	35	35	72	441	260
-2026-12	Nigeria	Rivers	Port Harcourt	5	4	8	8	13	120	35
-2026-12	North Macedonia	Greater Skopje	Skopje	5	5	5	5	14	29	44
+2026-12	Nigeria	Lagos	Lagos	37	33	40	40	77	452	279
+2026-12	Nigeria	Rivers	Port Harcourt	6	4	9	8	13	120	36
+2026-12	North Macedonia	Greater Skopje	Skopje	7	7	7	7	16	29	50
+2026-12	Norway	Oslo	Oslo Municipality	5	5	5	5	5	9	18
 2026-12	Oman	Dhofar Governorate	(not set)	6	6	6	6	11	17	45
-2026-12	Oman	Muscat Governorate	Muscat	17	15	17	17	40	75	123
-2026-12	Oman	Muscat Governorate	Seeb	5	5	5	5	19	22	55
-2026-12	Pakistan	Balochistan	Quetta	6	5	6	6	10	10	35
-2026-12	Pakistan	Islamabad Capital Territory	Islamabad	14	13	14	14	27	63	100
-2026-12	Pakistan	Punjab	(not set)	10	10	10	10	25	61	92
-2026-12	Pakistan	Punjab	Faisalabad	19	19	20	19	47	74	157
-2026-12	Pakistan	Punjab	Gujrat	5	5	5	5	14	21	43
-2026-12	Pakistan	Punjab	Lahore	48	47	48	48	122	423	411
-2026-12	Pakistan	Punjab	Rawalpindi	14	13	14	14	30	100	98
-2026-12	Pakistan	Sindh	Hyderabad	5	5	5	5	15	37	48
-2026-12	Pakistan	Sindh	Karachi	40	37	43	43	110	169	353
-2026-12	Panama	(not set)	Panama City	8	8	8	8	13	38	50
-2026-12	Paraguay	Asuncion	Asuncion	5	5	5	5	42	211	106
+2026-12	Oman	Muscat Governorate	Muscat	18	16	18	18	41	75	126
+2026-12	Oman	Muscat Governorate	Seeb	6	6	6	6	20	22	58
+2026-12	Pakistan	Balochistan	Quetta	7	6	7	7	11	10	38
+2026-12	Pakistan	Islamabad Capital Territory	Islamabad	15	14	15	15	28	63	103
+2026-12	Pakistan	Khyber Pakhtunkhwa	Peshawar	5	5	5	5	584	1930	869
+2026-12	Pakistan	Punjab	(not set)	12	12	12	12	27	65	100
+2026-12	Pakistan	Punjab	Faisalabad	20	20	21	20	48	74	160
+2026-12	Pakistan	Punjab	Gujranwala	6	5	6	6	10	27	38
+2026-12	Pakistan	Punjab	Gujrat	6	6	6	6	15	21	46
+2026-12	Pakistan	Punjab	Lahore	61	58	61	61	133	423	446
+2026-12	Pakistan	Punjab	Multan	7	7	7	7	17	12	48
+2026-12	Pakistan	Punjab	Rawalpindi	19	18	19	19	35	100	113
+2026-12	Pakistan	Sindh	Hyderabad	6	6	6	6	16	37	51
+2026-12	Pakistan	Sindh	Karachi	51	47	55	54	120	171	387
+2026-12	Palestine	Nablus	Nablus	5	4	5	5	9	33	35
+2026-12	Panama	(not set)	Panama City	11	11	11	11	45	94	114
+2026-12	Panama	Panama Oeste Province	La Chorrera	6	5	6	6	10	55	36
+2026-12	Paraguay	Asuncion	Asuncion	6	6	6	6	43	211	109
 2026-12	Paraguay	Central Department	(not set)	6	5	6	6	12	45	51
-2026-12	Peru	La Libertad	Trujillo	5	5	5	5	15	13	43
-2026-12	Peru	Lima Province		5	4	5	5	5	13	15
-2026-12	Peru	Lima Province	(not set)	30	27	30	30	185	497	448
-2026-12	Philippines	Calabarzon	Antipolo	9	8	9	9	26	269	106
-2026-12	Philippines	Calabarzon	Calamba	8	8	9	9	43	184	126
+2026-12	Peru	La Libertad	Trujillo	7	7	7	7	17	29	51
+2026-12	Peru	Lima Province		12	9	12	11	15	219	51
+2026-12	Peru	Lima Province	(not set)	34	31	35	35	190	510	463
+2026-12	Philippines	Calabarzon	Antipolo	10	9	10	10	27	269	109
+2026-12	Philippines	Calabarzon	Bacoor	5	5	5	5	8	16	33
+2026-12	Philippines	Calabarzon	Calamba	9	9	10	10	44	187	130
 2026-12	Philippines	Calabarzon	City of Santa Rosa	5	5	7	7	33	205	106
 2026-12	Philippines	Calabarzon	Imus	5	5	5	5	52	63	92
 2026-12	Philippines	Calabarzon	Lipa City	7	8	11	9	39	277	139
-2026-12	Philippines	Central Luzon	Angeles	12	11	13	12	39	290	141
-2026-12	Philippines	Central Visayas	Cebu City	9	8	11	9	31	167	102
-2026-12	Philippines	Davao Region	Davao City	19	18	21	20	121	507	325
-2026-12	Philippines	Metro Manila	Caloocan	5	5	6	6	36	181	88
-2026-12	Philippines	Metro Manila	Makati City	11	11	12	12	32	334	116
+2026-12	Philippines	Central Luzon	(not set)	6	6	8	8	70	305	157
+2026-12	Philippines	Central Luzon	Angeles	13	12	14	13	40	290	144
+2026-12	Philippines	Central Luzon	San Jose del Monte	6	6	6	6	96	308	186
+2026-12	Philippines	Central Visayas	Cebu City	11	9	12	10	32	167	105
+2026-12	Philippines	Davao Region	Davao City	21	20	23	22	135	538	357
+2026-12	Philippines	Metro Manila	Caloocan	6	5	7	7	36	181	89
+2026-12	Philippines	Metro Manila	Makati City	13	13	14	14	34	334	122
 2026-12	Philippines	Metro Manila	Manila	23	22	26	26	87	510	271
-2026-12	Philippines	Metro Manila	Paranaque	14	14	15	15	67	430	200
-2026-12	Philippines	Metro Manila	Pasig	10	9	10	10	15	268	62
-2026-12	Philippines	Metro Manila	Quezon City	18	18	19	19	54	234	185
+2026-12	Philippines	Metro Manila	Paranaque	16	15	17	17	72	459	219
+2026-12	Philippines	Metro Manila	Pasig	11	10	11	11	16	268	65
+2026-12	Philippines	Metro Manila	Quezon City	25	25	26	26	61	248	209
 2026-12	Philippines	Metro Manila	Taguig	6	6	6	6	11	134	42
 2026-12	Philippines	Northern Mindanao	Cagayan De Oro City	6	6	6	6	23	29	61
 2026-12	Philippines	Western Visayas	Bacolod	7	7	7	7	19	109	69
 2026-12	Philippines	Western Visayas	Iloilo City	5	5	6	6	53	357	155
 2026-12	Poland	Greater Poland Voivodeship	Poznan	5	3	9	8	64	135	185
-2026-12	Poland	Lesser Poland Voivodeship	Krakow	8	6	9	7	41	108	99
-2026-12	Poland	Lodz Voivodeship	Lodz	10	9	24	24	83	213	204
+2026-12	Poland	Lesser Poland Voivodeship	Krakow	10	8	11	9	43	119	107
+2026-12	Poland	Lodz Voivodeship	Lodz	9	9	24	24	83	213	204
 2026-12	Poland	Lower Silesian Voivodeship	Wroclaw	18	18	22	20	137	689	375
-2026-12	Poland	Masovian Voivodeship	Warsaw	37	35	42	41	153	748	406
+2026-12	Poland	Masovian Voivodeship	Warsaw	38	36	43	42	154	765	410
 2026-12	Poland	Silesian Voivodeship	Katowice	5	4	5	5	13	125	52
 2026-12	Portugal	Lisbon	Lisbon	13	12	14	13	215	513	662
-2026-12	Puerto Rico	San Juan	San Juan	6	5	9	8	264	883	463
-2026-12	Qatar	Doha Municipality	Doha	10	10	10	10	42	220	126
+2026-12	Puerto Rico	San Juan	San Juan	7	6	12	11	418	1135	703
+2026-12	Qatar	Doha Municipality	Doha	16	14	16	16	46	236	144
 2026-12	Romania	(not set)	(not set)	6	6	6	6	6	24	23
 2026-12	Romania	Bucharest	Bucharest	10	10	10	10	345	1127	595
 2026-12	Romania	Cluj County	Cluj-Napoca	5	5	7	6	78	181	170
-2026-12	Russia	Moscow	Moscow	32	26	55	48	878	3432	1593
-2026-12	Russia	Saint Petersburg	Saint Petersburg	9	8	14	14	184	220	327
-2026-12	Saudi Arabia	Eastern Province	Dammam	9	8	9	9	31	110	102
-2026-12	Saudi Arabia	Makkah Province	Jeddah	22	22	22	22	74	143	229
-2026-12	Saudi Arabia	Riyadh Province	Riyadh	17	15	17	17	95	614	256
-2026-12	Serbia	Vojvodina	Belgrade	9	8	9	9	31	145	109
-2026-12	Singapore			38	15	38	37	65	131	235
-2026-12	Singapore		Singapore	303	288	303	301	389	212	1254
-2026-12	Singapore	(not set)	(not set)	928	680	932	932	1678	2534	4786
-2026-12	Singapore	(not set)	Singapore	47650	46268	46417	46417	52765	7050	159395
+2026-12	Russia	Krasnodar Krai	Krasnodar	5	4	6	5	4	99	16
+2026-12	Russia	Moscow	Moscow	37	30	62	55	903	3528	1689
+2026-12	Russia	Saint Petersburg	Saint Petersburg	10	9	15	15	185	220	330
+2026-12	Russia	Voronezh Oblast	Voronezh	5	4	5	5	21	165	61
+2026-12	Saudi Arabia	Al Madinah Province	Madinah	6	6	6	6	46	64	109
+2026-12	Saudi Arabia	Aseer Province	Abha	5	4	5	5	17	59	53
+2026-12	Saudi Arabia	Eastern Province	Dammam	13	11	13	13	34	110	112
+2026-12	Saudi Arabia	Makkah Province	Jeddah	27	26	27	27	78	144	244
+2026-12	Saudi Arabia	Makkah Province	Makkah	5	5	5	5	10	25	39
+2026-12	Saudi Arabia	Riyadh Province	Riyadh	23	20	23	23	116	645	306
+2026-12	Serbia	Vojvodina	Belgrade	12	10	12	12	34	145	117
+2026-12	Singapore			15	14	15	14	14	0	43
+2026-12	Singapore		Singapore	2439	2383	2444	2400	2406	343	7473
+2026-12	Singapore	(not set)	(not set)	966	695	971	971	1743	2665	5021
+2026-12	Singapore	(not set)	Singapore	48012	46585	46670	46670	53183	7262	160742
 2026-12	Slovakia	Bratislava Region	Bratislava	5	4	5	4	12	93	51
 2026-12	Slovenia	Ljubljana	Ljubljana	7	6	7	7	18	133	61
-2026-12	South Africa	Gauteng	Pretoria	18	17	18	18	48	369	138
-2026-12	South Africa	Western Cape	Cape Town	24	23	24	24	65	160	218
-2026-12	South Korea	(not set)	(not set)	14	14	14	14	14	19	91
+2026-12	South Africa	Gauteng	Johannesburg	6	5	8	7	41	41	83
+2026-12	South Africa	Gauteng	Pretoria	26	21	26	26	52	369	154
+2026-12	South Africa	Gauteng	Sandton	5	4	5	5	8	68	28
+2026-12	South Africa	Gauteng	Soweto	7	6	7	7	16	17	51
+2026-12	South Africa	Western Cape	Cape Town	30	28	30	30	94	395	280
+2026-12	South Korea	(not set)	(not set)	15	15	15	15	15	20	98
 2026-12	South Korea	Daejeon	Daejeon	5	4	7	7	30	26	97
 2026-12	South Korea	Incheon	Incheon	8	8	8	8	47	280	128
-2026-12	South Korea	Seoul	Seoul	19	15	24	19	250	4061	536
-2026-12	Spain	(not set)	(not set)	6	6	8	8	16	100	45
-2026-12	Spain	Andalusia	(not set)	6	6	6	6	12	9	35
-2026-12	Spain	Andalusia	Malaga	7	6	8	7	9	15	48
-2026-12	Spain	Catalonia	Barcelona	5	4	5	5	524	1142	860
-2026-12	Spain	Community of Madrid	Madrid	24	24	24	24	177	689	433
-2026-12	Spain	Valencian Community	Valencia	10	9	10	10	126	271	268
-2026-12	Sri Lanka	Western Province	Colombo	6	6	8	7	40	137	101
+2026-12	South Korea	Seoul	Seoul	20	16	25	20	251	4061	539
+2026-12	Spain	(not set)	(not set)	7	7	9	9	19	100	58
+2026-12	Spain	Andalusia	(not set)	7	7	7	7	13	9	38
+2026-12	Spain	Andalusia	Malaga	8	7	9	8	10	15	51
+2026-12	Spain	Catalonia	Barcelona	6	5	6	6	525	1151	864
+2026-12	Spain	Community of Madrid	Madrid	31	29	31	31	194	745	480
+2026-12	Spain	Valencian Community	Valencia	11	10	11	11	127	271	271
+2026-12	Sri Lanka	Western Province	Colombo	7	7	9	8	41	144	106
 2026-12	Sweden	Stockholm County	Sollentuna	8	8	9	8	67	322	188
 2026-12	Sweden	Stockholm County	Stockholm	7	6	10	10	21	103	67
 2026-12	Sweden	Vastra Gotaland County	Gothenburg	7	6	7	7	52	606	133
-2026-12	Switzerland	(not set)	(not set)	5	4	5	4	20	122	61
+2026-12	Switzerland	(not set)	(not set)	6	5	6	5	21	122	64
 2026-12	Switzerland	Zurich	Zurich	7	6	8	8	46	114	102
 2026-12	Syria	(not set)	(not set)	8	8	8	8	13	37	65
 2026-12	Taiwan	Hsinchu City	East District	5	5	5	5	23	82	72
-2026-12	Taiwan	Tainan City	(not set)	5	5	12	10	195	1193	456
-2026-12	Thailand	Bangkok	Bangkok	60	58	64	64	214	1027	688
-2026-12	Thailand	Chon Buri	Pattaya City	8	8	8	8	12	96	43
-2026-12	Trinidad & Tobago	Port of Spain Corporation	Port of Spain	5	5	9	9	34	63	86
+2026-12	Taiwan	Tainan City	(not set)	5	5	13	11	196	1193	458
+2026-12	Thailand	Bangkok	Bangkok	66	62	70	70	233	1137	748
+2026-12	Thailand	Chon Buri	Pattaya City	9	9	9	9	13	96	46
+2026-12	Togo	Maritime Region	Lome	5	4	5	5	4	9	16
+2026-12	Trinidad & Tobago	Port of Spain Corporation	Port of Spain	7	7	13	13	38	63	96
 2026-12	Tunisia	Ariana Governorate	Ariana Superieur	8	8	9	9	42	128	113
-2026-12	Tunisia	Sousse Governorate	Sousse	5	5	5	5	15	19	46
-2026-12	Tunisia	Tunis Governorate	Tunis	19	16	19	19	42	150	149
-2026-12	Türkiye	Ankara	Ankara	19	19	19	19	207	898	506
-2026-12	Türkiye	Antalya	Antalya	5	5	5	5	33	55	97
-2026-12	Türkiye	Bursa	Bursa	11	12	12	12	29	380	105
-2026-12	Türkiye	Istanbul	Istanbul	59	56	70	68	683	2501	1454
-2026-12	Türkiye	Izmir	Izmir	11	12	12	12	72	104	186
-2026-12	Türkiye	Konya	Konya	11	11	11	11	46	156	134
-2026-12	Ukraine	Kyiv city	Kyiv	26	25	29	28	302	842	549
-2026-12	Ukraine	Lviv Oblast	Lviv	8	7	9	9	17	44	67
+2026-12	Tunisia	Sousse Governorate	Sousse	6	5	6	6	15	19	47
+2026-12	Tunisia	Tunis Governorate	Tunis	26	22	26	26	48	177	169
+2026-12	Türkiye	Ankara	Ankara	26	22	26	26	210	899	521
+2026-12	Türkiye	Antalya	Antalya	7	7	7	7	35	55	103
+2026-12	Türkiye	Bursa	Bursa	14	13	15	15	30	387	112
+2026-12	Türkiye	Gaziantep	Gaziantep	6	6	6	6	16	19	49
+2026-12	Türkiye	Istanbul	Istanbul	72	67	83	81	701	2591	1527
+2026-12	Türkiye	Izmir	Izmir	16	14	17	17	103	126	253
+2026-12	Türkiye	Konya	Konya	14	13	14	14	48	156	141
+2026-12	Ukraine	Kyiv city	Kyiv	27	26	30	29	303	842	552
+2026-12	Ukraine	Lviv Oblast	Lviv	8	8	10	10	18	44	70
 2026-12	Ukraine	Odesa Oblast	Odesa	5	4	6	6	9	26	31
 2026-12	Ukraine	Poltava Oblast	Poltava	6	6	6	6	6	10	26
-2026-12	United Arab Emirates	Abu Dhabi	Abu Dhabi	28	28	28	28	104	285	311
-2026-12	United Arab Emirates	Ajman	Ajman	5	4	5	5	7	37	26
-2026-12	United Arab Emirates	Dubai	Dubai	49	47	52	52	245	678	633
-2026-12	United Arab Emirates	Sharjah	Sharjah	27	27	28	28	242	877	548
+2026-12	United Arab Emirates	Abu Dhabi	Abu Dhabi	32	31	32	32	108	285	322
+2026-12	United Arab Emirates	Abu Dhabi	Al Ain	6	4	6	5	4	8	23
+2026-12	United Arab Emirates	Ajman	Ajman	6	5	6	6	10	83	39
+2026-12	United Arab Emirates	Dubai	Dubai	61	56	64	64	254	678	663
+2026-12	United Arab Emirates	Sharjah	Sharjah	31	30	32	32	245	877	558
+2026-12	United Kingdom			5	4	5	5	4	5	19
 2026-12	United Kingdom	(not set)	(not set)	42	41	43	43	136	238	383
-2026-12	United Kingdom	England	(not set)	36	34	47	46	349	1997	946
-2026-12	United Kingdom	England	Bath	16	14	19	18	142	403	338
-2026-12	United Kingdom	England	Birmingham	16	13	16	15	52	264	162
-2026-12	United Kingdom	England	Bolton	5	5	5	5	5	64	24
+2026-12	United Kingdom	England		6	6	9	9	216	1877	405
+2026-12	United Kingdom	England	(not set)	37	35	48	47	350	1997	949
+2026-12	United Kingdom	England	Bath	17	15	20	19	143	441	342
+2026-12	United Kingdom	England	Birmingham	24	21	24	23	60	264	186
+2026-12	United Kingdom	England	Bolton	8	8	8	8	8	64	33
 2026-12	United Kingdom	England	Brighton and Hove	9	5	14	14	253	1383	591
-2026-12	United Kingdom	England	Bristol	6	2	7	7	86	159	209
+2026-12	United Kingdom	England	Bristol	7	2	8	8	86	159	210
 2026-12	United Kingdom	England	Cambridge	27	16	39	36	178	732	572
-2026-12	United Kingdom	England	Eccleshall	52	52	52	52	52	5	177
-2026-12	United Kingdom	England	Leeds	10	10	11	11	21	21	86
-2026-12	United Kingdom	England	Liverpool	5	5	5	5	6	26	18
-2026-12	United Kingdom	England	London	129	109	145	137	1260	5333	2949
-2026-12	United Kingdom	England	Manchester	7	7	7	7	32	169	106
-2026-12	United Kingdom	England	Newcastle upon Tyne	7	5	10	10	14	8	51
+2026-12	United Kingdom	England	Eccleshall	78	78	78	78	83	7	272
+2026-12	United Kingdom	England	Kingston upon Hull	7	5	7	7	11	167	33
+2026-12	United Kingdom	England	Leeds	13	12	14	14	23	21	93
+2026-12	United Kingdom	England	Liverpool	8	8	8	8	45	127	95
+2026-12	United Kingdom	England	London	170	146	189	180	1436	5550	3310
+2026-12	United Kingdom	England	Luton	5	4	5	5	19	376	68
+2026-12	United Kingdom	England	Manchester	13	13	13	13	40	210	130
+2026-12	United Kingdom	England	Newcastle upon Tyne	10	8	13	13	17	8	60
 2026-12	United Kingdom	England	Oxford	8	5	9	9	39	346	133
-2026-12	United Kingdom	England	Plymouth	9	5	12	12	67	146	169
-2026-12	United Kingdom	England	Slough	165	164	164	164	167	291	506
+2026-12	United Kingdom	England	Plymouth	11	6	14	14	69	146	174
+2026-12	United Kingdom	England	Slough	206	205	205	205	210	372	634
 2026-12	United Kingdom	England	Southampton	5	4	9	7	81	82	168
 2026-12	United Kingdom	England	Walsall	5	5	5	5	8	11	35
-2026-12	United Kingdom	Northern Ireland	Belfast	7	7	8	8	18	59	69
-2026-12	United Kingdom	Scotland	(not set)	31	25	41	36	245	1608	640
-2026-12	United Kingdom	Scotland	Edinburgh	10	6	17	14	33	323	104
-2026-12	United Kingdom	Scotland	Glasgow	13	13	16	15	69	269	216
-2026-12	United Kingdom	Wales	Cardiff	6	5	6	6	74	687	171
-2026-12	United States			5	5	5	5	15	46	47
-2026-12	United States	(not set)	(not set)	128	116	135	135	516	1011	1363
-2026-12	United States	Alabama	Birmingham	20	20	21	21	68	369	190
-2026-12	United States	Alabama	Huntsville	10	11	12	12	138	420	285
-2026-12	United States	Alabama	Mobile	12	12	13	13	69	310	184
-2026-12	United States	Arizona	Phoenix	37	35	39	38	370	1860	824
-2026-12	United States	Arizona	Tempe	6	6	6	6	360	1204	708
-2026-12	United States	Arizona	Tucson	8	7	9	9	37	151	188
-2026-12	United States	Arkansas	Little Rock	6	6	6	6	32	389	80
-2026-12	United States	California		8	7	8	8	16	14	43
-2026-12	United States	California	(not set)	36	34	41	38	115	398	348
-2026-12	United States	California	Arden-Arcade	6	6	6	6	11	112	38
-2026-12	United States	California	Bakersfield	7	7	7	7	10	62	39
-2026-12	United States	California	Chula Vista	8	8	8	8	17	58	61
+2026-12	United Kingdom	Northern Ireland	Belfast	11	11	12	12	22	59	81
+2026-12	United Kingdom	Scotland		9	8	9	9	9	0	26
+2026-12	United Kingdom	Scotland	(not set)	32	26	42	37	246	1608	643
+2026-12	United Kingdom	Scotland	Edinburgh	13	7	20	17	35	324	110
+2026-12	United Kingdom	Scotland	Glasgow	20	20	23	22	83	304	260
+2026-12	United Kingdom	Wales	Cardiff	13	11	13	13	80	687	190
+2026-12	United States			16	15	16	16	58	144	150
+2026-12	United States	(not set)	(not set)	133	121	140	140	531	1057	1410
+2026-12	United States	Alabama	Birmingham	23	22	24	24	70	370	197
+2026-12	United States	Alabama	Huntsville	13	14	15	15	141	420	294
+2026-12	United States	Alabama	Mobile	16	16	17	17	73	310	196
+2026-12	United States	Alabama	Montgomery	6	4	6	5	13	89	50
+2026-12	United States	Arizona	Glendale	6	6	6	6	16	122	64
+2026-12	United States	Arizona	Phoenix	43	40	45	44	376	1869	842
+2026-12	United States	Arizona	Tempe	8	7	8	8	361	1205	714
+2026-12	United States	Arizona	Tucson	9	8	10	10	38	157	192
+2026-12	United States	Arkansas	Little Rock	11	10	11	11	44	407	115
+2026-12	United States	California		172	151	172	153	152	2	502
+2026-12	United States	California	(not set)	44	42	50	47	132	412	394
+2026-12	United States	California	Anaheim	7	7	8	8	23	245	71
+2026-12	United States	California	Arden-Arcade	7	7	7	7	12	112	41
+2026-12	United States	California	Bakersfield	8	8	8	8	11	62	42
+2026-12	United States	California	Baldwin Park	5	5	5	5	10	8	34
+2026-12	United States	California	Bellflower	6	6	6	6	21	21	50
+2026-12	United States	California	Chula Vista	9	9	9	9	18	58	64
+2026-12	United States	California	Concord	5	5	5	5	5	0	16
 2026-12	United States	California	Escondido	5	5	5	5	10	7	32
-2026-12	United States	California	Fairfield	5	5	5	5	24	196	67
+2026-12	United States	California	Fairfield	7	7	7	7	26	196	73
 2026-12	United States	California	Fremont	5	5	5	5	63	151	115
-2026-12	United States	California	Fresno	15	14	16	16	22	98	99
-2026-12	United States	California	Irvine	9	7	10	9	28	162	108
-2026-12	United States	California	Long Beach	7	7	7	7	33	604	95
-2026-12	United States	California	Los Angeles	121	115	135	131	1050	4427	2322
+2026-12	United States	California	Fresno	18	16	19	19	24	102	107
+2026-12	United States	California	Friant	11	11	11	11	11	1	36
+2026-12	United States	California	Irvine	12	10	13	12	34	199	130
+2026-12	United States	California	Long Beach	9	9	9	9	35	604	101
+2026-12	United States	California	Los Angeles	147	136	163	159	1091	4527	2460
+2026-12	United States	California	Moreno Valley	5	4	5	5	7	67	35
 2026-12	United States	California	Napa	7	7	7	7	216	700	424
+2026-12	United States	California	Norwalk	5	5	5	5	15	37	40
 2026-12	United States	California	Ontario	6	6	6	6	6	6	26
 2026-12	United States	California	Orange	5	5	5	5	10	20	40
+2026-12	United States	California	Oxnard	6	5	6	6	5	14	28
 2026-12	United States	California	Rancho Cucamonga	6	6	6	6	11	11	36
-2026-12	United States	California	Riverside	5	5	6	6	11	35	39
-2026-12	United States	California	Sacramento	10	10	10	10	10	23	44
-2026-12	United States	California	San Diego	30	25	62	60	148	484	396
-2026-12	United States	California	San Francisco	14	13	23	20	314	1870	675
-2026-12	United States	California	San Jose	42	38	49	47	191	1056	522
-2026-12	United States	California	Santa Clara	139	140	139	139	303	612	930
-2026-12	United States	California	Stockton	7	6	7	6	38	135	95
+2026-12	United States	California	Reedley	9	8	9	9	8	0	25
+2026-12	United States	California	Riverside	6	5	7	7	11	35	40
+2026-12	United States	California	Sacramento	13	12	13	13	14	24	64
+2026-12	United States	California	San Bernardino	5	4	5	5	4	10	18
+2026-12	United States	California	San Diego	35	30	67	65	165	529	438
+2026-12	United States	California	San Francisco	18	16	28	25	339	2047	728
+2026-12	United States	California	San Jose	53	49	60	58	202	1056	555
+2026-12	United States	California	Santa Clara	192	191	192	192	355	635	1093
+2026-12	United States	California	Stockton	10	9	10	9	41	135	104
 2026-12	United States	California	Ventura	6	5	7	7	146	810	268
-2026-12	United States	Colorado		7	7	7	7	7	1	22
-2026-12	United States	Colorado	(not set)	384	381	385	383	1715	2262	4643
-2026-12	United States	Colorado	Colorado Springs	7	7	7	7	20	96	71
-2026-12	United States	Colorado	Denver	27	25	30	29	159	915	379
+2026-12	United States	California	Whittier	5	5	5	5	9	5	27
+2026-12	United States	Colorado		188	187	188	187	1109	1251	2921
+2026-12	United States	Colorado	(not set)	391	388	392	390	1722	2263	4665
+2026-12	United States	Colorado	Colorado Springs	9	9	9	9	25	116	89
+2026-12	United States	Colorado	Denver	31	30	35	34	164	921	396
 2026-12	United States	Colorado	Fort Collins	6	5	7	7	70	413	148
-2026-12	United States	Colorado	Gunnison	5	5	5	5	5	12	17
+2026-12	United States	Colorado	Gunnison	7	7	7	7	7	12	23
 2026-12	United States	Colorado	Highlands Ranch	6	6	7	7	30	214	71
-2026-12	United States	Connecticut	Bridgeport	5	4	5	5	9	6	30
-2026-12	United States	Connecticut	Hartford	10	8	10	10	64	164	159
-2026-12	United States	Connecticut	New Haven	17	14	19	17	101	414	246
-2026-12	United States	Connecticut	Waterbury	6	5	6	6	17	14	63
+2026-12	United States	Connecticut	Bridgeport	6	5	6	6	10	6	33
+2026-12	United States	Connecticut	Hartford	11	9	11	11	65	164	162
+2026-12	United States	Connecticut	New Haven	19	16	21	19	103	414	255
+2026-12	United States	Connecticut	Waterbury	7	6	7	7	18	14	66
 2026-12	United States	Delaware	Dover	6	6	6	6	11	4	31
-2026-12	United States	District of Columbia	Washington	20	20	24	23	52	238	180
-2026-12	United States	Florida		5	4	5	5	10	141	39
-2026-12	United States	Florida	(not set)	58	48	66	65	474	2295	1154
-2026-12	United States	Florida	Boca Raton	6	6	6	6	10	706	43
+2026-12	United States	District of Columbia	Washington	28	28	32	31	60	238	204
+2026-12	United States	Florida		7	6	7	7	23	118	73
+2026-12	United States	Florida	(not set)	63	53	73	72	486	2436	1198
+2026-12	United States	Florida	Boca Raton	8	8	8	8	12	706	49
 2026-12	United States	Florida	Brandon	5	5	5	5	15	14	46
-2026-12	United States	Florida	Brownsville	6	6	6	6	21	16	60
-2026-12	United States	Florida	Cape Coral	6	6	6	6	11	39	40
-2026-12	United States	Florida	Clearwater	5	4	6	6	22	6	64
-2026-12	United States	Florida	Gainesville	6	6	7	7	120	286	230
-2026-12	United States	Florida	Jacksonville	26	26	27	27	150	565	377
+2026-12	United States	Florida	Brownsville	7	7	7	7	22	19	70
+2026-12	United States	Florida	Cape Coral	7	7	7	7	27	85	74
+2026-12	United States	Florida	Clearwater	5	4	7	7	29	6	82
+2026-12	United States	Florida	Davie	5	5	5	5	26	64	64
+2026-12	United States	Florida	Fort Myers	5	5	5	5	8	14	27
+2026-12	United States	Florida	Gainesville	7	7	8	8	121	286	233
+2026-12	United States	Florida	Hollywood	5	5	5	5	9	13	35
+2026-12	United States	Florida	Jacksonville	39	38	40	40	162	565	414
+2026-12	United States	Florida	Kissimmee	7	7	7	7	7	3	26
+2026-12	United States	Florida	Lakeland	6	6	6	6	14	42	52
 2026-12	United States	Florida	Margate	5	5	5	5	15	10	49
-2026-12	United States	Florida	Miami	30	27	33	33	160	445	378
-2026-12	United States	Florida	Orlando	20	20	21	20	83	320	244
+2026-12	United States	Florida	Miami	37	34	41	41	179	498	426
+2026-12	United States	Florida	Miramar	5	5	5	5	8	7	24
+2026-12	United States	Florida	Orlando	21	21	22	21	84	320	247
 2026-12	United States	Florida	Pembroke Pines	5	5	5	5	10	3	32
-2026-12	United States	Florida	St. Petersburg	7	7	13	13	51	125	161
-2026-12	United States	Florida	Tampa	11	12	12	12	104	801	272
-2026-12	United States	Georgia	(not set)	12	11	12	12	21	115	80
-2026-12	United States	Georgia	Atlanta	52	47	55	54	268	888	675
+2026-12	United States	Florida	St. Petersburg	8	7	14	14	51	125	162
+2026-12	United States	Florida	Tallahassee	5	5	5	5	5	9	24
+2026-12	United States	Florida	Tampa	13	14	14	14	106	801	278
+2026-12	United States	Florida	Wildwood	5	5	5	5	5	11	16
+2026-12	United States	Georgia	(not set)	14	13	14	14	23	115	86
+2026-12	United States	Georgia	Atlanta	69	62	72	71	302	940	757
+2026-12	United States	Georgia	Augusta	5	4	6	6	8	73	35
+2026-12	United States	Georgia	Columbus	6	6	6	6	6	6	26
 2026-12	United States	Georgia	McDonough	5	5	5	5	5	6	19
 2026-12	United States	Georgia	Riverdale	5	5	5	5	10	21	44
-2026-12	United States	Georgia	Savannah	5	5	5	5	10	7	35
+2026-12	United States	Georgia	Savannah	8	8	8	8	13	7	44
 2026-12	United States	Georgia	Stockbridge	6	6	6	6	10	8	33
-2026-12	United States	Georgia	Stonecrest	5	5	5	5	10	9	31
-2026-12	United States	Georgia	Warner Robins	6	5	7	6	17	193	69
-2026-12	United States	Hawaii	Honolulu	20	20	20	20	48	107	152
-2026-12	United States	Illinois	(not set)	6	6	6	6	72	314	154
-2026-12	United States	Illinois	Chicago	376	372	387	385	863	1982	2507
+2026-12	United States	Georgia	Stonecrest	6	6	6	6	11	9	34
+2026-12	United States	Georgia	Warner Robins	8	6	9	8	18	194	73
+2026-12	United States	Hawaii	Honolulu	27	27	27	27	62	130	218
+2026-12	United States	Illinois	(not set)	7	7	7	7	73	314	157
+2026-12	United States	Illinois	Chicago	551	542	562	559	1070	2161	3173
 2026-12	United States	Illinois	Glenview	10	10	10	10	10	0	37
-2026-12	United States	Illinois	Joliet	5	5	5	5	6	148	20
-2026-12	United States	Indiana	(not set)	7	7	8	7	80	196	171
+2026-12	United States	Illinois	Joliet	6	6	6	6	7	148	23
+2026-12	United States	Indiana		5	3	5	5	9	0	30
+2026-12	United States	Indiana	(not set)	8	8	10	9	87	196	194
+2026-12	United States	Indiana	Evansville	5	5	5	5	37	245	111
 2026-12	United States	Indiana	Fort Wayne	7	7	7	7	47	176	121
-2026-12	United States	Indiana	Indianapolis	28	28	35	32	147	655	426
-2026-12	United States	Iowa	Council Bluffs	88	88	88	88	88	29	283
-2026-12	United States	Iowa	Des Moines	140	139	140	139	1053	1380	2743
-2026-12	United States	Kansas	(not set)	10	9	10	10	20	13	66
-2026-12	United States	Kansas	Wichita	52	51	52	52	81	118	305
-2026-12	United States	Kentucky	Lexington	6	6	6	6	9	34	39
-2026-12	United States	Kentucky	Louisville	10	10	10	10	50	144	134
+2026-12	United States	Indiana	Indianapolis	37	37	44	41	193	804	544
+2026-12	United States	Iowa	Council Bluffs	89	89	89	89	89	29	286
+2026-12	United States	Iowa	Des Moines	145	144	145	144	1058	1380	2758
+2026-12	United States	Kansas		5	5	5	5	5	0	15
+2026-12	United States	Kansas	(not set)	11	10	11	11	21	13	69
+2026-12	United States	Kansas	Wichita	65	64	65	65	94	118	344
+2026-12	United States	Kentucky	Lexington	7	7	7	7	10	34	42
+2026-12	United States	Kentucky	Louisville	15	15	15	15	67	207	182
 2026-12	United States	Louisiana	Baton Rouge	5	5	5	5	22	92	61
-2026-12	United States	Louisiana	New Orleans	13	13	13	13	32	93	110
-2026-12	United States	Maryland	(not set)	12	12	12	12	27	47	96
-2026-12	United States	Maryland	Baltimore	30	28	34	34	135	566	375
-2026-12	United States	Massachusetts	Boston	39	35	47	45	242	2289	598
-2026-12	United States	Massachusetts	Cambridge	7	6	24	20	1245	2515	1671
-2026-12	United States	Massachusetts	Somerville	6	5	7	7	32	1378	94
+2026-12	United States	Louisiana	New Orleans	18	18	18	18	37	93	125
+2026-12	United States	Louisiana	Shreveport	5	5	5	5	15	143	50
+2026-12	United States	Maryland	(not set)	14	14	14	14	124	112	243
+2026-12	United States	Maryland	Baltimore	43	40	47	46	147	566	412
+2026-12	United States	Maryland	Clinton	5	5	5	5	5	11	23
+2026-12	United States	Maryland	Columbia	5	5	5	5	10	124	34
+2026-12	United States	Maryland	Glen Burnie	5	4	5	4	35	14	108
+2026-12	United States	Massachusetts	Boston	50	46	60	58	255	2289	635
+2026-12	United States	Massachusetts	Cambridge	8	7	25	21	1246	2516	1675
+2026-12	United States	Massachusetts	Somerville	7	6	8	8	33	1378	97
 2026-12	United States	Michigan	(not set)	7	6	8	8	27	50	76
 2026-12	United States	Michigan	Ann Arbor	11	11	23	19	350	5117	776
-2026-12	United States	Michigan	Detroit	24	24	24	24	42	147	164
-2026-12	United States	Minnesota	Minneapolis	15	14	15	15	102	298	267
+2026-12	United States	Michigan	Detroit	30	30	30	30	48	147	182
+2026-12	United States	Michigan	Kentwood	5	5	5	5	96	195	175
+2026-12	United States	Minnesota	Minneapolis	20	19	20	20	111	315	296
 2026-12	United States	Mississippi	Jackson	5	4	5	5	6	11	32
-2026-12	United States	Missouri	Kansas City	27	26	29	28	102	423	317
-2026-12	United States	Missouri	St. Louis	9	9	9	9	26	44	66
-2026-12	United States	Nebraska	Omaha	12	12	12	12	110	409	234
-2026-12	United States	Nevada	Las Vegas Valley	44	43	46	45	145	535	440
-2026-12	United States	Nevada	Reno	5	4	5	5	13	19	50
-2026-12	United States	New Jersey		11	11	11	11	12	0	34
-2026-12	United States	New Jersey	(not set)	24	23	24	24	37	71	130
-2026-12	United States	New Jersey	Jersey City	8	7	9	8	8	19	36
-2026-12	United States	New Jersey	Newark	23	20	24	23	127	341	302
-2026-12	United States	New Jersey	North Bergen	324	324	323	323	324	704	1004
-2026-12	United States	New Jersey	Princeton	5	4	14	10	135	259	279
+2026-12	United States	Missouri	Kansas City	31	30	33	32	110	423	333
+2026-12	United States	Missouri	St. Louis	11	11	11	11	28	44	72
+2026-12	United States	Nebraska	Omaha	16	16	16	16	114	409	246
+2026-12	United States	Nevada	Las Vegas Valley	55	54	57	56	156	554	474
+2026-12	United States	Nevada	Reno	7	6	7	7	15	19	56
+2026-12	United States	New Jersey		11	11	11	11	11	0	33
+2026-12	United States	New Jersey	(not set)	35	34	35	35	49	71	164
+2026-12	United States	New Jersey	Clifton	6	5	6	6	5	15	28
+2026-12	United States	New Jersey	Edison	5	5	5	5	12	76	38
+2026-12	United States	New Jersey	Franklin Township	5	5	5	5	31	43	71
+2026-12	United States	New Jersey	Jersey City	9	8	10	9	9	19	39
+2026-12	United States	New Jersey	Newark	24	22	26	25	129	341	308
+2026-12	United States	New Jersey	North Bergen	397	398	397	397	403	1054	1246
+2026-12	United States	New Jersey	Princeton	6	5	15	11	174	623	390
 2026-12	United States	New Jersey	Trenton	5	5	5	5	10	35	38
-2026-12	United States	New Mexico	Albuquerque	14	14	18	18	43	156	146
-2026-12	United States	New York	(not set)	14	13	14	14	82	291	239
+2026-12	United States	New Jersey	Union	5	4	5	5	4	9	21
+2026-12	United States	New Mexico	Albuquerque	16	16	20	20	45	156	152
+2026-12	United States	New York		5	5	5	5	10	1	29
+2026-12	United States	New York	(not set)	16	15	16	16	98	339	272
 2026-12	United States	New York	Albany	6	7	10	9	43	530	117
+2026-12	United States	New York	Buffalo	7	8	8	8	12	6	38
 2026-12	United States	New York	Cheektowaga	5	5	5	5	9	25	48
-2026-12	United States	New York	New York	278	269	293	286	729	2517	2258
-2026-12	United States	New York	Rochester	7	7	9	9	131	410	265
-2026-12	United States	New York	Syracuse	7	6	10	8	89	349	177
-2026-12	United States	New York	Yonkers	9	9	9	9	9	15	43
+2026-12	United States	New York	New York	352	341	368	360	842	2613	2568
+2026-12	United States	New York	Rochester	8	8	11	11	137	412	284
+2026-12	United States	New York	Syracuse	8	7	11	9	90	349	180
+2026-12	United States	New York	Yonkers	12	12	12	12	12	15	52
 2026-12	United States	North Carolina	(not set)	12	12	12	12	50	197	122
-2026-12	United States	North Carolina	Charlotte	37	36	38	37	193	618	476
-2026-12	United States	North Carolina	Durham	8	8	9	9	25	109	66
-2026-12	United States	North Carolina	Fayetteville	10	8	10	10	138	376	227
+2026-12	United States	North Carolina	Charlotte	46	45	47	46	203	621	505
+2026-12	United States	North Carolina	Concord	5	4	5	5	4	1	13
+2026-12	United States	North Carolina	Durham	10	10	11	11	28	109	73
+2026-12	United States	North Carolina	Fayetteville	16	13	16	16	143	376	243
 2026-12	United States	North Carolina	Greenville	5	5	5	5	10	16	32
-2026-12	United States	North Carolina	Lumberton	6	6	6	6	11	7	35
-2026-12	United States	North Carolina	Raleigh	11	10	11	11	46	96	123
-2026-12	United States	Ohio	(not set)	8	8	9	9	37	225	107
-2026-12	United States	Ohio	Akron	6	6	6	6	51	143	116
-2026-12	United States	Ohio	Cincinnati	10	10	10	10	15	16	52
-2026-12	United States	Ohio	Cleveland	13	13	13	13	22	38	81
-2026-12	United States	Ohio	Columbus	20	20	21	20	108	479	289
-2026-12	United States	Ohio	Hamilton	7	7	7	7	17	13	56
-2026-12	United States	Ohio	Toledo	5	4	5	5	5	6	24
-2026-12	United States	Oklahoma	Oklahoma City	18	17	22	21	149	575	379
+2026-12	United States	North Carolina	High Point	5	5	5	5	10	3	28
+2026-12	United States	North Carolina	Lumberton	7	7	7	7	12	7	38
+2026-12	United States	North Carolina	Raleigh	13	12	13	13	48	96	129
+2026-12	United States	Ohio	(not set)	10	10	11	11	42	240	127
+2026-12	United States	Ohio	Akron	7	7	7	7	52	143	119
+2026-12	United States	Ohio	Cincinnati	15	15	15	15	20	16	67
+2026-12	United States	Ohio	Cleveland	21	21	21	21	38	153	142
+2026-12	United States	Ohio	Columbus	22	22	23	22	110	479	295
+2026-12	United States	Ohio	Hamilton	8	8	8	8	18	13	59
+2026-12	United States	Ohio	Toledo	6	5	6	6	6	6	27
+2026-12	United States	Oklahoma	(not set)	5	5	5	5	13	25	41
+2026-12	United States	Oklahoma	Oklahoma City	22	21	27	26	156	637	403
 2026-12	United States	Oklahoma	Tulsa	5	5	5	5	43	799	87
-2026-12	United States	Oregon	Boardman	562	562	562	562	4255	5900	11075
-2026-12	United States	Oregon	Portland	9	9	9	9	286	1303	494
-2026-12	United States	Oregon	The Dalles	44	44	44	44	112	188	410
-2026-12	United States	Pennsylvania	(not set)	26	27	30	28	135	353	353
+2026-12	United States	Oregon	Boardman	563	563	563	563	4259	5900	11089
+2026-12	United States	Oregon	Portland	11	11	11	11	288	1303	500
+2026-12	United States	Oregon	The Dalles	45	45	45	45	116	195	427
+2026-12	United States	Pennsylvania		8	7	8	8	8	24	25
+2026-12	United States	Pennsylvania	(not set)	30	31	35	32	151	411	392
 2026-12	United States	Pennsylvania	Allentown	6	5	7	6	69	117	132
-2026-12	United States	Pennsylvania	Philadelphia	83	80	85	85	427	1452	1196
-2026-12	United States	Pennsylvania	Pittsburgh	16	15	16	15	57	220	155
+2026-12	United States	Pennsylvania	Mount Pocono	5	5	5	5	9	15	34
+2026-12	United States	Pennsylvania	Philadelphia	105	100	108	108	506	2518	1376
+2026-12	United States	Pennsylvania	Pittsburgh	19	18	19	18	60	220	164
+2026-12	United States	Pennsylvania	Stroudsburg	5	5	5	5	10	9	32
 2026-12	United States	Pennsylvania	Williamsport	6	6	6	6	11	3	31
+2026-12	United States	Rhode Island	Pawtucket	5	4	5	5	7	23	36
 2026-12	United States	Rhode Island	Providence	19	17	27	23	948	3446	1626
-2026-12	United States	South Carolina	North Charleston	9	9	9	9	15	19	59
-2026-12	United States	South Carolina	Rock Hill	5	4	5	5	4	18	25
-2026-12	United States	Tennessee	Chattanooga	7	7	7	7	15	65	55
-2026-12	United States	Tennessee	Memphis	22	21	22	22	26	29	115
-2026-12	United States	Tennessee	Nashville	20	17	26	23	134	207	343
-2026-12	United States	Texas	(not set)	30	25	34	34	95	260	277
+2026-12	United States	South Carolina	(not set)	6	6	6	6	46	26	85
+2026-12	United States	South Carolina	Greenville	6	6	6	6	48	231	109
+2026-12	United States	South Carolina	North Charleston	10	10	10	10	16	22	63
+2026-12	United States	South Carolina	Rock Hill	8	7	8	8	7	18	34
+2026-12	United States	South Carolina	Summerville	5	5	6	5	39	152	72
+2026-12	United States	Tennessee		7	7	7	7	7	0	21
+2026-12	United States	Tennessee	Chattanooga	11	11	11	11	19	65	67
+2026-12	United States	Tennessee	Knoxville	5	5	5	5	9	29	34
+2026-12	United States	Tennessee	Memphis	29	27	29	29	33	42	136
+2026-12	United States	Tennessee	Nashville	25	21	31	28	138	207	356
+2026-12	United States	Texas	(not set)	32	27	37	37	99	273	294
 2026-12	United States	Texas	Allen	9	9	11	11	440	2527	979
-2026-12	United States	Texas	Arlington	9	8	9	9	22	61	69
-2026-12	United States	Texas	Austin	37	36	39	39	142	570	379
-2026-12	United States	Texas	Dallas	46	45	49	48	172	774	587
-2026-12	United States	Texas	El Paso	12	12	13	13	31	107	97
-2026-12	United States	Texas	Fort Worth	16	15	18	17	43	291	142
+2026-12	United States	Texas	Amarillo	5	5	5	5	37	109	83
+2026-12	United States	Texas	Arlington	11	10	11	11	24	61	75
+2026-12	United States	Texas	Atascocita	5	5	5	5	6	12	22
+2026-12	United States	Texas	Austin	43	41	45	45	147	581	396
+2026-12	United States	Texas	Beaumont	5	5	5	5	5	4	20
+2026-12	United States	Texas	Dallas	56	53	59	58	184	911	630
+2026-12	United States	Texas	Denton	5	5	6	6	18	32	51
+2026-12	United States	Texas	El Paso	13	13	14	14	32	107	100
+2026-12	United States	Texas	Fort Worth	22	21	24	23	49	293	162
 2026-12	United States	Texas	Frisco	7	7	7	7	51	149	122
-2026-12	United States	Texas	Houston	90	87	99	96	712	2093	1733
-2026-12	United States	Texas	Lubbock	7	6	10	10	19	50	65
-2026-12	United States	Texas	McKinney	5	5	8	8	10	35	40
-2026-12	United States	Texas	Plano	5	5	5	5	41	177	121
-2026-12	United States	Texas	Round Rock	5	5	5	5	7	82	26
-2026-12	United States	Texas	San Antonio	41	41	44	43	195	1162	496
-2026-12	United States	Utah	Salt Lake City	6	6	6	6	33	96	98
+2026-12	United States	Texas	Houston	114	111	123	120	741	2219	1826
+2026-12	United States	Texas	Killeen	7	7	7	7	12	15	39
+2026-12	United States	Texas	Lewisville	5	4	5	5	4	5	17
+2026-12	United States	Texas	Lubbock	8	7	11	11	29	85	100
+2026-12	United States	Texas	Mansfield	5	4	5	5	118	390	244
+2026-12	United States	Texas	McKinney	6	6	9	9	11	35	43
+2026-12	United States	Texas	Plano	6	6	6	6	42	177	124
+2026-12	United States	Texas	Round Rock	6	6	6	6	8	82	29
+2026-12	United States	Texas	San Antonio	47	45	50	49	199	1169	511
+2026-12	United States	Texas	Temple	5	5	6	6	176	542	350
+2026-12	United States	Utah	Salt Lake City	7	7	7	7	34	96	101
 2026-12	United States	Vermont	Burlington	5	3	7	7	72	640	250
-2026-12	United States	Virginia		7	7	7	7	60	46	132
-2026-12	United States	Virginia	(not set)	22	20	25	23	253	625	520
-2026-12	United States	Virginia	Alexandria	7	5	8	8	28	39	69
-2026-12	United States	Virginia	Ashburn	378	392	382	381	1381	1996	3821
+2026-12	United States	Virginia	(not set)	29	27	32	30	313	671	652
+2026-12	United States	Virginia	Alexandria	7	6	9	9	32	55	86
+2026-12	United States	Virginia	Ashburn	441	456	445	444	1451	2086	4041
 2026-12	United States	Virginia	Boydton	408	408	408	408	3123	3423	8046
 2026-12	United States	Virginia	Chesapeake	9	9	10	9	29	124	95
 2026-12	United States	Virginia	Dale City	5	5	5	5	50	244	114
-2026-12	United States	Virginia	Newport News	5	5	5	5	13	31	51
-2026-12	United States	Virginia	Norfolk	7	7	7	7	22	107	60
-2026-12	United States	Virginia	Portsmouth	5	5	5	5	5	6	23
+2026-12	United States	Virginia	Fredericksburg	6	5	6	6	10	28	31
+2026-12	United States	Virginia	Newport News	7	7	7	7	15	31	57
+2026-12	United States	Virginia	Norfolk	10	10	10	10	25	107	69
+2026-12	United States	Virginia	Portsmouth	7	7	7	7	7	6	29
 2026-12	United States	Virginia	Reston	8	7	8	8	48	183	110
-2026-12	United States	Virginia	Richmond	10	10	10	10	83	121	215
+2026-12	United States	Virginia	Richmond	12	12	12	12	85	121	221
 2026-12	United States	Virginia	Suffolk	5	3	5	5	16	13	44
-2026-12	United States	Virginia	Virginia Beach	8	8	9	9	15	94	61
-2026-12	United States	Washington	Moses Lake	177	177	177	177	1189	1623	3037
-2026-12	United States	Washington	Seattle	43	40	53	50	1114	4444	2021
-2026-12	United States	West Virginia	(not set)	5	4	6	6	16	90	57
-2026-12	United States	Wisconsin	Milwaukee	18	18	18	18	56	142	196
+2026-12	United States	Virginia	Virginia Beach	10	10	11	11	17	94	67
+2026-12	United States	Washington	Moses Lake	192	191	192	192	1203	1624	3080
+2026-12	United States	Washington	Seattle	54	50	65	62	1262	4722	2287
+2026-12	United States	Washington	Spokane	6	5	6	6	13	179	42
+2026-12	United States	West Virginia	(not set)	6	5	7	7	17	90	60
+2026-12	United States	Wisconsin	Milwaukee	25	25	25	25	63	142	217
 2026-12	United States	Wisconsin	Waukesha	6	3	6	6	14	69	43
-2026-12	Uruguay	Montevideo Department	Montevideo	9	7	10	8	31	121	79
-2026-12	Uzbekistan		Samarkand	5	5	5	5	6	31	29
-2026-12	Uzbekistan		Tashkent	6	6	6	6	6	16	26
-2026-12	Uzbekistan	(not set)	Samarkand	18	18	18	18	63	92	194
-2026-12	Uzbekistan	(not set)	Tashkent	17	15	17	17	47	157	151
-2026-12	Venezuela	Capital District	Caracas	32	32	32	32	85	71	261
-2026-12	Venezuela	Carabobo	Valencia	7	6	7	7	15	39	53
-2026-12	Venezuela	Falcon	Punto Fijo	10	10	10	10	24	20	81
-2026-12	Venezuela	Lara	(not set)	7	6	7	6	21	13	62
+2026-12	Uruguay	Montevideo Department	Montevideo	12	9	13	11	33	121	86
+2026-12	Uzbekistan		Tashkent	5	3	5	5	3	12	13
+2026-12	Uzbekistan	(not set)	Samarkand	23	23	23	23	69	123	223
+2026-12	Uzbekistan	(not set)	Tashkent	23	21	23	23	53	173	177
+2026-12	Venezuela	Anzoategui	Barcelona	6	6	6	6	6	12	26
+2026-12	Venezuela	Bolivar	Guayana City	7	6	7	7	11	13	36
+2026-12	Venezuela	Capital District	Caracas	36	34	36	35	87	71	269
+2026-12	Venezuela	Carabobo	Valencia	8	7	8	8	16	39	56
+2026-12	Venezuela	Falcon	Coro	5	3	5	5	3	1	11
+2026-12	Venezuela	Falcon	Punto Fijo	11	11	11	11	25	20	84
+2026-12	Venezuela	Lara	(not set)	9	8	9	8	23	13	68
 2026-12	Venezuela	Lara	Barquisimeto	24	24	24	24	39	41	134
+2026-12	Venezuela	Lara	Cabudare	5	5	5	5	15	3	41
 2026-12	Venezuela	Miranda	Guatire	7	7	7	7	31	36	85
 2026-12	Venezuela	Portuguesa	Acarigua	5	5	5	5	9	9	31
 2026-12	Venezuela	Portuguesa	Guanare	5	5	5	5	5	16	25
-2026-12	Venezuela	Zulia	Maracaibo	16	16	16	16	39	82	141
-2026-12	Vietnam	An Giang	(not set)	10	9	10	10	41	107	115
+2026-12	Venezuela	Tachira	San Cristobal	6	6	6	6	6	4	26
+2026-12	Venezuela	Zulia	Maracaibo	17	16	17	17	39	82	142
+2026-12	Vietnam	An Giang	(not set)	12	11	12	12	43	107	121
 2026-12	Vietnam	An Giang	Phu Quoc	5	5	5	5	5	13	27
-2026-12	Vietnam	Bac Ninh	(not set)	11	11	11	11	21	50	87
-2026-12	Vietnam	Can Tho	Can Tho	20	20	20	20	61	201	191
-2026-12	Vietnam	Da Nang	Da Nang	23	23	23	23	101	165	269
-2026-12	Vietnam	Dak Lak	(not set)	12	12	12	12	12	39	66
-2026-12	Vietnam	Dong Nai City		5	5	5	5	8	20	28
-2026-12	Vietnam	Dong Nai City	(not set)	28	28	28	28	60	120	229
+2026-12	Vietnam	Bac Ninh	(not set)	14	14	14	14	24	50	96
+2026-12	Vietnam	Ca Mau	(not set)	5	5	5	5	10	12	32
+2026-12	Vietnam	Can Tho	Can Tho	21	21	21	21	62	201	194
+2026-12	Vietnam	Da Nang	Da Nang	27	26	27	26	104	172	281
+2026-12	Vietnam	Dak Lak	(not set)	14	14	14	14	14	39	72
+2026-12	Vietnam	Dong Nai City		8	8	8	8	8	9	26
+2026-12	Vietnam	Dong Nai City	(not set)	34	34	34	34	69	140	260
 2026-12	Vietnam	Dong Thap	(not set)	18	18	18	18	74	151	209
-2026-12	Vietnam	Gia Lai	(not set)	7	7	7	7	7	17	40
-2026-12	Vietnam	Ha Noi	Hanoi	137	134	141	141	344	5891	1104
-2026-12	Vietnam	Hai Phong	Haiphong	32	32	33	33	56	142	232
-2026-12	Vietnam	Ho Chi Minh	Ho Chi Minh City	130	130	130	130	258	537	912
-2026-12	Vietnam	Hue	Hue	6	6	6	6	6	10	31
-2026-12	Vietnam	Hung Yen	(not set)	25	25	25	25	54	96	202
+2026-12	Vietnam	Gia Lai	(not set)	8	8	8	8	8	17	43
+2026-12	Vietnam	Ha Noi	Hanoi	147	144	151	151	354	5891	1134
+2026-12	Vietnam	Hai Phong	Haiphong	37	35	38	38	60	144	244
+2026-12	Vietnam	Ho Chi Minh	Ho Chi Minh City	145	143	145	145	271	547	954
+2026-12	Vietnam	Hue	Hue	8	8	8	8	8	10	37
+2026-12	Vietnam	Hung Yen	(not set)	28	28	28	28	57	96	211
 2026-12	Vietnam	Khanh Hoa	(not set)	15	15	15	15	26	425	103
-2026-12	Vietnam	Lam Dong	(not set)	22	22	22	22	42	51	151
+2026-12	Vietnam	Lam Dong	(not set)	24	24	24	24	44	51	157
 2026-12	Vietnam	Lang Son	(not set)	7	7	7	7	12	10	47
-2026-12	Vietnam	Lao Cai	(not set)	7	7	7	7	30	41	76
+2026-12	Vietnam	Lao Cai	(not set)	8	8	8	8	31	45	81
 2026-12	Vietnam	Nghe An	(not set)	13	13	13	13	28	47	103
-2026-12	Vietnam	Ninh Binh	(not set)	14	14	14	14	33	46	108
-2026-12	Vietnam	Phu Tho	(not set)	12	12	12	12	27	21	84
-2026-12	Vietnam	Quang Ngai	(not set)	8	8	9	8	13	15	59
+2026-12	Vietnam	Ninh Binh	(not set)	16	16	16	16	35	46	114
+2026-12	Vietnam	Phu Tho	(not set)	16	16	16	16	31	21	96
+2026-12	Vietnam	Quang Ngai	(not set)	9	9	10	9	14	16	64
 2026-12	Vietnam	Son La	(not set)	14	14	14	14	19	42	77
-2026-12	Vietnam	Tay Ninh	(not set)	19	19	19	19	29	52	124
-2026-12	Vietnam	Thai Nguyen	(not set)	15	14	15	15	24	31	93
-2026-12	Vietnam	Thanh Hoa	(not set)	11	11	11	11	20	23	68
+2026-12	Vietnam	Tay Ninh	(not set)	20	20	20	20	30	52	127
+2026-12	Vietnam	Thai Nguyen	(not set)	17	16	17	17	26	31	99
+2026-12	Vietnam	Thanh Hoa	(not set)	12	12	12	12	21	23	71
 2026-12	Vietnam	Tuyen Quang	(not set)	5	5	5	5	10	19	40
-2026-12	Vietnam	Vinh Long	(not set)	25	25	25	25	76	152	243
+2026-12	Vietnam	Vinh Long	(not set)	30	30	30	30	81	160	259
+2026-12	Zambia	Lusaka Province	Lusaka	5	4	5	5	9	26	28
