@@ -1,7 +1,7 @@
-VFB Content Report 2026-12-14
+VFB Content Report 2026-12-15
 =============================
 
-Report of content found at ``http://pdb.virtualflybrain.org`` on ``Mon, 14 Dec 2026 00:22:45``
+Report of content found at ``http://pdb.virtualflybrain.org`` on ``Tue, 15 Dec 2026 00:21:34``
 
 ***``Ontology Content``***
 
@@ -26,15 +26,15 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Mon, 14 Dec 2
 ***``Image Content``***
 *``(excludes hemibrain v1.0.1)``*
 
-**1071997** total images from **193** datasets
+**1072002** total images from **193** datasets
 **633776** single neuron images of **14262** cell types
-**201056** images of expression patterns of **55218** drivers
+**201057** images of expression patterns of **55219** drivers
 **160107** images of expression patterns of **38921** split combinations
 **233068** images of expression pattern fragments of **14137** drivers
 
 ***``Expression Annotations``***
 
-**120279** annotations recording **4197** types of anatomical structure that **18085** specific driver lines are expressed in.
+**120309** annotations recording **4197** types of anatomical structure that **18087** specific driver lines are expressed in.
 **103280** annotations recording **3074** parts of the nervous system that **15357** specific driver lines are expressed in.
 **19446** annotations recording **2114** types of neuron that **5559** specific driver lines are expressed in.
 **6745** annotations recording **788** types of neuron that **1921** specific split combinations are expressed in.
@@ -69,8 +69,8 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Mon, 14 Dec 2
 
 |Template Name|Datasets|Images|Single Neurons|EM Neurons|Full Expression Patterns|Split Expression Patterns|Partial Expression Patterns|Painted domains|
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-|JRC2018Unisex|144|820282|532947|359277|117943|87920|168418|780|
-|JRC2018UnisexVNC|105|237425|95011|72829|79016|71327|61105|333|
+|JRC2018Unisex|145|820725|532947|359277|118383|87920|168421|780|
+|JRC2018UnisexVNC|105|237426|95011|72829|79016|71327|61106|333|
 |L1 larval CNS ssTEM - Cardona/Janelia|28|5458|5430|5019|0|0|0|27|
 |adult brain template JFRC2|21|41939|16419|0|25271|600|0|58|
 |adult VNS template - Court2018|9|3194|1|0|3171|480|0|21|

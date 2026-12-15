@@ -241,22 +241,40 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-12	pl.search.yahoo.com	referral	1	1	108
 2026-12-12	uk.search.yahoo.com	referral	1	1	8
 2026-12-12	yahoo	organic	4	4	203
-2026-12-13	(direct)	(none)	18452	18445	27874
-2026-12-13	(not set)	(not set)	3504	16	7453
-2026-12-13	aocr.org	referral	14	14	45
+2026-12-13	(direct)	(none)	20925	20925	31660
+2026-12-13	(not set)	(not set)	3478	0	7066
+2026-12-13	aocr.org	referral	14	14	49
 2026-12-13	ar.search.yahoo.com	referral	1	1	49
-2026-12-13	bing	organic	31	31	2107
-2026-12-13	chatgpt.com	ai-assistant	9	8	133
+2026-12-13	bing	organic	34	34	2206
+2026-12-13	chatgpt.com	ai-assistant	10	9	145
 2026-12-13	cn.bing.com	referral	2	1	4
 2026-12-13	duckduckgo	organic	2	2	40
 2026-12-13	ecosia.org	organic	1	1	15
 2026-12-13	en.wikipedia.org	referral	1	1	17
-2026-12-13	flylight-raw.janelia.org	referral	1	1	1066
+2026-12-13	flylight-raw.janelia.org	referral	2	2	2294
 2026-12-13	gemini.google.com	ai-assistant	1	1	19
 2026-12-13	gen1mcfo.janelia.org	referral	1	1	160
-2026-12-13	google	organic	302	295	12053
+2026-12-13	google	organic	340	332	13685
 2026-12-13	sciencedirect.com	referral	2	2	0
 2026-12-13	search.brave.com	referral	1	1	34
 2026-12-13	ya.ru	referral	1	1	82
 2026-12-13	yahoo	organic	1	1	32
 2026-12-13	yandex.ru	referral	1	1	67
+2026-12-14	(direct)	(none)	20162	20162	33473
+2026-12-14	(not set)	(not set)	4356	12	8652
+2026-12-14	bing	organic	36	35	2065
+2026-12-14	chatgpt.com	ai-assistant	5	5	89
+2026-12-14	claude.ai	ai-assistant	1	0	0
+2026-12-14	cn.bing.com	referral	2	2	30
+2026-12-14	doubao.com	referral	1	1	0
+2026-12-14	ecosia.org	organic	2	2	16
+2026-12-14	en.wikipedia.org	referral	1	1	9
+2026-12-14	flylight-raw.janelia.org	referral	2	1	29
+2026-12-14	gemini.google.com	ai-assistant	2	1	0
+2026-12-14	google	organic	380	358	19154
+2026-12-14	handout.nanzan-u.ac.jp	referral	11	10	363
+2026-12-14	nature.com	referral	1	1	0
+2026-12-14	splitgal4.janelia.org	referral	2	2	80
+2026-12-14	teams.public.onecdn.static.microsoft	referral	4	3	205
+2026-12-14	yahoo	organic	1	1	42
+2026-12-14	youtube.com	referral	2	1	0
