@@ -279,19 +279,19 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-14	teams.public.onecdn.static.microsoft	referral	4	3	205
 2026-12-14	yahoo	organic	1	1	42
 2026-12-14	youtube.com	referral	2	1	0
-2026-12-15	(direct)	(none)	21105	21105	33019
-2026-12-15	(not set)	(not set)	4095	16	8157
-2026-12-15	(other)	(other)	1	0	0
+2026-12-15	(direct)	(none)	21560	21560	34558
+2026-12-15	(not set)	(not set)	3678	0	7507
 2026-12-15	ai-powered	referral	1	1	0
 2026-12-15	at.search.yahoo.com	referral	1	1	0
-2026-12-15	bing	organic	37	37	3055
+2026-12-15	bing	organic	42	42	3374
+2026-12-15	ca.search.yahoo.com	referral	1	1	52
 2026-12-15	cell.com	referral	1	1	41
-2026-12-15	chatgpt.com	ai-assistant	13	11	606
+2026-12-15	chatgpt.com	ai-assistant	15	13	629
 2026-12-15	cn.bing.com	referral	5	4	56
 2026-12-15	duckduckgo	organic	6	5	51
 2026-12-15	gemini.google.com	ai-assistant	1	1	40
 2026-12-15	github.com	referral	1	1	153
-2026-12-15	google	organic	390	372	17834
+2026-12-15	google	organic	443	423	19250
 2026-12-15	mayo.inf.ed.ac.uk	referral	3	2	590
 2026-12-15	perplexity.ai	ai-assistant	2	1	0
 2026-12-15	poringa.net	referral	1	1	56
@@ -301,6 +301,25 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-15	sdx.microsoft.com	referral	1	1	49
 2026-12-15	temca2data.org	referral	1	1	0
 2026-12-15	ukc-word-edit.officeapps.live.com	referral	1	1	53
-2026-12-15	yahoo	organic	4	4	122
+2026-12-15	yahoo	organic	7	7	255
 2026-12-15	yandex.ru	referral	1	1	57
 2026-12-15	youtube.com	referral	1	1	19
+2026-12-16		Scamadviser.com	1	1	0
+2026-12-16	(direct)	(none)	16043	16033	27850
+2026-12-16	(not set)	(not set)	4000	11	8104
+2026-12-16	bing	organic	34	30	1551
+2026-12-16	chatgpt.com	ai-assistant	8	8	530
+2026-12-16	cn.bing.com	referral	6	5	761
+2026-12-16	duckduckgo	organic	4	4	105
+2026-12-16	elifesciences.org	referral	1	1	128
+2026-12-16	facebook.com	referral	2	2	14
+2026-12-16	flylight-raw.janelia.org	referral	1	1	54
+2026-12-16	google	organic	421	405	23465
+2026-12-16	handout.nanzan-u.ac.jp	referral	1	1	7
+2026-12-16	l.facebook.com	referral	1	1	0
+2026-12-16	l.instagram.com	referral	2	1	0
+2026-12-16	qwant.com	organic	1	1	0
+2026-12-16	science.org	referral	2	1	68
+2026-12-16	splitgal4.janelia.org	referral	1	1	12
+2026-12-16	teams.public.onecdn.static.microsoft	referral	2	2	39
+2026-12-16	yahoo	organic	2	2	72
