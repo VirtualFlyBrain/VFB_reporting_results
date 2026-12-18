@@ -304,17 +304,17 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-15	yahoo	organic	7	7	255
 2026-12-15	yandex.ru	referral	1	1	57
 2026-12-15	youtube.com	referral	1	1	19
-2026-12-16		Scamadviser.com	1	1	0
-2026-12-16	(direct)	(none)	16043	16033	27850
-2026-12-16	(not set)	(not set)	4000	11	8104
-2026-12-16	bing	organic	34	30	1551
+2026-12-16	(direct)	(none)	17579	17579	31134
+2026-12-16	(not set)	(not set)	4720	0	9049
+2026-12-16	(not set)	Scamadviser.com	1	1	0
+2026-12-16	bing	organic	38	33	1645
 2026-12-16	chatgpt.com	ai-assistant	8	8	530
 2026-12-16	cn.bing.com	referral	6	5	761
 2026-12-16	duckduckgo	organic	4	4	105
 2026-12-16	elifesciences.org	referral	1	1	128
 2026-12-16	facebook.com	referral	2	2	14
 2026-12-16	flylight-raw.janelia.org	referral	1	1	54
-2026-12-16	google	organic	421	405	23465
+2026-12-16	google	organic	471	454	27382
 2026-12-16	handout.nanzan-u.ac.jp	referral	1	1	7
 2026-12-16	l.facebook.com	referral	1	1	0
 2026-12-16	l.instagram.com	referral	2	1	0
@@ -323,3 +323,21 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-16	splitgal4.janelia.org	referral	1	1	12
 2026-12-16	teams.public.onecdn.static.microsoft	referral	2	2	39
 2026-12-16	yahoo	organic	2	2	72
+2026-12-17	(direct)	(none)	14802	14800	21201
+2026-12-17	(not set)	(not set)	3329	3	7419
+2026-12-17	aocr.org	referral	13	13	91
+2026-12-17	bing	organic	43	40	2273
+2026-12-17	chatgpt.com	ai-assistant	4	3	24
+2026-12-17	cloudhiker.net	referral	1	1	0
+2026-12-17	cn.bing.com	referral	6	5	1916
+2026-12-17	duckduckgo	organic	9	8	800
+2026-12-17	ecosia.org	organic	1	1	0
+2026-12-17	google	organic	358	346	20340
+2026-12-17	janelia.org	referral	2	1	467
+2026-12-17	oksem42.github.io	referral	1	1	11
+2026-12-17	science.org	referral	1	0	0
+2026-12-17	splitgal4.janelia.org	referral	3	2	456
+2026-12-17	t.co	referral	1	1	0
+2026-12-17	teams.public.onecdn.static.microsoft	referral	9	8	370
+2026-12-17	yahoo	organic	2	2	97
+2026-12-17	youtube.com	referral	1	1	27
