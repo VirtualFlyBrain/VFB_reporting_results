@@ -380,21 +380,41 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-19	yahoo	organic	1	1	5
 2026-12-19	yandex.ru	referral	1	1	42
 2026-12-19	yvbdun.aitianhu2.top	(not set)	1	1	0
-2026-12-20	(direct)	(none)	331692	331692	35366
-2026-12-20	(not set)	(not set)	13576	2	8635
+2026-12-20	(direct)	(none)	345838	345838	38403
+2026-12-20	(not set)	(not set)	11237	0	7105
 2026-12-20	at.search.yahoo.com	referral	3	3	0
-2026-12-20	bing	organic	24	23	1198
-2026-12-20	chatgpt.com	(none)	1	1	0
+2026-12-20	bing	organic	25	24	1204
 2026-12-20	chatgpt.com	ai-assistant	5	5	23
 2026-12-20	ciencia1.com	referral	1	1	0
 2026-12-20	cn.bing.com	referral	4	2	14
 2026-12-20	doubao.com	referral	1	1	0
-2026-12-20	duckduckgo	organic	3	3	30
+2026-12-20	duckduckgo	organic	3	3	78
+2026-12-20	flweb.janelia.org	referral	1	1	30
 2026-12-20	flybase.org	referral	1	1	0
-2026-12-20	google	organic	294	284	10408
+2026-12-20	google	organic	304	293	10731
 2026-12-20	malaysia.search.yahoo.com	referral	1	1	210
 2026-12-20	mayo.inf.ed.ac.uk	referral	1	1	72
 2026-12-20	reddit.com	referral	1	1	42
 2026-12-20	uk.search.yahoo.com	referral	1	1	141
 2026-12-20	yahoo	organic	1	1	44
 2026-12-20	youtube.com	referral	1	1	60
+2026-12-21	(direct)	(none)	208194	208194	32540
+2026-12-21	(not set)	(not set)	10376	24	9785
+2026-12-21	aocr.org	referral	11	11	35
+2026-12-21	at.search.yahoo.com	referral	1	1	0
+2026-12-21	bing	organic	42	42	1524
+2026-12-21	chatgpt.com	ai-assistant	6	6	48
+2026-12-21	cn.bing.com	referral	6	4	703
+2026-12-21	duckduckgo	organic	3	3	51
+2026-12-21	facebook.com	referral	1	1	7
+2026-12-21	gemini.google.com	ai-assistant	1	1	0
+2026-12-21	google	organic	270	256	10116
+2026-12-21	l.facebook.com	referral	1	1	45
+2026-12-21	lm.facebook.com	referral	1	1	18
+2026-12-21	localhost:8899	referral	1	1	0
+2026-12-21	mcpbundles	directory	1	1	0
+2026-12-21	nl.search.yahoo.com	referral	1	1	18
+2026-12-21	reddit.com	referral	1	0	0
+2026-12-21	teams.public.onecdn.static.microsoft	referral	1	1	0
+2026-12-21	uk.search.yahoo.com	referral	1	1	8
+2026-12-21	yandex.com.tr	referral	1	1	21
