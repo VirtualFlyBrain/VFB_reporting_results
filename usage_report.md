@@ -1,6 +1,6 @@
 # VFB usage report
 
-Generated 2026-12-22 from aggregate Google Analytics 4 counts for property 375054915, covering 2023-05-10 to 2026-12-21. Source tables: [`analytics/ga4/`](analytics/ga4/). Only summed counts are stored; nothing here identifies a user.
+Generated 2026-12-23 from aggregate Google Analytics 4 counts for property 375054915, covering 2023-05-10 to 2026-12-22. Source tables: [`analytics/ga4/`](analytics/ga4/). Only summed counts are stored; nothing here identifies a user.
 
 **Reading the numbers.** A large and growing share of 'users' and 'sessions' is automated traffic that loads one page and leaves within a second. Engaged hours (time with the page in the foreground) is barely touched by that traffic and is the most reliable measure of real use; seconds per session shows how bot-heavy a row is.
 
@@ -11,7 +11,7 @@ Generated 2026-12-22 from aggregate Google Analytics 4 counts for property 37505
 | 2023 | 1,332 | 13,668 | 42,490 | 172.9 | 45.5 |
 | 2024 | 4,045 | 62,091 | 465,976 | 1,046.3 | 60.7 |
 | 2025 | 53,078 | 174,980 | 961,769 | 1,240.7 | 25.5 |
-| 2026 | 1,325,626 | 3,803,090 | 7,877,219 | 5,398.7 | 5.1 |
+| 2026 | 1,492,484 | 3,957,584 | 8,044,007 | 5,414.5 | 4.9 |
 
 ## Monthly trend
 
@@ -20,7 +20,7 @@ xychart-beta
     title "Engaged hours per month"
     x-axis ["2023-05", "2023-06", "2023-07", "2023-08", "2023-09", "2023-10", "2023-11", "2023-12", "2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06", "2024-07", "2024-08", "2024-09", "2024-10", "2024-11", "2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"]
     y-axis "hours"
-    line [34.4, 51.4, 14.5, 5.6, 16.4, 27.8, 17.3, 5.6, 16.0, 5.2, 18.8, 66.8, 117.3, 88.8, 215.3, 51.6, 109.2, 145.8, 131.2, 80.3, 94.5, 130.5, 93.3, 107.5, 203.4, 60.9, 67.9, 113.5, 97.7, 89.3, 97.5, 84.8, 93.1, 89.5, 189.0, 110.6, 495.2, 120.8, 141.3, 223.3, 1963.3, 813.6, 743.3, 415.7]
+    line [34.4, 51.4, 14.5, 5.6, 16.4, 27.8, 17.3, 5.6, 16.0, 5.2, 18.8, 66.8, 117.3, 88.8, 215.3, 51.6, 109.2, 145.8, 131.2, 80.3, 94.5, 130.5, 93.3, 107.5, 203.4, 60.9, 67.9, 113.5, 97.7, 89.3, 97.5, 84.8, 93.1, 89.5, 189.0, 110.6, 495.2, 120.8, 141.3, 223.3, 1963.3, 813.6, 743.3, 431.5]
 ```
 
 ```mermaid
@@ -28,7 +28,7 @@ xychart-beta
     title "Monthly active users"
     x-axis ["2023-05", "2023-06", "2023-07", "2023-08", "2023-09", "2023-10", "2023-11", "2023-12", "2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06", "2024-07", "2024-08", "2024-09", "2024-10", "2024-11", "2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"]
     y-axis "users"
-    line [967, 1268, 1332, 960, 1106, 1297, 1242, 1087, 1362, 1557, 1492, 1863, 2053, 2072, 2280, 2479, 2250, 4045, 2756, 2996, 2711, 2483, 2594, 2961, 2634, 2044, 1950, 3396, 8753, 15773, 53078, 27089, 35882, 33896, 90461, 81384, 330801, 118372, 202893, 114152, 180888, 319023, 865479, 1325626]
+    line [967, 1268, 1332, 960, 1106, 1297, 1242, 1087, 1362, 1557, 1492, 1863, 2053, 2072, 2280, 2479, 2250, 4045, 2756, 2996, 2711, 2483, 2594, 2961, 2634, 2044, 1950, 3396, 8753, 15773, 53078, 27089, 35882, 33896, 90461, 81384, 330801, 118372, 202893, 114152, 180888, 319023, 865479, 1492484]
 ```
 
 | month | activeUsers | newUsers | sessions | screenPageViews | engaged hours | sec/session |
@@ -56,7 +56,7 @@ xychart-beta
 | 2026-09 | 180,888 | 183,665 | 230,953 | 1,586,357 | 1,963.3 | 30.6 |
 | 2026-10 | 319,023 | 302,918 | 333,450 | 996,586 | 813.6 | 8.8 |
 | 2026-11 | 865,479 | 799,133 | 877,199 | 1,814,956 | 743.3 | 3.1 |
-| 2026-12 | 1,325,626 | 1,223,726 | 1,317,165 | 1,776,088 | 415.7 | 1.1 |
+| 2026-12 | 1,492,484 | 1,370,418 | 1,463,338 | 1,941,497 | 431.5 | 1.1 |
 
 ## By site, last 12 months
 
@@ -64,50 +64,50 @@ Page views with no host name are the v2 viewer's in-app term changes and are cou
 
 | site | sessions | screenPageViews | engaged hours | sec/session |
 |---|---|---|---|---|
-| v2 viewer | 2,018,246 | 5,149,610 | 3,521.9 | 6.3 |
-| www / docs | 2,216,863 | 2,322,536 | 1,226.2 | 2.0 |
-| other VFB services | 208,019 | 261,160 | 648.4 | 11.2 |
-| CATMAID | 40,069 | 39,942 | 50.2 | 4.5 |
-| other / mirrors | 84,199 | 9,413 | 22.7 | 1.0 |
-| legacy Edinburgh hosts | 164,254 | 165,038 | 14.1 | 0.3 |
+| v2 viewer | 2,036,941 | 5,175,300 | 3,531.1 | 6.2 |
+| www / docs | 2,341,759 | 2,459,587 | 1,228.8 | 1.9 |
+| other VFB services | 209,644 | 263,625 | 652.3 | 11.2 |
+| CATMAID | 40,102 | 39,975 | 50.2 | 4.5 |
+| other / mirrors | 84,201 | 9,415 | 22.7 | 1.0 |
+| legacy Edinburgh hosts | 164,422 | 165,206 | 14.1 | 0.3 |
 | VFBchat | 26 | 30 | 0.0 | 0.4 |
 
 ## Countries, last 12 months
 
-Ranked by engaged hours. 222 countries in total.
+Ranked by engaged hours. 224 countries in total.
 
 | country | users (sum of months) | sessions | engaged hours | sec/session |
 |---|---|---|---|---|
-| United States | 522,396 | 554,293 | 1,578.6 | 10.3 |
-| United Kingdom | 48,328 | 58,727 | 750.4 | 46.0 |
-| China | 990,643 | 1,013,000 | 595.7 | 2.1 |
-| Hong Kong | 477,271 | 478,003 | 291.1 | 2.2 |
-| Germany | 51,763 | 58,858 | 215.7 | 13.2 |
-| India | 21,679 | 24,918 | 205.4 | 29.7 |
-| Puerto Rico | 523 | 1,796 | 129.4 | 259.3 |
-| Canada | 15,812 | 19,735 | 121.6 | 22.2 |
-| Brazil | 111,036 | 112,479 | 93.8 | 3.0 |
-| Australia | 5,651 | 8,020 | 82.9 | 37.2 |
-| Russia | 15,832 | 18,027 | 77.4 | 15.5 |
-| Chile | 9,423 | 10,002 | 65.3 | 23.5 |
-| Japan | 40,116 | 41,595 | 59.3 | 5.1 |
-| Singapore | 1,065,686 | 1,052,719 | 57.1 | 0.2 |
-| France | 9,339 | 10,991 | 54.2 | 17.7 |
-| Poland | 4,874 | 6,264 | 54.2 | 31.1 |
-| Türkiye | 7,819 | 9,175 | 53.1 | 20.8 |
-| Mexico | 18,167 | 18,965 | 48.6 | 9.2 |
-| Spain | 5,718 | 6,897 | 47.2 | 24.7 |
-| Italy | 4,120 | 4,886 | 40.8 | 30.1 |
-| Indonesia | 104,206 | 105,558 | 39.4 | 1.3 |
-| South Korea | 2,100 | 3,718 | 37.3 | 36.1 |
-| Pakistan | 24,146 | 24,854 | 35.9 | 5.2 |
-| Netherlands | 5,775 | 6,624 | 35.4 | 19.2 |
-| Philippines | 9,589 | 10,044 | 33.8 | 12.1 |
-| Argentina | 31,107 | 31,867 | 28.3 | 3.2 |
-| New Zealand | 971 | 1,231 | 27.5 | 80.4 |
-| Thailand | 5,079 | 5,653 | 26.7 | 17.0 |
-| (not set) | 1,173 | 1,127 | 26.5 | 84.5 |
-| Taiwan | 1,230 | 1,879 | 25.1 | 48.2 |
+| United States | 585,173 | 613,731 | 1,581.3 | 9.3 |
+| United Kingdom | 55,990 | 66,798 | 750.9 | 40.5 |
+| China | 1,008,188 | 1,025,289 | 605.2 | 2.1 |
+| Hong Kong | 478,308 | 478,467 | 291.2 | 2.2 |
+| Germany | 54,590 | 61,814 | 215.9 | 12.6 |
+| India | 22,245 | 25,413 | 205.6 | 29.1 |
+| Puerto Rico | 601 | 1,874 | 129.4 | 248.5 |
+| Canada | 17,818 | 21,668 | 121.8 | 20.2 |
+| Brazil | 123,819 | 127,280 | 94.0 | 2.7 |
+| Australia | 5,851 | 8,223 | 83.0 | 36.4 |
+| Russia | 16,433 | 18,528 | 77.4 | 15.0 |
+| Chile | 10,277 | 10,662 | 65.3 | 22.1 |
+| Japan | 42,019 | 43,696 | 59.4 | 4.9 |
+| Singapore | 1,066,930 | 1,054,794 | 57.1 | 0.2 |
+| France | 9,887 | 11,531 | 54.3 | 17.0 |
+| Poland | 4,986 | 6,379 | 54.3 | 30.6 |
+| Türkiye | 8,080 | 9,447 | 53.2 | 20.3 |
+| Mexico | 19,631 | 20,496 | 48.7 | 8.6 |
+| Spain | 6,055 | 7,237 | 47.4 | 23.6 |
+| Italy | 4,278 | 5,046 | 40.8 | 29.1 |
+| Indonesia | 117,565 | 120,814 | 39.5 | 1.2 |
+| South Korea | 2,133 | 3,757 | 37.4 | 35.8 |
+| Pakistan | 27,010 | 27,261 | 35.9 | 4.7 |
+| Netherlands | 6,079 | 6,918 | 35.4 | 18.4 |
+| Philippines | 9,931 | 10,356 | 33.8 | 11.8 |
+| Argentina | 34,548 | 34,993 | 28.4 | 2.9 |
+| New Zealand | 984 | 1,245 | 27.5 | 79.5 |
+| Thailand | 5,340 | 5,917 | 26.7 | 16.2 |
+| (not set) | 1,193 | 1,147 | 26.5 | 83.1 |
+| Taiwan | 1,260 | 1,909 | 25.1 | 47.4 |
 
 ## Cities, last 12 months
 
@@ -116,55 +116,55 @@ GA4 has no institution or network dimension, so city is the nearest proxy for wh
 | city | country | months seen | sessions | engaged hours | sec/session |
 |---|---|---|---|---|---|
 | Dunblane | United Kingdom | 1 | 84 | 361.1 | 15,475.0 |
-| Hong Kong | Hong Kong | 13 | 475,926 | 288.0 | 2.2 |
-| Beijing | China | 13 | 135,405 | 100.0 | 2.7 |
+| Hong Kong | Hong Kong | 13 | 476,899 | 288.0 | 2.2 |
+| Beijing | China | 13 | 143,249 | 103.4 | 2.6 |
 | Kashgar Prefecture | China | 4 | 196,483 | 88.9 | 1.6 |
-| San Juan | Puerto Rico | 9 | 818 | 52.7 | 231.8 |
-| Lanzhou | China | 12 | 128,559 | 49.2 | 1.4 |
-| Santiago | Chile | 12 | 4,731 | 49.1 | 37.3 |
-| London | United Kingdom | 13 | 10,233 | 48.6 | 17.1 |
-| Singapore | Singapore | 13 | 952,330 | 44.7 | 0.2 |
-| New York | United States | 13 | 11,214 | 40.1 | 12.9 |
+| Lanzhou | China | 12 | 139,415 | 52.8 | 1.4 |
+| San Juan | Puerto Rico | 9 | 844 | 52.7 | 224.7 |
+| Santiago | Chile | 12 | 5,130 | 49.1 | 34.5 |
+| London | United Kingdom | 13 | 11,460 | 48.6 | 15.3 |
+| Singapore | Singapore | 13 | 953,688 | 44.7 | 0.2 |
+| New York | United States | 13 | 12,770 | 40.2 | 11.3 |
 | Harbin | China | 6 | 20,853 | 33.5 | 5.8 |
-| Los Angeles | United States | 13 | 5,536 | 32.8 | 21.3 |
+| Los Angeles | United States | 13 | 6,009 | 32.8 | 19.6 |
 | Urumqi | China | 5 | 76,163 | 30.9 | 1.5 |
-| Chicago | United States | 13 | 12,424 | 29.9 | 8.7 |
-| Moscow | Russia | 12 | 3,318 | 26.0 | 28.2 |
-| Bengaluru | India | 12 | 2,358 | 24.9 | 38.1 |
-| Frederick | United States | 2 | 45 | 24.7 | 1,978.1 |
-| Munich | Germany | 11 | 561 | 24.1 | 154.7 |
-| Karachi | Pakistan | 11 | 5,742 | 22.1 | 13.9 |
-| Athens | United States | 6 | 559 | 22.0 | 141.7 |
-| San Jose | United States | 13 | 7,246 | 21.7 | 10.8 |
-| Phoenix | United States | 10 | 5,673 | 21.7 | 13.8 |
-| Round Rock | United States | 3 | 72 | 21.2 | 1,060.4 |
-| Edinburgh | United Kingdom | 10 | 822 | 21.0 | 91.8 |
-| Sydney | Australia | 11 | 2,355 | 20.1 | 30.7 |
-| Istanbul | Türkiye | 12 | 2,836 | 20.0 | 25.4 |
-| Cambridge | United Kingdom | 13 | 1,965 | 19.8 | 36.2 |
-| Auckland | New Zealand | 9 | 520 | 19.2 | 133.1 |
+| Chicago | United States | 13 | 13,493 | 29.9 | 8.0 |
+| Moscow | Russia | 12 | 3,390 | 26.0 | 27.6 |
+| Bengaluru | India | 12 | 2,374 | 25.0 | 37.8 |
+| Frederick | United States | 2 | 63 | 24.7 | 1,412.9 |
+| Munich | Germany | 11 | 566 | 24.1 | 153.3 |
+| Karachi | Pakistan | 11 | 6,378 | 22.1 | 12.5 |
+| Athens | United States | 6 | 579 | 22.0 | 136.8 |
+| San Jose | United States | 13 | 7,553 | 21.7 | 10.4 |
+| Phoenix | United States | 10 | 5,829 | 21.7 | 13.4 |
+| Round Rock | United States | 3 | 83 | 21.2 | 919.9 |
+| Edinburgh | United Kingdom | 10 | 913 | 21.0 | 82.6 |
+| Sydney | Australia | 11 | 2,429 | 20.1 | 29.8 |
+| Istanbul | Türkiye | 12 | 2,897 | 20.0 | 24.9 |
+| Cambridge | United Kingdom | 13 | 1,972 | 19.8 | 36.1 |
+| Auckland | New Zealand | 9 | 524 | 19.2 | 132.1 |
 | Flint Hill | United States | 8 | 5,831 | 18.7 | 11.5 |
-| Dallas | United States | 13 | 2,935 | 18.0 | 22.1 |
-| Cologne | Germany | 11 | 801 | 17.8 | 79.9 |
-| Melbourne | Australia | 10 | 1,816 | 17.7 | 35.1 |
-| Houston | United States | 13 | 4,020 | 16.9 | 15.2 |
-| Miami | United States | 11 | 1,570 | 16.5 | 37.8 |
+| Dallas | United States | 13 | 3,208 | 18.0 | 20.2 |
+| Cologne | Germany | 11 | 804 | 17.8 | 79.6 |
+| Melbourne | Australia | 10 | 1,876 | 17.7 | 34.0 |
+| Houston | United States | 13 | 4,525 | 16.9 | 13.5 |
+| Miami | United States | 11 | 1,798 | 16.5 | 33.0 |
 | Weihai | China | 4 | 62,266 | 16.2 | 0.9 |
-| Boston | United States | 13 | 2,417 | 16.1 | 24.0 |
-| Toronto | Canada | 13 | 2,820 | 16.0 | 20.4 |
-| Atlanta | United States | 13 | 2,450 | 16.0 | 23.5 |
-| Brisbane | Australia | 10 | 1,327 | 15.1 | 41.0 |
-| Warsaw | Poland | 13 | 1,915 | 14.8 | 27.9 |
-| Seattle | United States | 12 | 1,810 | 13.7 | 27.2 |
-| Ashburn | United States | 13 | 13,630 | 13.1 | 3.5 |
-| Berlin | Germany | 13 | 1,246 | 12.4 | 35.9 |
-| Shanghai | China | 13 | 6,493 | 12.3 | 6.8 |
-| Hangzhou | China | 13 | 6,709 | 12.2 | 6.5 |
-| Bangkok | Thailand | 10 | 2,065 | 12.0 | 20.9 |
-| Philadelphia | United States | 13 | 3,324 | 11.8 | 12.8 |
-| Shenzhen | China | 13 | 1,943 | 11.7 | 21.6 |
-| Seoul | South Korea | 13 | 1,149 | 11.6 | 36.2 |
-| Des Moines | United States | 12 | 5,316 | 11.5 | 7.8 |
+| Boston | United States | 13 | 2,508 | 16.1 | 23.2 |
+| Toronto | Canada | 13 | 3,101 | 16.0 | 18.6 |
+| Atlanta | United States | 13 | 2,842 | 16.0 | 20.3 |
+| Brisbane | Australia | 10 | 1,345 | 15.1 | 40.5 |
+| Warsaw | Poland | 13 | 1,925 | 14.8 | 27.8 |
+| Seattle | United States | 12 | 1,894 | 13.7 | 26.0 |
+| Ashburn | United States | 13 | 14,470 | 13.1 | 3.3 |
+| Berlin | Germany | 13 | 1,273 | 12.4 | 35.1 |
+| Shanghai | China | 13 | 6,508 | 12.3 | 6.8 |
+| Hangzhou | China | 13 | 6,710 | 12.2 | 6.5 |
+| Bangkok | Thailand | 10 | 2,135 | 12.0 | 20.2 |
+| Philadelphia | United States | 13 | 3,902 | 11.8 | 10.9 |
+| Shenzhen | China | 13 | 1,946 | 11.7 | 21.6 |
+| Seoul | South Korea | 13 | 1,155 | 11.6 | 36.0 |
+| Des Moines | United States | 12 | 5,492 | 11.5 | 7.5 |
 
 ## Most viewed terms
 
@@ -174,141 +174,141 @@ Taken from the term id in viewer URLs and `/reports/` and `/term/` pages. The ad
 
 | term | label | views | engaged hours | days seen |
 |---|---|---|---|---|
-| VFB_00101567 | JRC2018Unisex | 528,735 | 72.5 | 30 |
-| VFBexp_FBtp0121 |  | 13,892 | 0.6 | 30 |
-| VFBexp_FBtp0122 |  | 12,996 | 0.6 | 30 |
-| VFBexp_FBtp0123 |  | 11,024 | 0.4 | 30 |
-| VFBexp_FBtp0124 |  | 10,681 | 0.4 | 30 |
-| FBbt_00003624 | adult brain | 7,162 | 1.9 | 30 |
-| VFB_00108w0p | BANC:brain_neuropil on JRC2018Unisex | 5,535 | 1.8 | 30 |
-| VFBexp_FBtp0099 |  | 4,508 | 0.3 | 30 |
-| FBbt_00003748 | medulla | 3,579 | 0.7 | 30 |
-| VFBexp_FBtp0101 |  | 3,514 | 0.2 | 30 |
-| VFBexp_FBtp0104 |  | 3,352 | 0.2 | 30 |
-| VFBexp_FBtp0102 |  | 3,334 | 0.3 | 30 |
-| VFBexp_FBtp0103 |  | 3,296 | 0.2 | 30 |
-| FBbt_00003681 | adult lateral accessory lobe | 3,229 | 0.7 | 30 |
-| VFBexp_FBtp0100 |  | 3,155 | 0.2 | 30 |
-| VFBexp_FBtp0106 |  | 3,149 | 0.2 | 30 |
-| VFB_jrchk7yg | WEDPN2A_R (FlyEM-HB:885788485) | 3,032 | 0.2 | 30 |
-| VFBexp_FBtp0105 |  | 3,020 | 0.2 | 30 |
-| VFBexp_FBtp0107 |  | 2,939 | 0.2 | 30 |
-| FBbt_00040041 | vest | 2,644 | 0.6 | 30 |
-| FBbt_00005093 | nervous system | 2,545 | 0.6 | 30 |
-| FBbt_00040043 | anterior ventrolateral protocerebrum | 2,455 | 0.5 | 30 |
-| VFBexp_FBtp0125 |  | 2,428 | 0.1 | 30 |
-| FBbt_00045051 | cantle | 2,410 | 0.1 | 30 |
-| FBbt_00045048 | saddle | 2,147 | 0.4 | 30 |
+| VFB_00101567 | JRC2018Unisex | 504,516 | 70.4 | 30 |
+| VFBexp_FBtp0121 |  | 14,761 | 0.6 | 30 |
+| VFBexp_FBtp0122 |  | 13,724 | 0.6 | 30 |
+| VFBexp_FBtp0123 |  | 11,482 | 0.4 | 30 |
+| VFBexp_FBtp0124 |  | 11,186 | 0.4 | 30 |
+| FBbt_00003624 | adult brain | 7,121 | 1.9 | 30 |
+| VFB_00108w0p | BANC:brain_neuropil on JRC2018Unisex | 5,568 | 1.7 | 30 |
+| VFBexp_FBtp0099 |  | 4,730 | 0.3 | 30 |
+| VFBexp_FBtp0101 |  | 3,595 | 0.3 | 30 |
+| FBbt_00003748 | medulla | 3,594 | 0.7 | 30 |
+| VFBexp_FBtp0104 |  | 3,454 | 0.2 | 30 |
+| VFBexp_FBtp0103 |  | 3,396 | 0.2 | 30 |
+| VFBexp_FBtp0102 |  | 3,396 | 0.2 | 30 |
+| VFBexp_FBtp0100 |  | 3,223 | 0.2 | 30 |
+| VFBexp_FBtp0106 |  | 3,220 | 0.2 | 30 |
+| FBbt_00003681 | adult lateral accessory lobe | 3,185 | 0.7 | 30 |
+| VFBexp_FBtp0105 |  | 3,097 | 0.2 | 30 |
+| VFBexp_FBtp0107 |  | 3,041 | 0.2 | 30 |
+| VFB_jrchk7yg | WEDPN2A_R (FlyEM-HB:885788485) | 3,024 | 0.2 | 30 |
+| FBbt_00040041 | vest | 2,662 | 0.7 | 30 |
+| FBbt_00005093 | nervous system | 2,547 | 0.6 | 30 |
+| VFBexp_FBtp0125 |  | 2,525 | 0.1 | 30 |
+| FBbt_00040043 | anterior ventrolateral protocerebrum | 2,437 | 0.5 | 30 |
+| FBbt_00045051 | cantle | 2,419 | 0.1 | 30 |
+| FBbt_00045048 | saddle | 2,163 | 0.5 | 30 |
 
 ### Last 12 months
 
 | term | label | views | engaged hours | days seen |
 |---|---|---|---|---|
-| VFB_00101567 | JRC2018Unisex | 1,847,855 | 1,778.0 | 365 |
-| FBbt_00003624 | adult brain | 103,068 | 51.9 | 340 |
-| FBbt_00003748 | medulla | 75,844 | 39.4 | 354 |
-| FBbt_00003681 | adult lateral accessory lobe | 61,994 | 29.1 | 351 |
-| FBbt_00040041 | vest | 51,404 | 23.1 | 340 |
-| FBbt_00005093 | nervous system | 45,918 | 20.8 | 322 |
-| FBbt_00040043 | anterior ventrolateral protocerebrum | 43,864 | 20.1 | 321 |
-| FBbt_00045048 | saddle | 41,691 | 64.3 | 325 |
-| FBbt_00003004 | adult | 38,636 | 16.9 | 311 |
-| FBbt_00003680 | nodulus | 35,609 | 7.8 | 278 |
-| VFB_00108w0p | BANC:brain_neuropil on JRC2018Unisex | 31,942 | 12.2 | 106 |
-| FBbt_00047887 | adult central brain | 31,541 | 9.7 | 304 |
-| FBbt_00040042 | posterior ventrolateral protocerebrum | 29,639 | 12.6 | 311 |
-| VFB_jrchk7yg | WEDPN2A_R (FlyEM-HB:885788485) | 25,603 | 6.3 | 209 |
-| FBbt_00003678 | ellipsoid body | 24,099 | 13.0 | 310 |
-| FBbt_00014013 | adult gnathal ganglion | 23,014 | 12.6 | 301 |
-| FBbt_00045027 | wedge | 22,729 | 9.2 | 306 |
-| VFBexp_FBtp0121 |  | 22,364 | 3.0 | 210 |
-| VFBexp_FBtp0122 |  | 21,070 | 2.3 | 214 |
-| VFBexp_FBtp0124 |  | 19,216 | 1.9 | 189 |
-| FBbt_00007050 | adult cerebrum | 18,810 | 6.6 | 285 |
-| VFB_00050000 | L1 larval CNS ssTEM - Cardona/Janelia | 18,615 | 32.8 | 326 |
-| VFB_00102107 | ME on JRC2018Unisex adult brain | 17,697 | 11.0 | 268 |
-| VFBexp_FBtp0123 |  | 17,315 | 2.3 | 180 |
-| FBbt_00045051 | cantle | 16,409 | 2.4 | 248 |
+| VFB_00101567 | JRC2018Unisex | 1,860,431 | 1,781.4 | 365 |
+| FBbt_00003624 | adult brain | 103,126 | 51.9 | 340 |
+| FBbt_00003748 | medulla | 75,955 | 39.5 | 354 |
+| FBbt_00003681 | adult lateral accessory lobe | 62,064 | 29.1 | 352 |
+| FBbt_00040041 | vest | 51,461 | 23.1 | 340 |
+| FBbt_00005093 | nervous system | 45,956 | 20.8 | 323 |
+| FBbt_00040043 | anterior ventrolateral protocerebrum | 43,927 | 20.1 | 322 |
+| FBbt_00045048 | saddle | 41,751 | 64.4 | 325 |
+| FBbt_00003004 | adult | 38,668 | 16.9 | 312 |
+| FBbt_00003680 | nodulus | 35,635 | 7.8 | 279 |
+| VFB_00108w0p | BANC:brain_neuropil on JRC2018Unisex | 32,123 | 12.3 | 107 |
+| FBbt_00047887 | adult central brain | 31,596 | 9.7 | 305 |
+| FBbt_00040042 | posterior ventrolateral protocerebrum | 29,653 | 12.6 | 312 |
+| VFB_jrchk7yg | WEDPN2A_R (FlyEM-HB:885788485) | 25,691 | 6.3 | 210 |
+| FBbt_00003678 | ellipsoid body | 24,112 | 13.0 | 310 |
+| VFBexp_FBtp0121 |  | 23,366 | 3.0 | 211 |
+| FBbt_00014013 | adult gnathal ganglion | 23,041 | 12.6 | 302 |
+| FBbt_00045027 | wedge | 22,758 | 9.2 | 306 |
+| VFBexp_FBtp0122 |  | 21,948 | 2.3 | 214 |
+| VFBexp_FBtp0124 |  | 19,812 | 1.9 | 190 |
+| FBbt_00007050 | adult cerebrum | 18,835 | 6.6 | 286 |
+| VFB_00050000 | L1 larval CNS ssTEM - Cardona/Janelia | 18,494 | 32.8 | 326 |
+| VFBexp_FBtp0123 |  | 17,897 | 2.3 | 180 |
+| VFB_00102107 | ME on JRC2018Unisex adult brain | 17,724 | 10.9 | 268 |
+| FBbt_00045051 | cantle | 16,488 | 2.4 | 248 |
 
 ### All time
 
 | term | label | views | engaged hours | days seen |
 |---|---|---|---|---|
-| VFB_00101567 | JRC2018Unisex | 2,060,494 | 2,037.8 | 1,041 |
-| FBbt_00003624 | adult brain | 117,067 | 76.3 | 928 |
-| FBbt_00003748 | medulla | 86,250 | 61.9 | 919 |
-| FBbt_00003681 | adult lateral accessory lobe | 68,793 | 43.8 | 891 |
-| FBbt_00040041 | vest | 57,925 | 35.4 | 863 |
-| FBbt_00040043 | anterior ventrolateral protocerebrum | 49,308 | 30.6 | 786 |
-| FBbt_00005093 | nervous system | 47,799 | 23.7 | 499 |
-| FBbt_00045048 | saddle | 46,254 | 73.6 | 797 |
-| FBbt_00003004 | adult | 41,276 | 19.9 | 539 |
-| FBbt_00003680 | nodulus | 37,529 | 12.2 | 591 |
-| FBbt_00047887 | adult central brain | 36,389 | 16.5 | 713 |
-| FBbt_00040042 | posterior ventrolateral protocerebrum | 33,084 | 20.3 | 739 |
-| VFB_00108w0p | BANC:brain_neuropil on JRC2018Unisex | 31,942 | 12.2 | 106 |
-| FBbt_00003678 | ellipsoid body | 27,534 | 20.1 | 698 |
-| VFB_00050000 | L1 larval CNS ssTEM - Cardona/Janelia | 27,157 | 46.2 | 854 |
-| FBbt_00014013 | adult gnathal ganglion | 26,875 | 21.5 | 698 |
-| VFB_jrchk7yg | WEDPN2A_R (FlyEM-HB:885788485) | 25,957 | 7.0 | 227 |
-| FBbt_00045027 | wedge | 25,518 | 15.3 | 694 |
-| VFBexp_FBtp0121 |  | 25,030 | 5.9 | 436 |
-| VFBexp_FBtp0124 |  | 24,672 | 4.5 | 375 |
-| VFBexp_FBtp0122 |  | 23,724 | 7.2 | 470 |
-| FBbt_00007050 | adult cerebrum | 21,899 | 11.0 | 610 |
-| VFB_00102107 | ME on JRC2018Unisex adult brain | 21,870 | 16.3 | 583 |
-| FBbt_00003679 | fan-shaped body | 20,148 | 13.1 | 653 |
-| VFBexp_FBtp0123 |  | 19,875 | 4.8 | 353 |
+| VFB_00101567 | JRC2018Unisex | 2,073,217 | 2,041.3 | 1,042 |
+| FBbt_00003624 | adult brain | 117,201 | 76.4 | 929 |
+| FBbt_00003748 | medulla | 86,363 | 62.0 | 920 |
+| FBbt_00003681 | adult lateral accessory lobe | 68,863 | 43.9 | 892 |
+| FBbt_00040041 | vest | 57,986 | 35.4 | 864 |
+| FBbt_00040043 | anterior ventrolateral protocerebrum | 49,371 | 30.7 | 787 |
+| FBbt_00005093 | nervous system | 47,837 | 23.7 | 500 |
+| FBbt_00045048 | saddle | 46,317 | 73.6 | 798 |
+| FBbt_00003004 | adult | 41,308 | 19.9 | 540 |
+| FBbt_00003680 | nodulus | 37,555 | 12.2 | 592 |
+| FBbt_00047887 | adult central brain | 36,444 | 16.5 | 714 |
+| FBbt_00040042 | posterior ventrolateral protocerebrum | 33,098 | 20.3 | 740 |
+| VFB_00108w0p | BANC:brain_neuropil on JRC2018Unisex | 32,123 | 12.3 | 107 |
+| FBbt_00003678 | ellipsoid body | 27,551 | 20.1 | 699 |
+| VFB_00050000 | L1 larval CNS ssTEM - Cardona/Janelia | 27,166 | 46.2 | 855 |
+| FBbt_00014013 | adult gnathal ganglion | 26,902 | 21.5 | 699 |
+| VFB_jrchk7yg | WEDPN2A_R (FlyEM-HB:885788485) | 26,045 | 7.0 | 228 |
+| VFBexp_FBtp0121 |  | 26,032 | 5.9 | 437 |
+| FBbt_00045027 | wedge | 25,553 | 15.3 | 695 |
+| VFBexp_FBtp0124 |  | 25,268 | 4.5 | 376 |
+| VFBexp_FBtp0122 |  | 24,603 | 7.2 | 471 |
+| FBbt_00007050 | adult cerebrum | 21,924 | 11.0 | 611 |
+| VFB_00102107 | ME on JRC2018Unisex adult brain | 21,905 | 16.3 | 584 |
+| VFBexp_FBtp0123 |  | 20,463 | 4.8 | 354 |
+| FBbt_00003679 | fan-shaped body | 20,159 | 13.1 | 654 |
 
 ### Templates in use, last 12 months
 
 | template | label | views |
 |---|---|---|
-| VFB_00101567 | JRC2018Unisex | 2,413,670 |
-| VFB_00050000 | L1 larval CNS ssTEM - Cardona/Janelia | 39,695 |
-| VFB_00200000 | JRC2018UnisexVNC | 34,187 |
-| VFB_00017894 | adult brain template JFRC2 | 20,665 |
-| VFB_00049000 | L3 CNS template - Wood2018 | 11,413 |
-| VFB_00101384 | JRC_FlyEM_Hemibrain | 8,703 |
+| VFB_00101567 | JRC2018Unisex | 2,424,858 |
+| VFB_00050000 | L1 larval CNS ssTEM - Cardona/Janelia | 39,538 |
+| VFB_00200000 | JRC2018UnisexVNC | 34,264 |
+| VFB_00017894 | adult brain template JFRC2 | 20,642 |
+| VFB_00049000 | L3 CNS template - Wood2018 | 11,340 |
+| VFB_00101384 | JRC_FlyEM_Hemibrain | 8,716 |
 | VFB_00110000 | Adult Head (McKellar2020) | 3,482 |
 | VFB_00120000 | Adult T1 Leg (Kuan2020) | 2,273 |
-| VFB_00100000 | adult VNS template - Court2018 | 1,775 |
+| VFB_00100000 | adult VNS template - Court2018 | 1,778 |
 | FBbt_00003624 | adult brain | 1,387 |
 
 ## Website and documentation pages, last 12 months
 
 | pagePath | screenPageViews | engaged hours |
 |---|---|---|
-| / | 245,738 | 698.3 |
+| / | 246,113 | 699.0 |
 | /docs/ | 21,584 | 49.5 |
-| /about/ | 7,205 | 31.5 |
+| /about/ | 7,206 | 31.6 |
 | /docs/overview/ | 4,683 | 26.2 |
-| /docs/data/ | 7,254 | 23.9 |
+| /docs/data/ | 7,264 | 24.0 |
 | /blog/releases/catmaid/ | 577 | 22.6 |
-| /docs/data/download-connectomes/ | 2,554 | 14.2 |
+| /docs/data/download-connectomes/ | 2,646 | 14.7 |
 | /docs/tutorials/vfb-mcp-guide/ | 2,081 | 11.8 |
-| /docs/website-features/3dviewer/ | 3,199 | 11.6 |
-| /docs/tutorials/ | 3,023 | 7.5 |
-| /hosted/ | 3,360 | 6.9 |
+| /docs/website-features/3dviewer/ | 3,203 | 11.6 |
+| /docs/tutorials/ | 3,024 | 7.5 |
+| /hosted/ | 3,363 | 6.9 |
 | /docs/contribution-guidelines/ | 1,535 | 6.1 |
-| /about/whichfly/ | 583 | 6.0 |
+| /about/whichfly/ | 585 | 6.0 |
 | /docs/website-features/search_query/ | 987 | 4.3 |
-| /blog/news/ | 1,873 | 4.2 |
-| /docs/apis/ | 830 | 3.9 |
+| /blog/news/ | 1,876 | 4.2 |
 | /docs/tutorials/apis/ | 866 | 3.9 |
-| /blog/releases/_print/ | 37,239 | 3.8 |
+| /docs/apis/ | 830 | 3.9 |
+| /blog/releases/_print/ | 37,254 | 3.8 |
 | /docs/concepts/flylight_tiles/ | 645 | 3.8 |
 | /blog/2026/09/06/vfb-self-led-learning-sessions-a-free-online-workshop-open-to-everyone/ | 1,226 | 3.5 |
-| /docs/website-features/ | 1,315 | 3.4 |
-| /docs/website-features/download/ | 770 | 3.0 |
-| /docs/concepts/neuron-counts/ | 380 | 2.9 |
+| /docs/website-features/ | 1,317 | 3.4 |
+| /docs/website-features/download/ | 774 | 3.0 |
 | /docs/concepts/ | 627 | 2.9 |
-| /docs/data/em/ | 592 | 2.7 |
-| /docs/tutorials/apis/vfb_api_overview/ | 405 | 2.5 |
+| /docs/concepts/neuron-counts/ | 382 | 2.9 |
+| /docs/data/em/ | 601 | 2.7 |
 | /docs/tutorials/website/bulkdownloads/ | 622 | 2.5 |
 | /docs/concepts/cell_types/ | 414 | 2.5 |
+| /docs/tutorials/apis/vfb_api_overview/ | 405 | 2.5 |
 | /docs/tutorials/website/similarityscore/ | 367 | 2.3 |
-| /docs/tools/ | 446 | 2.2 |
+| /about/whatisvfb/ | 714 | 2.2 |
 
 ## How people arrive
 
@@ -316,75 +316,75 @@ Engaged sessions by channel and year.
 
 | channel | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|
-| AI Assistant | 0 | 0 | 0 | 2,923 |
-| Direct | 1,628 | 10,737 | 124,445 | 3,356,384 |
+| AI Assistant | 0 | 0 | 0 | 2,926 |
+| Direct | 1,628 | 10,737 | 124,445 | 3,507,133 |
 | Email | 0 | 0 | 0 | 1 |
-| Organic Search | 3,198 | 18,605 | 30,520 | 216,942 |
+| Organic Search | 3,198 | 18,605 | 30,520 | 217,280 |
 | Organic Shopping | 0 | 3 | 2 | 0 |
-| Organic Social | 7 | 454 | 125 | 1,500 |
+| Organic Social | 7 | 454 | 125 | 1,501 |
 | Organic Video | 0 | 2 | 0 | 167 |
-| Referral | 495 | 18,973 | 11,071 | 11,191 |
-| Unassigned | 0 | 6 | 60 | 1,568 |
+| Referral | 495 | 18,973 | 11,071 | 11,200 |
+| Unassigned | 0 | 6 | 60 | 1,567 |
 
 Top sources, last 12 months.
 
 | sessionSource | sessions | engaged hours |
 |---|---|---|
-| google | 204,717 | 2,647.9 |
-| (direct) | 3,367,811 | 1,933.1 |
-| bing | 15,538 | 316.4 |
-| (not set) | 198,780 | 161.2 |
-| chatgpt.com | 3,052 | 43.0 |
-| yahoo | 938 | 35.6 |
-| duckduckgo | 2,993 | 34.8 |
-| cn.bing.com | 836 | 26.6 |
+| google | 204,918 | 2,650.1 |
+| (direct) | 3,517,429 | 1,941.7 |
+| bing | 15,580 | 316.4 |
+| (not set) | 205,781 | 163.2 |
+| chatgpt.com | 3,054 | 43.0 |
+| yahoo | 941 | 35.7 |
+| duckduckgo | 2,997 | 34.8 |
+| cn.bing.com | 838 | 27.2 |
 | splitgal4.janelia.org | 1,549 | 14.8 |
-| gemini.google.com | 608 | 14.2 |
-| flybase.org | 907 | 13.7 |
+| gemini.google.com | 607 | 14.2 |
+| flybase.org | 909 | 13.7 |
 | codex.flywire.ai | 976 | 12.6 |
-| ecosia.org | 831 | 10.3 |
+| ecosia.org | 835 | 10.5 |
 | github.com | 689 | 10.0 |
 | moodle.carleton.edu | 120 | 6.3 |
 | trafficheap.com | 502 | 5.8 |
 | trafficheap.cc | 502 | 5.8 |
 | en.wikipedia.org | 357 | 5.5 |
 | science.org | 147 | 5.2 |
-| search.brave.com | 321 | 5.0 |
-| janelia.org | 119 | 4.4 |
+| search.brave.com | 322 | 5.0 |
+| janelia.org | 120 | 4.5 |
 | yandex.ru | 258 | 4.1 |
 | cell.com | 229 | 3.7 |
 | translate.google.com | 223 | 3.6 |
-| doubao.com | 83 | 3.4 |
+| doubao.com | 85 | 3.4 |
 
 ## Queries run in the viewer, last 12 months
 
 | query | runs |
 |---|---|
-| neuronneuronconnectivit | 48,910 |
-| neuronregionconnectivit | 47,625 |
-| similarmorphologyto | 33,395 |
-| listallavailableimages | 12,183 |
-| similarmorphologytonb | 11,143 |
-| findstocks | 10,651 |
-| anatomyexpressedin | 8,018 |
-| similarmorphologytopart | 7,953 |
+| neuronneuronconnectivit | 49,732 |
+| neuronregionconnectivit | 48,579 |
+| similarmorphologyto | 33,777 |
+| listallavailableimages | 12,335 |
+| similarmorphologytonb | 11,400 |
+| findstocks | 10,782 |
+| similarmorphologytopart | 8,159 |
+| anatomyexpressedin | 8,134 |
 | allalignedimages | 6,406 |
-| imagesneurons | 3,711 |
-| epfrag | 3,474 |
-| downstreamclassconnecti | 2,369 |
-| upstreamclassconnectivi | 2,066 |
-| similarmorphologytonbex | 1,856 |
-| neuronsparthere | 1,676 |
+| imagesneurons | 3,750 |
+| epfrag | 3,494 |
+| downstreamclassconnecti | 2,408 |
+| upstreamclassconnectivi | 2,090 |
+| similarmorphologytonbex | 1,865 |
+| neuronsparthere | 1,686 |
+| subclassesof | 1,121 |
 | alldatasets | 1,118 |
-| subclassesof | 1,110 |
 | aligneddatasets | 1,085 |
-| partsof | 1,040 |
-| transgeneexpressionhere | 959 |
-| expressioncluster | 838 |
-| targetneurons | 835 |
-| neuronssynaptic | 544 |
-| painteddomains | 482 |
-| neuronspostsynaptichere | 450 |
+| partsof | 1,049 |
+| transgeneexpressionhere | 975 |
+| targetneurons | 851 |
+| expressioncluster | 847 |
+| neuronssynaptic | 551 |
+| painteddomains | 484 |
+| neuronspostsynaptichere | 454 |
 
 ## VFBchat and MCP
 
@@ -400,7 +400,7 @@ Top sources, last 12 months.
 | 2026-09 | 797 | 84,835 |
 | 2026-10 | 224 | 28,191 |
 | 2026-11 | 78 | 16,940 |
-| 2026-12 | 13 | 3,597 |
+| 2026-12 | 14 | 3,827 |
 
 ## Viewer reliability
 
@@ -423,7 +423,7 @@ Top sources, last 12 months.
 | 2026-09 | 51,588 | 75,199 | 30,436 | 38,791 | 1,919 | 145.8 |
 | 2026-10 | 142,443 | 15,122 | 6,573 | 7,432 | 588 | 10.6 |
 | 2026-11 | 393,716 | 24 | 0 | 0 | 3 | 0.0 |
-| 2026-12 | 209,784 | 1 | 0 | 0 | 1 | 0.0 |
+| 2026-12 | 218,834 | 1 | 0 | 0 | 1 | 0.0 |
 
 Load times from the timing suffix on viewer events (months with at least 100 samples).
 
@@ -432,41 +432,41 @@ Load times from the timing suffix on viewer events (months with at least 100 sam
 | 2026-09 | direct-geom:obj:ok | 61,923 | 1.4 | 25.4 |
 | 2026-10 | direct-geom:obj:ok | 107,017 | 3.7 | 8.1 |
 | 2026-11 | direct-geom:obj:ok | 208,612 | 3.7 | 6.4 |
-| 2026-12 | direct-geom:obj:ok | 113,776 | 3.7 | 6.4 |
+| 2026-12 | direct-geom:obj:ok | 117,484 | 3.7 | 6.4 |
 | 2026-09 | direct-terminfo:ok | 109,210 | 0.4 | 3.0 |
 | 2026-10 | direct-terminfo:ok | 271,878 | 0.7 | 2.4 |
 | 2026-11 | direct-terminfo:ok | 497,270 | 0.8 | 4.3 |
-| 2026-12 | direct-terminfo:ok | 289,614 | 0.8 | 3.5 |
+| 2026-12 | direct-terminfo:ok | 302,645 | 0.8 | 3.5 |
 | 2026-09 | startup-first-term | 50,164 | 5.2 | 58.0 |
 | 2026-10 | startup-first-term | 100,642 | 6.1 | 16.0 |
 | 2026-11 | startup-first-term | 214,493 | 6.0 | 13.0 |
-| 2026-12 | startup-first-term | 106,301 | 6.1 | 13.0 |
+| 2026-12 | startup-first-term | 109,528 | 6.0 | 13.0 |
 | 2026-09 | startup-model | 54,086 | 2.8 | 25.0 |
 | 2026-10 | startup-model | 158,414 | 1.3 | 5.2 |
 | 2026-11 | startup-model | 388,512 | 1.3 | 2.9 |
-| 2026-12 | startup-model | 180,370 | 1.3 | 5.3 |
+| 2026-12 | startup-model | 188,119 | 1.3 | 5.1 |
 | 2026-09 | term-load:ok | 104,726 | 1.0 | 45.0 |
 | 2026-10 | term-load:ok | 167,247 | 3.9 | 11.0 |
 | 2026-11 | term-load:ok | 260,616 | 4.6 | 11.0 |
-| 2026-12 | term-load:ok | 138,032 | 4.5 | 11.0 |
+| 2026-12 | term-load:ok | 142,313 | 4.5 | 11.0 |
 
 ## Outbound links clicked, last 12 months
 
 | linkDomain | clicks |
 |---|---|
-| virtualflybrain.org | 1,852 |
-| pypi.org | 1,451 |
+| virtualflybrain.org | 1,856 |
+| pypi.org | 1,453 |
 | neuronbridge.janelia.org | 1,441 |
-| github.com | 1,127 |
-| zenodo.org | 729 |
+| github.com | 1,128 |
+| zenodo.org | 747 |
 | v2.virtualflybrain.org | 713 |
 | insectbraindb.org | 713 |
-| doi.org | 482 |
+| doi.org | 485 |
 | flweb.janelia.org | 449 |
 | colab.research.google.com | 436 |
 | translate.google.com | 411 |
-| flybase.org | 233 |
-| male-cns.janelia.org | 140 |
+| flybase.org | 234 |
+| male-cns.janelia.org | 143 |
 | chat.virtualflybrain.org | 107 |
 | codex.flywire.ai | 100 |
 | virtualflybrain.bsky.social | 96 |
@@ -479,16 +479,16 @@ Load times from the timing suffix on viewer events (months with at least 100 sam
 
 | deviceCategory | browser | sessions | engaged hours |
 |---|---|---|---|
-| desktop | Chrome | 3,636,674 | 3,600.1 |
-| desktop | Edge | 23,917 | 498.7 |
-| mobile | Chrome | 54,163 | 381.7 |
-| desktop | Safari | 16,719 | 226.5 |
-| desktop | Firefox | 12,295 | 221.3 |
-| desktop | Opera | 15,458 | 189.1 |
-| mobile | Safari | 37,496 | 178.6 |
-| tablet | Chrome | 3,171 | 41.8 |
-| tablet | Safari | 1,181 | 14.2 |
-| mobile | Samsung Internet | 1,699 | 12.0 |
+| desktop | Chrome | 3,794,729 | 3,611.5 |
+| desktop | Edge | 23,973 | 499.3 |
+| mobile | Chrome | 54,250 | 382.1 |
+| desktop | Safari | 16,739 | 226.7 |
+| desktop | Firefox | 12,291 | 221.3 |
+| desktop | Opera | 15,476 | 189.3 |
+| mobile | Safari | 37,587 | 179.0 |
+| tablet | Chrome | 3,177 | 42.1 |
+| tablet | Safari | 1,185 | 14.3 |
+| mobile | Samsung Internet | 1,700 | 12.0 |
 | mobile | Firefox | 1,348 | 11.8 |
 | desktop | YaBrowser | 553 | 8.6 |
 

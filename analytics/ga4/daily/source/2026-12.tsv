@@ -398,17 +398,17 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-20	uk.search.yahoo.com	referral	1	1	141
 2026-12-20	yahoo	organic	1	1	44
 2026-12-20	youtube.com	referral	1	1	60
-2026-12-21	(direct)	(none)	208194	208194	32540
-2026-12-21	(not set)	(not set)	10376	24	9785
-2026-12-21	aocr.org	referral	11	11	35
+2026-12-21	(direct)	(none)	226822	226822	35854
+2026-12-21	(not set)	(not set)	9750	0	8889
+2026-12-21	aocr.org	referral	11	11	37
 2026-12-21	at.search.yahoo.com	referral	1	1	0
-2026-12-21	bing	organic	42	42	1524
+2026-12-21	bing	organic	48	47	1605
 2026-12-21	chatgpt.com	ai-assistant	6	6	48
 2026-12-21	cn.bing.com	referral	6	4	703
 2026-12-21	duckduckgo	organic	3	3	51
 2026-12-21	facebook.com	referral	1	1	7
 2026-12-21	gemini.google.com	ai-assistant	1	1	0
-2026-12-21	google	organic	270	256	10116
+2026-12-21	google	organic	292	278	11214
 2026-12-21	l.facebook.com	referral	1	1	45
 2026-12-21	lm.facebook.com	referral	1	1	18
 2026-12-21	localhost:8899	referral	1	1	0
@@ -418,3 +418,22 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-21	teams.public.onecdn.static.microsoft	referral	1	1	0
 2026-12-21	uk.search.yahoo.com	referral	1	1	8
 2026-12-21	yandex.com.tr	referral	1	1	21
+2026-12-22	(direct)	(none)	132121	132121	29720
+2026-12-22	(not set)	(not set)	7636	23	7928
+2026-12-22	at.search.yahoo.com	referral	1	1	0
+2026-12-22	bing	organic	41	41	714
+2026-12-22	chatgpt.com	ai-assistant	3	3	54
+2026-12-22	cn.bing.com	referral	4	4	2557
+2026-12-22	doubao.com	referral	2	2	84
+2026-12-22	duckduckgo	organic	7	7	22
+2026-12-22	ecosia.org	organic	4	4	477
+2026-12-22	flybase.org	referral	2	2	0
+2026-12-22	gemini.google.com	ai-assistant	1	0	0
+2026-12-22	google	organic	264	251	11224
+2026-12-22	janelia.org	referral	1	1	337
+2026-12-22	neuroschema.org	referral	1	1	2
+2026-12-22	privacywall.org	referral	1	1	8
+2026-12-22	search.brave.com	referral	1	1	39
+2026-12-22	t.co	referral	1	1	0
+2026-12-22	yahoo	organic	3	3	240
+2026-12-22	zoo.cam.ac.uk	referral	1	1	34
