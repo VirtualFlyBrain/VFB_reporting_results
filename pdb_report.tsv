@@ -1,11 +1,11 @@
 ds.short_form	ds.label	license	pub	individuals	NBLAST	NBLASTexp	ontology_terms	exp_cur
 Andrade2019	EM L1 Andrade et al. 2019	CC-BY_4.0	FBrf0241389	847	845	0	27	0
-Aso2014	MBONs and split-GAL4 lines that target them (Aso2014)	CC-BY_4.0	FBrf0227179	5506	0	2022	113	0
+Aso2014	MBONs and split-GAL4 lines that target them (Aso2014)	CC-BY_4.0	FBrf0227179	5506	0	2025	113	0
 AsoRubin2016	split-GAL4 lines for dopaminergic neurons (AsoRubin2016)	CC-BY_4.0	FBrf0233230	64	0	32	12	0
 Baltruschat2021	EM FAFB Baltruschat et al 2021	CC-BY_4.0	FBrf0248487	20	20	20	9	0
 Barnes2022	EM L1 Barnes et al., 2022	CC-BY_4.0	FBrf0253082	51	51	0	26	0
-Bates2025	Brain and Nerve Cord (BANC) version 626 connectome neurons from Bates et al. (2025).	CC-BY_4.0	doi_10_1101_2025_07_31_667571	80505	65024	36422	9599	0
-Bates2026	Brain and Nerve Cord (BANC) version 888 connectome neurons from Bates et al. (2026).	CC-BY_4.0	doi_10_1038_s41586_026_10735_w	145948	145903	62194	10674	0
+Bates2025	Brain and Nerve Cord (BANC) version 626 connectome neurons from Bates et al. (2025).	CC-BY_4.0	doi_10_1101_2025_07_31_667571	80505	65021	36423	9599	0
+Bates2026	Brain and Nerve Cord (BANC) version 888 connectome neurons from Bates et al. (2026).	CC-BY_4.0	doi_10_1038_s41586_026_10735_w	145948	145903	62198	10674	0
 Bates2026roi	BANC neuropil, tract and nerve ROIs	CC-BY_4.0	doi_10_1038_s41586_026_10735_w	305	0	0	155	0
 BatesSchlegel2020	EM FAFB Bates and Schlegel et al 2020	CC-BY_4.0	FBrf0246460	583	582	569	200	0
 Berck2016	Larval olfactory system neurons - EM (Berk2016)	CC-BY_4.0	FBrf0232785	161	161	0	82	0
@@ -25,7 +25,7 @@ Dickson_VT	Dickson lab VT line collection - VDRC images	CC-BY-NC-SA_4.0	FBrf0236
 Dolan2018	EM FAFB Dolan and Belliart-Guerin et al. 2018	CC-BY_4.0	FBrf0240600	10	10	10	4	0
 Dolan2019	GAL4 Split expression patterns from Dolan et al. 2019	CC-BY_4.0	FBrf0242477	4625	0	1477	114	0
 Dombrovski2023	EM FAFB Dombrovski et al 2023	CC-BY_4.0	FBrf0255530	59	59	58	5	0
-Dorkenwald2023	FlyWire connectome neurons	CC-BY-NC_4.0	FBrf0260546	139255	139243	49480	7884	0
+Dorkenwald2023	FlyWire connectome neurons	CC-BY-NC_4.0	FBrf0260546	139255	139243	49486	7884	0
 Dorkenwald2023roi	FlyWire FAFB neuropil ROIs	CC-BY-NC_4.0	FBrf0260546	78	0	0	43	0
 Eichler2017	Larval MB neurons - EM (Eichler2017)	CC-BY_4.0	FBrf0236359	388	387	0	79	0
 Engert2022	EM FAFB Engert et al. 2022	CC-BY_4.0	FBrf0253662	144	144	144	5	0
@@ -71,7 +71,7 @@ Jovanic2019	EM L1 Jovanic et al. 2019	CC-BY_4.0	FBrf0241547	37	37	0	18	0
 Kim2020	EM FAFB Kim et al 2020	CC-BY_4.0	FBrf0246780	95	95	79	8	0
 Kind2021	EM FAFB Kind et al. 2021	CC-BY_4.0	FBrf0252485	286	286	59	41	0
 Klapoetke2017	Split-GAL4 lines from Klapoetke et al. 2017	CC-BY_4.0	FBrf0237184	96	0	30	4	0
-Knowles_Barley2010	BrainTrap lines (Knowles-Barley2010)	CC-BY_4.0	FBrf0211243	502	0	0	502	0
+Knowles_Barley2010	BrainTrap lines (Knowles-Barley2010)	CC-BY_4.0	FBrf0211243	440	0	0	440	0
 Kohl2013	Third order olfactory neurons involved in pheromone response - backfills (Kohl2013)	CC-BY_4.0	FBrf0223724	111	0	0	6	0
 Kuan2020	Millimeter-scale imaging of a Drosophila leg at single-neuron resolution	CC-BY_4.0	FBrf0247324	675	317	0	46	0
 Larderet2017	larval visual circuit neurons (Larderet2017)	CC-BY_4.0	FBrf0237760	72	72	0	12	0
@@ -101,21 +101,21 @@ Schlegel2016	larval hugin neurons - EM (Schlegel2016)	CC-BY_4.0	FBrf0234450	193	
 Shih2020	FlyCircuit 1.2 neurons	FlyCircuit License	FBrf0245194	10419	10411	7776	1	0
 Shiu2022	EM FAFB Shiu et al. 2022	CC-BY_4.0	FBrf0254006	25	25	25	23	0
 SplitAso2014b	Split-GAL4 lines from Aso et al., 2014b	CC-BY_4.0	FBrf0227178	76	0	17	3	0
-SplitBaker2022	Split-GAL4 lines from Baker et al., 2022	CC-BY_4.0	FBrf0254226	2021	0	516	65	0
+SplitBaker2022	Split-GAL4 lines from Baker et al., 2022	CC-BY_4.0	FBrf0254226	2021	0	518	65	0
 SplitBidaye2014	Split-GAL4 lines from Bidaye et al., 2014	CC-BY_4.0	FBrf0224613	81	0	28	9	0
 SplitBidaye2020	Split-GAL4 lines from Bidaye et al., 2020	CC-BY_4.0		28	0	16	2	0
-SplitBogovic2020	Split-GAL4 lines from Bogovic et al., 2020	CC-BY_4.0	FBrf0247641	220	0	81	9	0
-SplitCheong2023	Split-GAL4 lines from Cheong et al., 2023	CC-BY_4.0	doi_10_1101_2023_06_07_543976	469	0	200	18	0
+SplitBogovic2020	Split-GAL4 lines from Bogovic et al., 2020	CC-BY_4.0	FBrf0247641	220	0	82	9	0
+SplitCheong2023	Split-GAL4 lines from Cheong et al., 2023	CC-BY_4.0	doi_10_1101_2023_06_07_543976	469	0	204	18	0
 SplitCheong2024	Split-GAL4 lines from Cheong et al., 2024	CC-BY_4.0	FBrf0258993	8	0	8	1	0
 SplitDag2019	Split-GAL4 lines from Dag et al., 2019	CC-BY_4.0	FBrf0241877	14	0	2	2	0
 SplitDavis2017	Split-GAL4 lines from Turner-Evans et al., 2017	CC-BY_4.0	FBrf0235609	0	0	0	0	0
 SplitDavis2020	Split-GAL4 lines from Davis et al., 2020	CC-BY_4.0	FBrf0244935	908	0	382	47	0
-SplitEhrhardt2023	Split-GAL4 lines from Ehrhardt et al., 2023	CC-BY_4.0	doi_10_1101_2023_05_31_542897	5061	0	676	198	0
+SplitEhrhardt2023	Split-GAL4 lines from Ehrhardt et al., 2023	CC-BY_4.0	doi_10_1101_2023_05_31_542897	5061	0	683	198	0
 SplitFeng2014	Split-GAL4 lines from Feng et al., 2014	CC-BY_4.0	FBrf0225544	22	0	3	2	0
-SplitFeng2020	Split-GAL4 lines from Feng et al., 2020	CC-BY_4.0	FBrf0247391	2139	0	339	83	0
+SplitFeng2020	Split-GAL4 lines from Feng et al., 2020	CC-BY_4.0	FBrf0247391	2139	0	344	83	0
 SplitGao2019	Split-GAL4 lines from Gao et al., 2019	CC-BY_4.0	FBrf0241234	45	0	18	3	0
 SplitGarner2023	Split-GAL4 lines from Garner et al., 2023	CC-BY_4.0	FBrf0260534	136	0	56	6	0
-SplitGiraldo2018	Split-GAL4 lines from Giraldo et al., 2018	CC-BY_4.0	FBrf0240038	56	0	13	2	0
+SplitGiraldo2018	Split-GAL4 lines from Giraldo et al., 2018	CC-BY_4.0	FBrf0240038	56	0	14	2	0
 SplitGorko2024	Split-GAL4 lines from Gorko et al., 2024	CC-BY_4.0	FBrf0259326	129	0	46	17	0
 SplitHattori2017	Split-GAL4 lines from Hattori et al., 2017	CC-BY_4.0	FBrf0235553	4	0	3	1	0
 SplitHulse2021	Split-GAL4 lines from Hulse et al., 2021	CC-BY_4.0	FBrf0254510	26	0	10	2	0
@@ -132,36 +132,36 @@ SplitLongden2023	Split-GAL4 lines from Longden et al., 2023	CC-BY_4.0	FBrf025817
 SplitMais2021	Split-GAL4 lines from Mais et al., 2021	CC-BY_4.0	doi_10_1101_2021_07_23_453511	60	0	13	2	0
 SplitMasek2015	Split-GAL4 lines from Masek et al., 2015	CC-BY_4.0	FBrf0228601	22	0	9	2	0
 SplitMeissner2018	Split-GAL4 lines from Meissner et al., 2018	CC-BY_4.0	FBrf0239816	18	0	6	2	0
-SplitMeissner2024	Split-GAL4 lines from Meissner et al., 2024	CC-BY_4.0	FBrf0261487	198056	0	64276	36866	0
-SplitMinegishi2023	Split-GAL4 lines from Minegishi et al., 2023	CC-BY_4.0	doi_10_25378_janelia_23726103	3072	0	437	90	0
+SplitMeissner2024	Split-GAL4 lines from Meissner et al., 2024	CC-BY_4.0	FBrf0261487	198056	0	64359	36866	0
+SplitMinegishi2023	Split-GAL4 lines from Minegishi et al., 2023	CC-BY_4.0	doi_10_25378_janelia_23726103	3072	0	440	90	0
 SplitMontague2019	Split-GAL4 lines from Montague et al., 2019	CC-BY_4.0	FBrf0233805	76	0	28	4	0
-SplitMorimoto2020	Split-GAL4 lines from Morimoto et al., 2020	CC-BY_4.0	FBrf0247630	234	0	90	11	0
+SplitMorimoto2020	Split-GAL4 lines from Morimoto et al., 2020	CC-BY_4.0	FBrf0247630	234	0	95	11	0
 SplitNallasivan2025	Split-GAL4 lines from Nallasivan et al 2025	CC-BY_4.0	FBrf0264558	10	0	0	1	0
-SplitNamiki2022	Split-GAL4 lines from Namiki et al., 2022	CC-BY_4.0	FBrf0252908	469	0	174	12	0
+SplitNamiki2022	Split-GAL4 lines from Namiki et al., 2022	CC-BY_4.0	FBrf0252908	469	0	176	12	0
 SplitNern2025	Split-GAL4 lines from Nern et al., 2025	CC-BY_4.0	FBrf0262545	7317	0	2686	320	0
 SplitReyn2017	Split-GAL4 lines from Reyn et al., 2017	CC-BY_4.0	FBrf0235910	50	0	29	3	0
 SplitRibeiro2018	Split-GAL4 lines from Ribeiro et al., 2018	CC-BY_4.0	FBrf0239559	30	0	20	3	0
-SplitRubin2024	Split-GAL4 lines from Rubin et al., 2024	CC-BY_4.0	FBrf0258605	243	0	81	27	0
-SplitSchlichting2019	Split-GAL4 lines from Schlichting et al., 2019	CC-BY_4.0	FBrf0243752	228	0	38	4	0
-SplitSchretter2020	Split-GAL4 lines from Schretter et al., 2020	CC-BY_4.0	FBrf0247707	1314	0	424	13	0
+SplitRubin2024	Split-GAL4 lines from Rubin et al., 2024	CC-BY_4.0	FBrf0258605	243	0	82	27	0
+SplitSchlichting2019	Split-GAL4 lines from Schlichting et al., 2019	CC-BY_4.0	FBrf0243752	228	0	39	4	0
+SplitSchretter2020	Split-GAL4 lines from Schretter et al., 2020	CC-BY_4.0	FBrf0247707	1314	0	427	13	0
 SplitSchretter2024	Split-GAL4 lines from Schretter et al., 2024	CC-BY_4.0	FBrf0261440	37	0	16	5	0
 SplitShao2017	Split-GAL4 lines from Shao et al., 2017	CC-BY_4.0	FBrf0236762	64	0	6	2	0
-SplitShuai2023	Split-GAL4 lines from Shuai et al., 2023	CC-BY_4.0	FBrf0261563	9905	0	4034	706	0
-SplitSitaraman2015	Split-GAL4 lines from Sitaraman et al., 2015	CC-BY_4.0	FBrf0230181	212	0	70	7	0
-SplitSterne2021	Split-GAL4 lines from Sterne et al., 2021	CC-BY_4.0	FBrf0251280	4199	0	1486	264	0
+SplitShuai2023	Split-GAL4 lines from Shuai et al., 2023	CC-BY_4.0	FBrf0261563	9905	0	4046	706	0
+SplitSitaraman2015	Split-GAL4 lines from Sitaraman et al., 2015	CC-BY_4.0	FBrf0230181	212	0	71	7	0
+SplitSterne2021	Split-GAL4 lines from Sterne et al., 2021	CC-BY_4.0	FBrf0251280	4199	0	1550	264	0
 SplitSun2017	Split-GAL4 lines from Sun et al., 2017	CC-BY_4.0	FBrf0236205	20	0	7	2	0
 SplitTakagi2017	Split-GAL4 lines from Takagi et al., 2017	CC-BY_4.0	FBrf0237618	8	0	5	2	0
 SplitTakemura2017	Split-GAL4 lines from Takemura et al., 2017	CC-BY_4.0	FBrf0235606	34	0	13	2	0
 SplitTanaka2008	Split-GAL4 lines from Tanaka et al., 2008	CC-BY_4.0	FBrf0205263	8	0	3	1	0
 SplitTriphan2016	Split-GAL4 lines from Triphan et al., 2016	CC-BY_4.0	FBrf0232532	12	0	5	2	0
-SplitTurner_Evans2017	Split-GAL4 lines from Turner-Evans et al., 2017	CC-BY_4.0	FBrf0235609	28	0	5	2	0
-SplitTurner_Evans2020	Split-GAL4 lines from Turner-Evans et al., 2020	CC-BY_4.0	FBrf0246945	123	0	38	6	0
+SplitTurner_Evans2017	Split-GAL4 lines from Turner-Evans et al., 2017	CC-BY_4.0	FBrf0235609	28	0	6	2	0
+SplitTurner_Evans2020	Split-GAL4 lines from Turner-Evans et al., 2020	CC-BY_4.0	FBrf0246945	123	0	40	6	0
 SplitTuthill2013	Split-GAL4 lines from Tuthill et al., 2013	CC-BY_4.0	FBrf0222783	374	0	190	26	0
 SplitVijayan2023	Split-GAL4 lines from Vijayan et al., 2023	CC-BY_4.0	FBrf0257087	166	0	87	17	0
 SplitVogt2014	Split-GAL4 lines from Vogt et al., 2014	CC-BY_4.0	FBrf0226027	15	0	1	2	0
-SplitVogt2016	Split-GAL4 lines from Vogt et al., 2016	CC-BY_4.0	FBrf0232492	50	0	28	2	0
-SplitWang2020a	Split-GAL4 lines from Wang et al., 2020a	CC-BY_4.0	FBrf0245074	443	0	98	11	0
-SplitWang2020b	Split-GAL4 lines from Wang et al., 2020b	CC-BY_4.0	FBrf0246914	58	0	29	6	0
+SplitVogt2016	Split-GAL4 lines from Vogt et al., 2016	CC-BY_4.0	FBrf0232492	50	0	29	2	0
+SplitWang2020a	Split-GAL4 lines from Wang et al., 2020a	CC-BY_4.0	FBrf0245074	443	0	101	11	0
+SplitWang2020b	Split-GAL4 lines from Wang et al., 2020b	CC-BY_4.0	FBrf0246914	58	0	30	6	0
 SplitWang2020c	Split-GAL4 lines from Wang et al., 2020c	CC-BY_4.0	FBrf0247919	156	0	32	9	0
 SplitWolff2025	Split-GAL4 lines from Wolff et al., 2025	CC-BY_4.0	FBrf0262171	5471	0	1846	491	0
 SplitXie2021	Split-GAL4 lines from Xie et al., 2021	CC-BY_4.0	FBrf0247975	20	0	11	4	0
@@ -170,7 +170,7 @@ SplitYoo2023	Split-GAL4 lines from Yoo et al., 2023	CC-BY_4.0	FBrf0257622	60	0	2
 SplitZhao2023	Split-GAL4 lines from Zhao et al., 2023	CC-BY_4.0	doi_10_1101_2023_10_16_562634	30	0	17	3	0
 SplitZhao2025	Split-GAL4 lines from Zhao et al., 2025	CC-BY_4.0	FBrf0263566	18	0	3	2	0
 SplitZung2025	Split-GAL4 lines from Zung et al., 2025	CC-BY_4.0	doi_10_1101_2025_02_22_639679	4331	0	1459	368	0
-Strother2017	Splits targetting the visual motion pathway, Strother2017	CC-BY_4.0	FBrf0235230	209	0	81	10	0
+Strother2017	Splits targetting the visual motion pathway, Strother2017	CC-BY_4.0	FBrf0235230	209	0	82	10	0
 TaiszGalili2022	EM FAFB Taisz and Galili et al., 2022	CC-BY_4.0	FBrf0256726	90	90	87	22	0
 Takagi2017	Larval wave neurons and circuit partners - EM  (Takagi2017)	CC-BY_4.0	FBrf0237618	38	38	0	15	0
 Takemura2023	Male Adult Nerve Cord (MANC) version 1.2.1 connectome neurons	CC-BY_4.0	doi_10_1101_2023_06_05_543757	94	0	0	1	0

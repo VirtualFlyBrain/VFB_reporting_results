@@ -1,7 +1,7 @@
-VFB Content Report 2026-12-23
+VFB Content Report 2026-12-24
 =============================
 
-Report of content found at ``http://pdb.virtualflybrain.org`` on ``Wed, 23 Dec 2026 00:20:26``
+Report of content found at ``http://pdb.virtualflybrain.org`` on ``Thu, 24 Dec 2026 00:19:40``
 
 ***``Ontology Content``***
 
@@ -26,15 +26,15 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Wed, 23 Dec 2
 ***``Image Content``***
 *``(excludes hemibrain v1.0.1)``*
 
-**1072002** total images from **193** datasets
+**1071940** total images from **193** datasets
 **633776** single neuron images of **14262** cell types
-**201057** images of expression patterns of **55219** drivers
+**200995** images of expression patterns of **55157** drivers
 **160107** images of expression patterns of **38921** split combinations
 **233068** images of expression pattern fragments of **14137** drivers
 
 ***``Expression Annotations``***
 
-**120309** annotations recording **4197** types of anatomical structure that **18087** specific driver lines are expressed in.
+**120287** annotations recording **4197** types of anatomical structure that **18090** specific driver lines are expressed in.
 **103280** annotations recording **3074** parts of the nervous system that **15357** specific driver lines are expressed in.
 **19446** annotations recording **2114** types of neuron that **5559** specific driver lines are expressed in.
 **6745** annotations recording **788** types of neuron that **1921** specific split combinations are expressed in.
@@ -72,7 +72,7 @@ Report of content found at ``http://pdb.virtualflybrain.org`` on ``Wed, 23 Dec 2
 |JRC2018Unisex|145|820725|532947|359277|118383|87920|168421|780|
 |JRC2018UnisexVNC|105|237426|95011|72829|79016|71327|61106|333|
 |L1 larval CNS ssTEM - Cardona/Janelia|28|5458|5430|5019|0|0|0|27|
-|adult brain template JFRC2|21|41939|16419|0|25271|600|0|58|
+|adult brain template JFRC2|20|41438|16419|0|24770|600|0|58|
 |adult VNS template - Court2018|9|3194|1|0|3171|480|0|21|
 |L3 CNS template - Wood2018|4|12876|8638|0|381|381|3602|255|
 |JRC_FlyEM_Hemibrain|2|22702|22589|22587|0|0|0|114|
