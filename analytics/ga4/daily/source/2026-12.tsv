@@ -470,10 +470,9 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-24	web.telegram.org	referral	1	1	0
 2026-12-24	yandex.ru	referral	1	1	12
 2026-12-24	youtube.com	referral	2	2	97
-2026-12-25	(direct)	(none)	23618	23615	32115
-2026-12-25	(not set)	(not set)	5728	1	11836
-2026-12-25	(other)	(other)	1	0	0
-2026-12-25	bing	organic	17	17	844
+2026-12-25	(direct)	(none)	25120	25120	35244
+2026-12-25	(not set)	(not set)	5213	0	10976
+2026-12-25	bing	organic	20	20	1005
 2026-12-25	brainglobe.info	referral	1	1	0
 2026-12-25	chatgpt.com	ai-assistant	7	7	221
 2026-12-25	codex.flywire.ai	referral	1	1	5
@@ -481,7 +480,24 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-25	ecosia.org	organic	2	2	24
 2026-12-25	en.wikipedia.org	referral	2	2	8
 2026-12-25	gemini.google.com	ai-assistant	3	2	59
-2026-12-25	google	organic	291	283	10819
+2026-12-25	github.com	referral	1	1	3
+2026-12-25	google	organic	310	302	11584
 2026-12-25	l.instagram.com	referral	2	2	0
 2026-12-25	m.facebook.com	referral	3	3	0
 2026-12-25	qwant.com	organic	1	1	0
+2026-12-26	(direct)	(none)	23776	23776	30547
+2026-12-26	(not set)	(not set)	6134	4	11550
+2026-12-26	bing	organic	34	33	2485
+2026-12-26	chatgpt.com	(none)	1	1	211
+2026-12-26	chatgpt.com	ai-assistant	7	7	3873
+2026-12-26	cn.bing.com	referral	1	1	18
+2026-12-26	duckduckgo	organic	1	1	20
+2026-12-26	ecosia.org	organic	3	3	56
+2026-12-26	en.wikipedia.org	referral	2	2	61
+2026-12-26	github.com	referral	2	2	65
+2026-12-26	google	organic	271	260	10252
+2026-12-26	hvyao.com	referral	1	1	0
+2026-12-26	ihna.ru	referral	1	1	6
+2026-12-26	p2i.ai	referral	1	1	14
+2026-12-26	web.telegram.org	referral	1	1	0
+2026-12-26	yahoo	organic	2	2	118
