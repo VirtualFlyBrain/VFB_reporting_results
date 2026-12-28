@@ -735,7 +735,7 @@ date	hostName	activeUsers	newUsers	sessions	engagedSessions	screenPageViews	user
 2026-12-23	workshop.virtualflybrain.org	8	8	8	8	10	28	30
 2026-12-23	www-virtualflybrain-org.translate.goog	2	2	2	2	4	49	12
 2026-12-23	www.virtualflybrain.org	26585	26051	26377	25976	26412	10965	87846
-2026-12-24		6354	0	6514	4750	14515	1898	14515
+2026-12-24		6323	0	6514	4750	14515	1898	14515
 2026-12-24	(not set)	1	0	0	0	0	0	1307
 2026-12-24	abd1.5.catmaid.virtualflybrain.org	1	1	1	1	1	0	3
 2026-12-24	api.virtualflybrain.org	1	1	1	1	1	0	3
@@ -751,7 +751,7 @@ date	hostName	activeUsers	newUsers	sessions	engagedSessions	screenPageViews	user
 2026-12-24	mayo.inf.ed.ac.uk	3812	3792	3811	3788	3792	284	12348
 2026-12-24	raw.larval.flylight.virtualflybrain.org	3	2	3	3	4	0	11
 2026-12-24	v2-dev.virtualflybrain.org	1	1	1	1	1	0	3
-2026-12-24	v2.virtualflybrain.org	10708	7667	10970	7870	11325	28543	90364
+2026-12-24	v2.virtualflybrain.org	10623	7667	10970	7870	11325	28543	90364
 2026-12-24	v2a.virtualflybrain.org	5	4	5	5	7	91	27
 2026-12-24	v3-cached.virtualflybrain.org	1	1	1	1	1	0	3
 2026-12-24	v3-dev.virtualflybrain.org	1	0	5	5	20	426	175
@@ -765,8 +765,8 @@ date	hostName	activeUsers	newUsers	sessions	engagedSessions	screenPageViews	user
 2026-12-24	workshop.virtualflybrain.org	5	4	5	5	5	0	15
 2026-12-24	www-virtualflybrain-org.translate.goog	4	5	4	4	9	15	23
 2026-12-24	www.k8s.virtualflybrain.org	1	1	1	1	1	0	3
-2026-12-24	www.virtualflybrain.org	9340	9268	9135	9079	9547	8665	29665
-2026-12-25		8517	0	8288	5318	17203	1609	17203
+2026-12-24	www.virtualflybrain.org	9439	9268	9135	9079	9547	8665	29665
+2026-12-25		8462	0	8288	5318	17203	1609	17203
 2026-12-25	(not set)	1	0	0	0	0	0	2715
 2026-12-25	abd1.5.catmaid.virtualflybrain.org	1	1	1	1	1	0	4
 2026-12-25	api.virtualflybrain.org	1	1	1	1	1	0	3
@@ -781,7 +781,7 @@ date	hostName	activeUsers	newUsers	sessions	engagedSessions	screenPageViews	user
 2026-12-25	mayo.inf.ed.ac.uk	1552	1537	1552	1537	1537	104	4959
 2026-12-25	raw.larval.flylight.virtualflybrain.org	1	1	1	1	1	0	3
 2026-12-25	v2-dev.virtualflybrain.org	2	2	2	2	2	0	7
-2026-12-25	v2.virtualflybrain.org	14782	9644	14846	9775	14117	36994	109217
+2026-12-25	v2.virtualflybrain.org	14698	9644	14846	9775	14117	36994	109217
 2026-12-25	v2a.virtualflybrain.org	1	1	1	1	1	0	3
 2026-12-25	v3-cached.virtualflybrain.org	3	3	3	3	3	0	9
 2026-12-25	v3.virtualflybrain.org	437	280	456	446	975	6983	6368
@@ -793,34 +793,60 @@ date	hostName	activeUsers	newUsers	sessions	engagedSessions	screenPageViews	user
 2026-12-25	virtualflybrain.org	173	168	173	172	173	131	553
 2026-12-25	workshop.virtualflybrain.org	12	12	13	13	13	1	42
 2026-12-25	www-virtualflybrain-org.translate.goog	2	2	2	2	2	9	8
-2026-12-25	www.virtualflybrain.org	13470	13411	13327	13266	13660	13529	41716
-2026-12-26		7249	0	7267	4704	15860	2232	18588
+2026-12-25	www.virtualflybrain.org	13432	13411	13327	13266	13660	13529	41716
+2026-12-26		7720	0	7641	5127	16643	2256	16643
+2026-12-26	(not set)	1	0	0	0	0	0	3930
 2026-12-26	api.virtualflybrain.org	1	0	1	1	1	0	2
 2026-12-26	braintrap.inf.ed.ac.uk	1	1	1	1	1	0	3
 2026-12-26	braintrap.virtualflybrain.org	9	8	9	9	11	32	36
-2026-12-26	buttermilk.inf.ed.ac.uk	13	13	13	13	13	0	41
+2026-12-26	buttermilk.inf.ed.ac.uk	14	14	14	14	14	0	44
 2026-12-26	catmaid-fafb.virtualflybrain.org	1	1	1	1	1	0	3
-2026-12-26	dill.inf.ed.ac.uk	20	20	20	20	20	0	61
+2026-12-26	dill.inf.ed.ac.uk	22	22	22	22	22	0	67
 2026-12-26	fafb.catmaid.virtualflybrain.org	1	1	1	1	1	0	4
 2026-12-26	fanc.catmaid.virtualflybrain.org	2	1	2	2	2	47	7
-2026-12-26	flybrain.inf.ed.ac.uk	35	34	35	34	34	0	110
+2026-12-26	flybrain.inf.ed.ac.uk	37	36	37	36	36	0	116
 2026-12-26	fruitfly.inf.ed.ac.uk	5	5	5	5	5	0	16
 2026-12-26	iav-tnt.catmaid.virtualflybrain.org	2	2	2	2	2	7	9
 2026-12-26	l1em.catmaid.virtualflybrain.org	4	3	5	5	7	44	25
 2026-12-26	l3vnc.catmaid.virtualflybrain.org	1	1	1	1	1	0	4
-2026-12-26	mayo.inf.ed.ac.uk	398	398	399	399	398	40	1270
+2026-12-26	mayo.inf.ed.ac.uk	423	423	424	424	423	40	1345
 2026-12-26	raw.larval.flylight.virtualflybrain.org	3	2	4	4	14	3279	45
 2026-12-26	v2-dev.virtualflybrain.org	1	2	1	1	2	1	7
-2026-12-26	v2.virtualflybrain.org	14655	9702	14793	9807	13796	34875	112072
+2026-12-26	v2.virtualflybrain.org	15189	10069	15268	10157	14340	36283	116854
 2026-12-26	v2a.virtualflybrain.org	2	2	2	2	2	0	7
 2026-12-26	v3-cached.virtualflybrain.org	1	1	1	1	1	0	3
-2026-12-26	v3.virtualflybrain.org	422	264	435	424	1012	7149	6561
+2026-12-26	v3.virtualflybrain.org	439	269	454	443	1049	7451	6847
 2026-12-26	vfbk8s10.inf.ed.ac.uk	2	3	2	2	3	1	10
 2026-12-26	vfbk8s11.inf.ed.ac.uk	1	1	1	1	1	0	3
 2026-12-26	vfbk8s12.inf.ed.ac.uk	1	1	1	1	1	0	3
 2026-12-26	vfbk8s7.inf.ed.ac.uk	1	1	1	1	1	0	3
 2026-12-26	vfbk8s9.inf.ed.ac.uk	1	1	1	1	1	0	3
-2026-12-26	virtualflybrain.org	160	153	162	162	187	942	565
-2026-12-26	workshop.virtualflybrain.org	5	4	5	5	9	279	24
+2026-12-26	virtualflybrain.org	170	163	172	172	197	942	596
+2026-12-26	workshop.virtualflybrain.org	4	4	5	5	9	279	24
 2026-12-26	www-virtualflybrain-org.translate.goog	1	1	1	1	1	6	4
-2026-12-26	www.virtualflybrain.org	14123	13831	13865	13615	14037	10342	43556
+2026-12-26	www.virtualflybrain.org	14994	14762	14815	14527	14986	11123	46487
+2026-12-27		6425	0	6264	4398	13829	993	21212
+2026-12-27	braintrap.inf.ed.ac.uk	1	1	1	1	1	0	3
+2026-12-27	braintrap.virtualflybrain.org	2	2	2	2	2	0	6
+2026-12-27	buttermilk.inf.ed.ac.uk	8	8	8	8	8	0	25
+2026-12-27	dill.inf.ed.ac.uk	14	14	14	14	14	2	43
+2026-12-27	fafb.catmaid.virtualflybrain.org	1	1	1	1	1	0	4
+2026-12-27	flybrain.inf.ed.ac.uk	37	37	37	37	37	65	123
+2026-12-27	fruitfly.inf.ed.ac.uk	10	10	10	10	10	0	30
+2026-12-27	l1em.catmaid.virtualflybrain.org	1	1	2	1	1	0	5
+2026-12-27	mayo.inf.ed.ac.uk	181	181	180	180	181	32	565
+2026-12-27	raw.larval.flylight.virtualflybrain.org	2	2	2	2	2	0	6
+2026-12-27	v2.virtualflybrain.org	10932	8075	10918	7992	11649	29734	91822
+2026-12-27	v2a.virtualflybrain.org	7	5	7	7	10	167	31
+2026-12-27	v3-cached.virtualflybrain.org	4	4	4	4	4	39	16
+2026-12-27	v3.virtualflybrain.org	385	248	398	390	892	6826	5647
+2026-12-27	vfbk8s10.inf.ed.ac.uk	2	2	2	2	2	0	6
+2026-12-27	vfbk8s11.inf.ed.ac.uk	2	2	2	2	2	0	6
+2026-12-27	vfbk8s12.inf.ed.ac.uk	1	1	1	1	1	0	3
+2026-12-27	vfbk8s7.inf.ed.ac.uk	1	1	1	1	1	0	3
+2026-12-27	vfbk8s9.inf.ed.ac.uk	1	1	1	1	1	0	3
+2026-12-27	virtualflybrain.org	194	191	194	194	194	242	638
+2026-12-27	vnc1.catmaid.virtualflybrain.org	1	1	1	1	1	0	3
+2026-12-27	workshop.virtualflybrain.org	2	2	2	2	2	1	7
+2026-12-27	www-virtualflybrain-org.translate.goog	1	1	1	1	1	53	4
+2026-12-27	www.virtualflybrain.org	18057	17740	18334	17995	17905	6087	55683
