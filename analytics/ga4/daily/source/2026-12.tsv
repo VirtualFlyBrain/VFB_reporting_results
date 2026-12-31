@@ -532,17 +532,36 @@ date	sessionSource	sessionMedium	sessions	engagedSessions	userEngagementDuration
 2026-12-28	rd.search.yahoo.com	referral	2	2	84
 2026-12-28	translate.google.com	referral	1	1	31
 2026-12-28	yahoo	organic	3	2	632
-2026-12-29	(direct)	(none)	35702	35702	33192
-2026-12-29	(not set)	(not set)	5129	1	9429
+2026-12-29	(direct)	(none)	39414	39414	37207
+2026-12-29	(not set)	(not set)	5126	0	9155
 2026-12-29	alice.yandex.ru	referral	1	1	50
-2026-12-29	bing	organic	25	24	2904
+2026-12-29	at.search.yahoo.com	referral	1	1	0
+2026-12-29	bing	organic	27	26	3410
 2026-12-29	chatgpt.com	ai-assistant	1	0	0
-2026-12-29	cn.bing.com	referral	4	4	244
+2026-12-29	cn.bing.com	referral	4	4	254
 2026-12-29	codex.flywire.ai	referral	1	1	8
-2026-12-29	duckduckgo	organic	2	2	92
-2026-12-29	google	organic	236	224	12464
+2026-12-29	duckduckgo	organic	3	3	110
+2026-12-29	google	organic	263	249	13254
 2026-12-29	janelia.org	referral	1	1	0
 2026-12-29	reddit.com	referral	1	1	13
 2026-12-29	splitgal4.janelia.org	referral	1	1	89
+2026-12-29	us.search.yahoo.com	referral	1	1	0
 2026-12-29	vn.search.yahoo.com	referral	1	1	5
 2026-12-29	yahoo	organic	4	4	49
+2026-12-30	(direct)	(none)	49610	49610	42556
+2026-12-30	(not set)	(not set)	4465	1	8578
+2026-12-30	bing	organic	28	23	629
+2026-12-30	chatgpt.com	(none)	1	1	0
+2026-12-30	chatgpt.com	ai-assistant	3	2	30
+2026-12-30	cn.bing.com	referral	6	6	710
+2026-12-30	duckduckgo	organic	4	4	67
+2026-12-30	ecosia.org	organic	1	1	16
+2026-12-30	en.wikipedia.org	referral	1	1	45
+2026-12-30	google	organic	234	228	9865
+2026-12-30	hk.search.yahoo.com	referral	2	1	0
+2026-12-30	hvyao.com	referral	2	2	0
+2026-12-30	l.meta.ai	referral	1	1	7
+2026-12-30	ph.search.yahoo.com	referral	1	1	20
+2026-12-30	translate.google.com	referral	1	1	22
+2026-12-30	us.search.yahoo.com	referral	2	2	33
+2026-12-30	yahoo	organic	1	1	32
