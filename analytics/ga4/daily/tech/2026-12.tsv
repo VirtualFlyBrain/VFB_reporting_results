@@ -760,27 +760,55 @@ date	deviceCategory	operatingSystem	browser	activeUsers	sessions	userEngagementD
 2026-12-29	tablet	Android	Chrome	5	5	338
 2026-12-29	tablet	iOS	Chrome	1	1	207
 2026-12-29	tablet	iOS	Safari	3	3	201
-2026-12-30	desktop			1	0	0
-2026-12-30	desktop	Linux	Chrome	1172	1172	2766
+2026-12-30	desktop	(not set)	(not set)	1	0	0
+2026-12-30	desktop	Android	Chrome	1	1	34
+2026-12-30	desktop	Linux	Chrome	1303	1300	2875
 2026-12-30	desktop	Linux	Edge	1	1	0
 2026-12-30	desktop	Linux	Firefox	4	5	461
 2026-12-30	desktop	Linux	Meta Quest Browser	1	1	53
 2026-12-30	desktop	Linux	Opera	1	1	0
 2026-12-30	desktop	Linux	Samsung Internet	1	1	48
-2026-12-30	desktop	Macintosh	Chrome	50	53	1896
+2026-12-30	desktop	Macintosh	Chrome	51	56	1944
 2026-12-30	desktop	Macintosh	Firefox	2	2	286
 2026-12-30	desktop	Macintosh	Opera	1	1	15
-2026-12-30	desktop	Macintosh	Safari	19	21	505
-2026-12-30	desktop	Windows	Chrome	52399	52124	51343
-2026-12-30	desktop	Windows	Edge	36	41	1572
-2026-12-30	desktop	Windows	Firefox	7	8	341
-2026-12-30	desktop	Windows	Opera	15	20	378
+2026-12-30	desktop	Macintosh	Safari	17	23	513
+2026-12-30	desktop	Windows	Chrome	57289	57617	56066
+2026-12-30	desktop	Windows	Edge	35	45	1680
+2026-12-30	desktop	Windows	Firefox	6	8	341
+2026-12-30	desktop	Windows	Opera	15	24	397
 2026-12-30	mobile	Android	Android Webview	3	3	13
-2026-12-30	mobile	Android	Chrome	90	94	1858
+2026-12-30	mobile	Android	Chrome	93	98	1928
 2026-12-30	mobile	Android	Firefox	1	1	20
 2026-12-30	mobile	Android	Opera	1	1	8
-2026-12-30	mobile	iOS	Chrome	8	8	90
-2026-12-30	mobile	iOS	Safari	51	57	721
+2026-12-30	mobile	Windows	Chrome	1	1	20
+2026-12-30	mobile	iOS	Chrome	10	10	108
+2026-12-30	mobile	iOS	Safari	51	64	752
 2026-12-30	tablet	Android	Chrome	4	4	20
 2026-12-30	tablet	iOS	Chrome	3	3	191
 2026-12-30	tablet	iOS	Safari	1	1	25
+2026-12-31	desktop			1	0	0
+2026-12-31	desktop		(not set)	2	2	0
+2026-12-31	desktop	Chrome OS	Chrome	7	7	166
+2026-12-31	desktop	Linux	Chrome	761	759	2618
+2026-12-31	desktop	Linux	Firefox	1	1	23
+2026-12-31	desktop	Linux	Opera	1	1	95
+2026-12-31	desktop	Macintosh	Chrome	41	43	698
+2026-12-31	desktop	Macintosh	Firefox	2	7	517
+2026-12-31	desktop	Macintosh	Mozilla Compatible Agent	1	1	0
+2026-12-31	desktop	Macintosh	Opera	1	1	48
+2026-12-31	desktop	Macintosh	Safari	24	26	882
+2026-12-31	desktop	Windows	Chrome	39221	39563	53313
+2026-12-31	desktop	Windows	Edge	35	42	2304
+2026-12-31	desktop	Windows	Firefox	12	13	922
+2026-12-31	desktop	Windows	Opera	21	30	1617
+2026-12-31	mobile	Android	Android Webview	5	5	28
+2026-12-31	mobile	Android	Chrome	84	90	2342
+2026-12-31	mobile	Android	Firefox	1	1	16
+2026-12-31	mobile	Android	Opera	2	2	39
+2026-12-31	mobile	Android	Samsung Internet	3	3	208
+2026-12-31	mobile	Macintosh	Chrome	1	1	9
+2026-12-31	mobile	iOS	Chrome	8	8	118
+2026-12-31	mobile	iOS	Safari	47	52	1193
+2026-12-31	mobile	iOS	Safari (in-app)	2	2	24
+2026-12-31	tablet	Android	Chrome	2	3	24
+2026-12-31	tablet	iOS	Safari	2	2	2
