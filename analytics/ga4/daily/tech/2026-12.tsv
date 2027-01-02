@@ -786,29 +786,29 @@ date	deviceCategory	operatingSystem	browser	activeUsers	sessions	userEngagementD
 2026-12-30	tablet	Android	Chrome	4	4	20
 2026-12-30	tablet	iOS	Chrome	3	3	191
 2026-12-30	tablet	iOS	Safari	1	1	25
-2026-12-31	desktop			1	0	0
-2026-12-31	desktop		(not set)	2	2	0
+2026-12-31	desktop	(not set)	(not set)	3	2	0
 2026-12-31	desktop	Chrome OS	Chrome	7	7	166
-2026-12-31	desktop	Linux	Chrome	761	759	2618
+2026-12-31	desktop	Linux	Chrome	763	765	2824
+2026-12-31	desktop	Linux	Edge	0	1	0
 2026-12-31	desktop	Linux	Firefox	1	1	23
 2026-12-31	desktop	Linux	Opera	1	1	95
-2026-12-31	desktop	Macintosh	Chrome	41	43	698
+2026-12-31	desktop	Macintosh	Chrome	39	43	698
 2026-12-31	desktop	Macintosh	Firefox	2	7	517
 2026-12-31	desktop	Macintosh	Mozilla Compatible Agent	1	1	0
 2026-12-31	desktop	Macintosh	Opera	1	1	48
-2026-12-31	desktop	Macintosh	Safari	24	26	882
-2026-12-31	desktop	Windows	Chrome	39221	39563	53313
-2026-12-31	desktop	Windows	Edge	35	42	2304
-2026-12-31	desktop	Windows	Firefox	12	13	922
-2026-12-31	desktop	Windows	Opera	21	30	1617
+2026-12-31	desktop	Macintosh	Safari	21	26	882
+2026-12-31	desktop	Windows	Chrome	41295	40887	57570
+2026-12-31	desktop	Windows	Edge	36	45	2383
+2026-12-31	desktop	Windows	Firefox	13	14	927
+2026-12-31	desktop	Windows	Opera	22	32	1666
 2026-12-31	mobile	Android	Android Webview	5	5	28
-2026-12-31	mobile	Android	Chrome	84	90	2342
+2026-12-31	mobile	Android	Chrome	89	95	2533
 2026-12-31	mobile	Android	Firefox	1	1	16
 2026-12-31	mobile	Android	Opera	2	2	39
 2026-12-31	mobile	Android	Samsung Internet	3	3	208
 2026-12-31	mobile	Macintosh	Chrome	1	1	9
 2026-12-31	mobile	iOS	Chrome	8	8	118
-2026-12-31	mobile	iOS	Safari	47	52	1193
+2026-12-31	mobile	iOS	Safari	51	58	1279
 2026-12-31	mobile	iOS	Safari (in-app)	2	2	24
-2026-12-31	tablet	Android	Chrome	2	3	24
+2026-12-31	tablet	Android	Chrome	3	3	24
 2026-12-31	tablet	iOS	Safari	2	2	2

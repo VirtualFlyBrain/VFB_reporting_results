@@ -942,28 +942,29 @@ date	hostName	activeUsers	newUsers	sessions	engagedSessions	screenPageViews	user
 2026-12-30	workshop.virtualflybrain.org	10	10	11	11	11	3	33
 2026-12-30	www-virtualflybrain-org.translate.goog	1	1	1	1	1	7	4
 2026-12-30	www.virtualflybrain.org	39937	39100	40043	39310	39358	9638	121815
-2026-12-31		8797	0	8804	6371	18984	1588	19614
+2026-12-31		9350	0	9306	6813	20197	1691	20198
+2026-12-31	(not set)	1	0	0	0	0	0	673
 2026-12-31	api.virtualflybrain.org	3	3	3	3	3	1	11
 2026-12-31	braintrap.inf.ed.ac.uk	1	1	1	1	1	0	3
 2026-12-31	braintrap.virtualflybrain.org	33	33	33	33	33	0	100
-2026-12-31	buttermilk.inf.ed.ac.uk	4	4	4	4	4	0	13
+2026-12-31	buttermilk.inf.ed.ac.uk	6	6	6	6	6	0	19
 2026-12-31	dill.inf.ed.ac.uk	12	12	12	12	12	0	36
 2026-12-31	fafb.catmaid.virtualflybrain.org	1	1	1	1	1	20	5
-2026-12-31	flybrain.inf.ed.ac.uk	46	45	46	45	45	1	147
+2026-12-31	flybrain.inf.ed.ac.uk	48	47	48	47	47	1	154
 2026-12-31	fruitfly.inf.ed.ac.uk	5	5	5	5	5	0	15
-2026-12-31	mayo.inf.ed.ac.uk	14	14	14	14	14	41	45
+2026-12-31	mayo.inf.ed.ac.uk	15	15	15	15	15	41	48
 2026-12-31	raw.larval.flylight.virtualflybrain.org	1	1	1	1	1	0	3
-2026-12-31	v2-dev.virtualflybrain.org	9	9	9	9	9	0	27
+2026-12-31	v2-dev.virtualflybrain.org	11	11	11	11	11	0	33
 2026-12-31	v2-virtualflybrain-org.translate.goog	1	1	1	1	8	70	45
-2026-12-31	v2.virtualflybrain.org	16764	12060	16683	12258	17193	46863	133400
+2026-12-31	v2.virtualflybrain.org	17941	13039	17822	13142	18493	50974	143700
 2026-12-31	v2a.virtualflybrain.org	4	4	4	4	4	0	12
-2026-12-31	v3.virtualflybrain.org	572	449	585	580	1120	7221	7608
+2026-12-31	v3.virtualflybrain.org	613	472	626	621	1192	7563	8131
 2026-12-31	vfbk8s10.inf.ed.ac.uk	1	1	1	1	1	0	3
 2026-12-31	vfbk8s11.inf.ed.ac.uk	1	1	1	1	1	0	3
 2026-12-31	vfbk8s7.inf.ed.ac.uk	3	4	3	3	4	24	14
 2026-12-31	vfbk8s9.inf.ed.ac.uk	1	1	1	1	1	0	3
 2026-12-31	vfbquery.k8s.virtualflybrain.org	2	2	2	2	2	0	8
-2026-12-31	virtualflybrain.org	561	563	559	559	565	171	1770
-2026-12-31	workshop.virtualflybrain.org	4	3	4	4	4	11	13
+2026-12-31	virtualflybrain.org	613	615	609	609	617	186	1940
+2026-12-31	workshop.virtualflybrain.org	6	5	6	6	6	17	21
 2026-12-31	www-virtualflybrain-org.translate.goog	1	1	1	1	1	24	4
-2026-12-31	www.virtualflybrain.org	22163	21736	22432	22146	21948	11171	67881
+2026-12-31	www.virtualflybrain.org	22927	22502	23214	22903	22731	11467	70346

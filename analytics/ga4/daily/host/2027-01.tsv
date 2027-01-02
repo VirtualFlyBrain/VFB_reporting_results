@@ -1,0 +1,24 @@
+date	hostName	activeUsers	newUsers	sessions	engagedSessions	screenPageViews	userEngagementDuration	eventCount
+2027-01-01		7653	0	7669	5555	15973	1262	16239
+2027-01-01	braintrap.inf.ed.ac.uk	1	1	1	1	1	0	3
+2027-01-01	braintrap.virtualflybrain.org	4	3	4	4	4	11	12
+2027-01-01	buttermilk.inf.ed.ac.uk	11	11	11	11	11	0	34
+2027-01-01	dill.inf.ed.ac.uk	26	26	26	26	26	0	79
+2027-01-01	flybrain.inf.ed.ac.uk	53	51	53	51	51	35	172
+2027-01-01	fruitfly.inf.ed.ac.uk	5	5	5	5	5	0	15
+2027-01-01	mayo.inf.ed.ac.uk	24	24	25	24	24	40	80
+2027-01-01	raw.larval.flylight.virtualflybrain.org	2	1	3	2	3	15	10
+2027-01-01	v2-dev.virtualflybrain.org	2	2	2	2	2	0	6
+2027-01-01	v2.virtualflybrain.org	15626	11565	15447	11269	16292	46590	127192
+2027-01-01	v2a.virtualflybrain.org	1	1	1	1	1	0	3
+2027-01-01	v3-cached.virtualflybrain.org	1	1	1	1	1	0	3
+2027-01-01	v3.virtualflybrain.org	574	458	588	584	1095	6364	7208
+2027-01-01	vfbk8s10.inf.ed.ac.uk	1	1	1	1	1	0	3
+2027-01-01	vfbk8s11.inf.ed.ac.uk	1	1	1	1	1	0	3
+2027-01-01	vfbk8s12.inf.ed.ac.uk	1	1	1	1	1	0	3
+2027-01-01	vfbk8s7.inf.ed.ac.uk	1	1	1	1	1	0	3
+2027-01-01	vfbk8s9.inf.ed.ac.uk	1	1	1	1	1	0	3
+2027-01-01	virtualflybrain.org	2369	2366	2367	2365	2417	717	7292
+2027-01-01	workshop.virtualflybrain.org	10	9	10	10	12	37	39
+2027-01-01	www-virtualflybrain-org.translate.goog	2	2	2	2	2	2	7
+2027-01-01	www.virtualflybrain.org	22704	21967	23127	22315	22155	7491	69488
